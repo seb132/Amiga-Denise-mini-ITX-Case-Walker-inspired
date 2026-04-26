@@ -2,8 +2,7 @@ This folder and sub-folders contain all STL files required to print the DENISE W
 
 The root of the directory contains the main files.  
 
-The sub-folders contain the different versions of the front fascia of the DENISE WALKER case.  
-At this stage:  
+The sub-folders contain the different versions of the front fascia of the DENISE WALKER case. At this stage:    
 1) [OFFICIAL](/FASCIA_OFFICIAL/) case facia
 2) [WALKER REPLICA](/FASCIA_WALKER_REPLICA/) case facia 
 
