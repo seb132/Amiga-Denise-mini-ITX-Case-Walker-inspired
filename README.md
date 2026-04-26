@@ -4,7 +4,7 @@ A 3D printed case inspired by and a tribute to the Commodore Walker last Amiga c
 ## Context
 This case has been designed specifically for the “Denise”, the mini-ITx form-factor replica of the Commodore Amiga 500+, re-created by MrA. and distributed by Enterlogic.  
 
-More information on the Denise project is available on the following link: https://www.enterlogic.se/.  
+More information on the Denise project is available on the following link: [https://www.enterlogic.se/](https://www.enterlogic.se/?page_id=180).  
 
 The Support for the Denise project (and for this Case) is through Discord. Please join the channel <b>#Retro Tinkering</b>, which you can connect to by clicking on the following link: https://discord.gg/T9sTn8fj.  
 
