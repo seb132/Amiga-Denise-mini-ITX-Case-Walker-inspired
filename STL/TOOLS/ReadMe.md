@@ -5,6 +5,6 @@ Print those tools to assess the quality of the printing services you intend to u
 The first tool is for M3 inserts; it offers several designed diameters to check how the inserts would fit:  
   
   
-The second tool is teh same, for M4 inserts:  
+The second tool is the same, but for M4 inserts:  
   
   
