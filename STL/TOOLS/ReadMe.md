@@ -1,3 +1,9 @@
-The TOOLS subfolder contain 2x STL files to be printed if you are NOT using recommended JLCPCB Resin printing services, or if you are not using the recommended M3 or M4 brass inserts.  
+The TOOLS subfolder contain 2x STL files to be printed if you are NOT using recommended the JLCPCB resin printing services, or if you are not using the recommended M3 or M4 brass inserts but a reference of your own.  
 
-Print those tools to assess the quality of the printing services you intend to use, so you can identify any 3D design modifications required to install your brass inserts in your own case, printed with your intended supplier or equipment.  
+Print those tools to assess the quality of the printing services you intend to use, so you can identify any 3D design modifications required (diameter and length), to install the brass inserts in your own case, printed with your intended supplier or with your own equipment.  
+
+The first tool is for M3 inserts; it offers several designed diameters to check how the inserts would fit:  
+
+
+The fisecond tool is teh same, for M4 inserts:  
+
