@@ -6,7 +6,7 @@ This case has been designed specifically for the “Denise”, the mini-ITx form
 
 More information on the Denise project is available on the following link: https://www.enterlogic.se/.  
 
-The Support for the Denise project (and for this Case) is through Discord. Please join the channel #Retro Tinkering, which you can connect to by clicking on the following link: https://discord.gg/T9sTn8fj.  
+The Support for the Denise project (and for this Case) is through Discord. Please join the channel <b>#Retro Tinkering</b>, which you can connect to by clicking on the following link: https://discord.gg/T9sTn8fj.  
 
 The design of this case is loosely inspired by the shapes of the Amiga Walker, the last (unborn) computer prototype released by AMIGA TECHNOLOGIES. It has been re-designed in 3D with Google SketchUp. However, all 3D models available and shared on this repository are under the neutral STereoLithography file format (STL).  
 
