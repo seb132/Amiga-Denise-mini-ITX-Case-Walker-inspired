@@ -1,5 +1,7 @@
 This version of the DENISE WALKER case facia is the official one, with the Denise offical logo.  
 
+The STL files you will find in this directory are:  
+
 ![](../../PICTURES/PICS-STL/FACIA_DENISE_v1.0.jpg)  
 FACIA_DENISE_v1.0  
 
