@@ -85,3 +85,61 @@ Of course, these fake devices’ bezels have also been put to scale (80% of thei
 
 I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy drive in the design, but the case ended up being way too large for my taste, and too far from the mini-ITX spirit of the project...    
 
+
+## Case Manufacturing - 3D printing the parts  
+
+All the STL files you need are in the STLs folder and sub-folders of this repository.  
+
+The sub-folders contain principally the 2 versions of the available fascia, and a TOOLS folder which we will explain further.  
+
+For the LAN flange cover, you will have to choose the version “L” if you want to install the LAN card in the furthest Zorro Port or the version “R” if your LAN card will be in the closest Zorro Port.  
+
+Once you have chosen the front fascia you want for your own case, you will need to 3D print the following parts, in the following quantities:  
+
+### MAIN PARTS  
+
+| FILE NAME | DESIGNATION | QTY |
+| :--- | :--- | :---: |
+|MAIN_LOWER_PART |Bottom part of the Walker case |1|  
+|MAIN_UPPER_PART |Top part of the Walker case |1|
+|LAN_FLANGE_L (or _R) |RJ45 LAN flange cover |1|
+|PSU_VERTICAL_BRACKETS |2 vertical brackets holding the PSU bracket |2|
+|PSU_TRANSVERSAL_BRACKET |Main PSU bracket |1|
+|SPEAKERS_BACK_PLATES |The parts which allow to mount the speakers |2|
+|SPEAKERS_FRONT_FRAMES |(optional) Fabrics frame to hide the speakers |2|
+|CD_BRACKET |To hold the Slim CD in place |1|
+|CARD_BRACKET_CF |To hold the CF2IDE adapter |1|
+|CARD_BRACKET_SD |(optional) If you prefer SD cards rather than CF |-|
+
+### FACIA_OFFICIAL (Option 1)  
+
+| FILE NAME | DESIGNATION | QTY |
+| :--- | :--- | :---: |
+|FACIA_DENISE	|Main part of the Fascia	|1|
+|FACIA_LOGO_DENISE_D	|The inner part of the “Denise” logo (D letter)	|1|
+|FACIA_LOGO_DENISE_E	|The inner part of the “Denise” logo (E letter)	|2|
+|FACIA_LOCK_PINS	|Parts which hold the fascia in place	|3|
+
+### FACIA_WALKER_REPLICA (Option 2)  
+
+| FILE NAME | DESIGNATION | QTY |
+| :--- | :--- | :---: |
+|FACIA_WALKER_REPLICA	|Main part of the Fascia	|1|
+|FACIA_WALKER_CD	|The 4/5th scaled CD-Rom 5.25” front bezel	|1|
+|FACIA_WALKER_FLOPPY	|The 4/5th scaled Floppy drive 3.5” front bezel	|1|
+|FACIA_LOCK_PINS	|Parts which hold the fascia in place	|3|
+
+The design has been validated using JLCPCB, SLA 3D printing services. Multiple trials have been made, and design changes during the development. The parts have been printed specifically with <b>JLC Black Resin</b>, which provides a great surface finish, precise tolerances, and excellent mechanical properties.  
+
+The JLC Black Resin has a nice colour finish, pretty faithful to the colour and satin aspect of the Amiga Walker, and can be left unpainted. However, due to the limitations of the 3D software used to design those parts (or of the skills of the designer itself!), the upper part of the case is presenting some angles, which should have been nicer if radiuses could have been modelled on those edges, which wasn’t the case.  
+
+If you would like to improve the finish, the upper case can absolutely be sanded and reworked, but then it will probably need to be professionally painted for the best finish aspect…  
+
+If you are printing the Walker Replica facia, we recommend to print the CD-Rom and the Floppy bezels with the <b>9600 Resin</b> from JLCPCB, which we also recommend to be painted with the appropriate spray can paint, in the whitish Amiga 1200 tone (this resin indeed tends to turn yellow pretty quickly, if left raw from 3D printing).  
+
+If you intend to use other manufacturers, or materials, you will be on your own as to the quality outcome, and to the eventual needs to modify the design, for example to increase the mechanical stiffnesses, or to adjust the holes receiving the brass inserts. Unfortunately, we will not support any process we haven’t validated ourselves.  
+
+As the return of experience from the community will grow, we may or may not include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add in this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.  
+
+
+
