@@ -107,7 +107,7 @@ I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy d
 
 ## Case Manufacturing - 3D printing the parts  
 
-All the STL files you need are in the STLs folder and sub-folders of this repository.  
+All the STL files you need are in the [STL](./STL/) folder and sub-folders of this repository.  
 
 The sub-folders contain principally the 2 versions of the available fascia, and a TOOLS folder which we will explain further.  
 
