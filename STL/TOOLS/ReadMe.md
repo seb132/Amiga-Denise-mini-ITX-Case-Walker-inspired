@@ -3,7 +3,8 @@ The TOOLS subfolder contain 2x STL files to be printed if you are NOT using reco
 Print those tools to assess the quality of the printing services you intend to use, so you can identify any 3D design modifications required (diameter and length), to install the brass inserts in your own case, printed with your intended supplier or with your own equipment.  
 
 The first tool is for M3 inserts; it offers several designed diameters to check how the inserts would fit:  
-
-
+  
+  
 The second tool is teh same, for M4 inserts:  
-
+  
+  
