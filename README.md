@@ -65,6 +65,7 @@ And the following people for their Open-Source Amiga projects:
 
 •	…  
 
+
 ## Project Status :+1:  
 
 #### DISCLAIMER: this project is still few months away from being completed:
@@ -76,12 +77,13 @@ And the following people for their Open-Source Amiga projects:
 + Case's 3D parts designed and printed but not FULLY ASSEMBLED 
 + Amplifier and Speakers sourced but NOT TESTED
 ++ All small hardware identified and sourced (CFtoIDE adapter, SD extension, ON/OFF & Reset switches, LED strips...) 
-- PCB OpenFlops designed but NOT PRODUCED, and NOT TESTED
-- PCB ClockPort & Amp Breakout designed but NOT PRODUCED, and NOT TESTED
+- PCB OpenFlops designed (Gerbers) but NOT PRODUCED, and NOT TESTED
+- PCB ClockPort & Amp Breakout designed (Gerbers) but NOT PRODUCED, and NOT TESTED
 -- PCB CPU Relocator design IN PROGRESS
 -- PCB Rear Breakout design IN PROGRESS
 -- PCB IDE Connector Changer design IN PROGRESS (for TK board)
 ```
+
 
 ## CPU Relocator  
 
