@@ -81,10 +81,7 @@ A recessed rectangular area of 50 mm x 13 mm, on the bottom right corner of the 
 
 For those who do not want or do not need the speakers and the internal Amplifier, an alternative fascia design is proposed, with a faithful version of the Amiga Walker prototype design, including a 5.25” CD-Rom and a 3.5” floppy bezels.  
 
-Of course, these have also been put to scale (to 80% of their original size), and are not appropriate to mount such devices, which wouldn’t fit in the case anyway.
-I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy drive in the design, but the case ended up being way too large for my taste, and too far from the mini-ITX spirit of the project…  
+Of course, these fake devices’ bezels have also been put to scale (80% of their original sizes), and cannot be replaced to mount the real devices, which wouldn’t fit in the case anyway.  
 
-
-
-
+I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy drive in the design, but the case ended up being way too large for my taste, and too far from the mini-ITX spirit of the project...    
 
