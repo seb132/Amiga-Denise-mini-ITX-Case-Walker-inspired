@@ -4,7 +4,10 @@ Print those tools to assess the quality of the printing services you intend to u
 
 The first tool is for M3 inserts; it offers several designed diameters to check how the inserts would fit:  
   
+![](../../PICTURES/PICS-STL/GAUGE_INSERTS_M3.jpg)  
+GAUGE_INSERTS_M3  
   
 The second tool is the same, but for M4 inserts:  
-  
-  
+
+![](../../PICTURES/PICS-STL/GAUGE_INSERTS_M4.jpg)  
+GAUGE_INSERTS_M4  
