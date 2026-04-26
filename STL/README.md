@@ -8,7 +8,7 @@ The sub-folders contain the different versions of the front fascia of the DENISE
 
 The TOOLS subfolder contain 2x STL files to be printed if you are NOT using recommended JLCPCB Resin printing services, or if you are not using the recommended M3 or M4 brass inserts.  
 
-Models you will find in the ROOT directory of the STL files:  
+The models you will find in the ROOT directory of the STL files are:  
 
 ![](../PICTURES/PICS-STL/MAIN_UPPER_PART_v1.0.jpg)  
 MAIN_UPPER_PART_v1.0  
