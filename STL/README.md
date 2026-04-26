@@ -6,7 +6,7 @@ The sub-folders contain the different versions of the front fascia of the DENISE
 1) [OFFICIAL](/FASCIA_OFFICIAL/) case facia
 2) [WALKER REPLICA](/FASCIA_WALKER_REPLICA/) case facia 
 
-The TOOLS subfolder contain 2x STL files to be printed if you are NOT using recommended JLCPCB Resin printing services, or if you are not using the recommended M3 or M4 brass inserts.  
+The [TOOLS](/TOOLS/) subfolder contain 2x STL files to be printed if you are NOT using recommended JLCPCB Resin printing services, or if you are not using the recommended M3 or M4 brass inserts.  
 
 The models you will find in the ROOT directory of the STL files are:  
 
