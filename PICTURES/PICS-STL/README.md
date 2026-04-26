@@ -1,1 +1,1 @@
-This folder contains all Photos and 3D Screenshots of the DENISE WALKER case.  
+This folder contains all 3D Screenshots of the DENISE WALKER case STL files.  
