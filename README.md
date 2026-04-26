@@ -72,17 +72,17 @@ And the following people for their Open-Source Amiga projects:
 <b>To date:</b>
 
 ```diff
-++ DENISE board assembled and working
-++ PSU sourced (2 models)
-++ TF536, 68030-TKv2 and LAN card sourced and working
-+ Case's 3D parts designed and printed but not FULLY ASSEMBLED 
-+ Amplifier and Speakers sourced but NOT TESTED
-++ All small hardware identified and sourced (CFtoIDE adapter, SD extension, ON/OFF & Reset switches, LED strips...) 
-- PCB OpenFlops designed (Gerbers) but NOT PRODUCED, and NOT TESTED
-- PCB ClockPort & Amp Breakout designed (Gerbers) but NOT PRODUCED, and NOT TESTED
--- PCB CPU Relocator design IN PROGRESS
--- PCB Rear Breakout design IN PROGRESS
--- PCB IDE Connector Changer design IN PROGRESS (for TK board)
+++ The DENISE board is assembled and working;
+++ The PSU sourced (2 models);
+++ The TF536, the 68030-TKv2 and the LAN cards are sourced and working;
++ The Case's 3D parts are designed, validated, and printed, but not FULLY ASSEMBLED; 
++ The Amplifier and the Speakers are sourced but NOT TESTED;
+++ All small hardware are identified and sourced (CFtoIDE adapter, SD extension, ON/OFF & Reset switches, LED strips, fasteners...); 
+- The PCB "OpenFlops" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
+- The PCB "ClockPort & Amp Breakout" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
+-- The PCB "CPU Relocator" design is IN PROGRESS;
+-- The PCB "Rear Breakout" design is IN PROGRESS;
+-- The PCB "IDE Connector Changer" design is IN PROGRESS (for TK board);
 ```
 
 
