@@ -41,3 +41,15 @@ SPEAKERS_BACK_PLATES_v1.0 - qty 2
 
 <img width="640" height="369" alt="SPEAKERS_FRONT_FRAMES_v1 0" src="https://github.com/user-attachments/assets/c3c9b9b9-cb02-450b-ab33-4010b35f3185" />
 SPEAKERS_BACK_PLATES_v1.0- qty 2, optional
+
+<img width="640" height="369" alt="FASCIA_DENISE_v1 0" src="https://github.com/user-attachments/assets/9d3bbed8-4720-4c89-b409-cb11f10585fe" />
+FASCIA_DENISE_v1.0
+
+<img width="640" height="369" alt="FACIA_LOGO_DENISE_D_v1 0" src="https://github.com/user-attachments/assets/7e5c03d0-d094-4841-bafe-619129bb284d" />
+FACIA_LOGO_DENISE_D_v1.0
+
+<img width="640" height="369" alt="FACIA_LOGO_DENISE_E_v1 0" src="https://github.com/user-attachments/assets/219aeecf-80b8-48f4-a31c-222e880711e7" />
+FACIA_LOGO_DENISE_E_v1.0 - qty 2
+
+<img width="640" height="369" alt="FASCIA_LOCK_PINS_v1 0" src="https://github.com/user-attachments/assets/18bb5678-ace9-4b76-b601-61410538525b" />
+FASCIA_LOCK_PINS_v1.0 - qty 3
