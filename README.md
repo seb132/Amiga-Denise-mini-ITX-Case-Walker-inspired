@@ -68,7 +68,8 @@ And the following people for their Open-Source Amiga projects:
 
 ## Project Status :+1:  
 
-#### DISCLAIMER: this project is still few months away from being completed:
+#### DISCLAIMER: this project is still few months away from being completed!
+<b>To date:</b>
 
 ```diff
 ++ DENISE board assembled and working
