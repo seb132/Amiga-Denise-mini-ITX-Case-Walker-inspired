@@ -6,38 +6,38 @@ The sub-folders contain the different versions of the front fascia of the DENISE
 
 The TOOLS subfolder contain 2x STL files to be printed if you are NOT using recommended JLCPCB Resin printing services, or if you are not using the recommended M3 or M4 brass inserts. 
 
-![](../PICTURES/STL/MAIN_UPPER_PART_v1.0.jpg)  
+![](../PICTURES/PICS-STL/MAIN_UPPER_PART_v1.0.jpg)  
 MAIN_UPPER_PART_v1.0  
 
-![](../PICTURES/STL/MAIN_LOWER_PART_v1.0.jpg)  
+![](../PICTURES/PICS-STL/MAIN_LOWER_PART_v1.0.jpg)  
 MAIN_LOWER_PART_v1.0  
 
-![](../PICTURES/STL/CARD_BRACKET_CF_v1.0.jpg)  
+![](../PICTURES/PICS-STL/CARD_BRACKET_CF_v1.0.jpg)  
 CARD_BRACKET_CF_v1.0  
 
-![](../PICTURES/STL/CARD_BRACKET_SD_v1.0.jpg)  
+![](../PICTURES/PICS-STL/CARD_BRACKET_SD_v1.0.jpg)  
 CARD_BRACKET_SD_v1.0  
 
-![](../PICTURES/STL/CD_BRACKET_v1.0.jpg)  
+![](../PICTURES/PICS-STL/CD_BRACKET_v1.0.jpg)  
 CD_BRACKET_v1.0  
 
-![](../PICTURES/STL/LAN_FLANGE_L_v1.0.jpg)  
+![](../PICTURES/PICS-STL/LAN_FLANGE_L_v1.0.jpg)  
 LAN_FLANGE_L_v1.0 - alternative  
 
-![](../PICTURES/STL/LAN_FLANGE_R_v1.0.jpg)  
+![](../PICTURES/PICS-STL/LAN_FLANGE_R_v1.0.jpg)  
 LAN_FLANGE_L_v1.0 - alternative  
 
-![](../PICTURES/STL/CD_BRACKET_v1.0.jpg)  
+![](../PICTURES/PICS-STL/CD_BRACKET_v1.0.jpg)  
 CD_BRACKET_v1.0  
 
-![](../PICTURES/STL/PSU_VERTICAL_BRACKETS_v1.0.jpg)  
+![](../PICTURES/PICS-STL/PSU_VERTICAL_BRACKETS_v1.0.jpg)  
 PSU_VERTICAL_BRACKETS_v1.0 - qty 2  
 
-![](../PICTURES/STL/PSU_TRANSVERSAL_BRACKET_v1.0.jpg)  
+![](../PICTURES/PICS-STL/PSU_TRANSVERSAL_BRACKET_v1.0.jpg)  
 PSU_TRANSVERSAL_BRACKET_v1.0  
 
-![](../PICTURES/STL/SPEAKERS_BACK_PLATES.jpg)  
+![](../PICTURES/PICS-STL/SPEAKERS_BACK_PLATES.jpg)  
 SPEAKERS_BACK_PLATES_v1.0 - qty 2 needed 
 
-![](../PICTURES/STL/SPEAKERS_BACK_PLATES_v1.0.jpg)  
+![](../PICTURES/PICS-STL/SPEAKERS_BACK_PLATES_v1.0.jpg)  
 SPEAKERS_BACK_PLATES_v1.0 - qty 2 needed, optional  
