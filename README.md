@@ -96,7 +96,7 @@ For the LAN flange cover, you will have to choose the version “L” if you wan
 
 Once you have chosen the front fascia you want for your own case, you will need to 3D print the following parts, in the following quantities:  
 
-### MAIN PARTS  
+### <ins>MAIN PARTS</ins>  
 
 | FILE NAME | DESIGNATION | QTY |
 | :--- | :--- | :---: |
@@ -111,7 +111,7 @@ Once you have chosen the front fascia you want for your own case, you will need 
 |CARD_BRACKET_CF |To hold the CF2IDE adapter |1|
 |CARD_BRACKET_SD |(optional) If you prefer SD cards rather than CF |-|
 
-### FACIA_OFFICIAL (Option 1)  
+### <ins>FACIA_OFFICIAL (Option 1)</ins>  
 
 | FILE NAME | DESIGNATION | QTY |
 | :--- | :--- | :---: |
@@ -120,7 +120,7 @@ Once you have chosen the front fascia you want for your own case, you will need 
 |FACIA_LOGO_DENISE_E	|The inner part of the “Denise” logo (E letter)	|2|
 |FACIA_LOCK_PINS	|Parts which hold the fascia in place	|3|
 
-### FACIA_WALKER_REPLICA (Option 2)  
+### <ins>FACIA_WALKER_REPLICA (Option 2)</ins>  
 
 | FILE NAME | DESIGNATION | QTY |
 | :--- | :--- | :---: |
@@ -139,7 +139,7 @@ If you are printing the Walker Replica facia, we recommend to print the CD-Rom a
 
 If you intend to use other manufacturers, or materials, you will be on your own as to the quality outcome, and to the eventual needs to modify the design, for example to increase the mechanical stiffnesses, or to adjust the holes receiving the brass inserts. Unfortunately, we will not support any process we haven’t validated ourselves.  
 
-As the return of experience from the community will grow, we may or may not include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add in this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.  
+<i><ins>Note:</ins> as the return of experience from the community will grow, we may or may not include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
 
 
 
