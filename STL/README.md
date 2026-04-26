@@ -1,10 +1,15 @@
-This folder and sub-folders contain all STL files required to print the DENISE WALKER case.
+This folder and sub-folders contain all STL files required to print the DENISE WALKER case.  
 
-The root of the directory contains the main files.
+The root of the directory contains the main files.  
 
-The sub-folders contain the different versions of the front fascia of the DENISE WALKER case.
+The sub-folders contain the different versions of the front fascia of the DENISE WALKER case.  
+At this stage:  
+1) OFFICIAL case facia
+2) WALKER REPLICA case facia 
 
-The TOOLS subfolder contain 2x STL files to be printed if you are NOT using recommended JLCPCB Resin printing services, or if you are not using the recommended M3 or M4 brass inserts. 
+The TOOLS subfolder contain 2x STL files to be printed if you are NOT using recommended JLCPCB Resin printing services, or if you are not using the recommended M3 or M4 brass inserts.  
+
+Models you will find in the ROOT directory of the STL files:  
 
 ![](../PICTURES/PICS-STL/MAIN_UPPER_PART_v1.0.jpg)  
 MAIN_UPPER_PART_v1.0  
