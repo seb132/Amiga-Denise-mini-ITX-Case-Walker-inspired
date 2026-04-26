@@ -11,7 +11,7 @@ The [TOOLS](./TOOLS/) sub-folder contain 2x STL files to be printed if you are N
 The models you will find in the ROOT directory of the STL files are:  
 
 ![](../PICTURES/PICS-STL/MAIN_UPPER_PART_v1.0.jpg)  
-MAIN_UPPER_PART_v1.0  
+<small>MAIN_UPPER_PART_v1.0</small>  
 
 ![](../PICTURES/PICS-STL/MAIN_LOWER_PART_v1.0.jpg)  
 MAIN_LOWER_PART_v1.0  
