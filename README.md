@@ -165,4 +165,32 @@ If you intend to use other manufacturers, or materials, you will be on your own 
 <i><ins>Note:</ins> as the return of experience from the Amiga Community will grow, I may or may not include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
 
 
+## Brass Inserts installation  
+
+Once 3D printed, some of the resin parts will require M3 or M4 brass inserts to be glued to them, in order to assemble the case, or to attach the PCBs to the case.  
+
+The dimensions of the holes have been optimized for the perfect installation of the following inserts:  
+
+*	AliExpress Link: https://www.aliexpress.com/item/1005009609935500.html  
+* M3: ref. A09-40-03 (M3x OD5mm, length 6 mm);  
+*	M4: ref. A09-40-02 (M4x OD6mm, length 6 mm).
+
+You will need:  
+*	<b>11 x M3</b> inserts and <b>6 x M4</b> inserts on the MAIN_LOWER_PART;  
+*	 <b>1 x M3</b> insert on the MAIN_UPPER_PART;  
+*	 <b>1 x M3</b> insert on each PSU_VERTICAL_BRACKETS (so 2 in total);  
+*	 <b>2 x M3</b> inserts on the PSU_TRANSVERSAL_BRACKET;  
+*	 <b>4 x M3</b> inserts on each SPEAKERS_BACK_PLATES (so 8 in total);  
+*	 <b>3 x M3</b> inserts on the main part of any FASCIA you are printing.
+
+In total, <b>27 x M3</b> inserts and <b>6 x M4</b> inserts are required to complete the preparation before assembling the case. Some of them are unfortunately not easy to install, and I may revisit the design, in particular of the MAIN_UPPER_PART to reverse the access to the screw holding the Amplifier in place.  
+
+The chosen inserts are blind, to prevent the risk of polluting the threads with glue during the bonding process.  
+
+To glue the inserts in place, you can either use Cyanoacrylates (instant super-glue) or some bi-components Epoxy glue, whatever you are comfortable with. There are tutorials available on the Internet to decide what suits you better.  
+
+My only recommendations: make sure the surfaces are clean and dry before to proceed, push the inserts right to the bottom of their holes (the insert should not protrude from its hole<b><sup>1</sup></b>), and wipe and clean any excess of glue before it dries.  
+
+<b><sup>1</sup></b> <sub><i>if the insert is protruding from its hole, it is probably because the Epoxy glue you are using is too thick and cannot flow out of the hole when pushing the insert in.</i></sub>
+
 
