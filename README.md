@@ -189,7 +189,7 @@ The chosen inserts are blind, to prevent the risk of polluting the threads with 
 
 To glue the inserts in place, you can either use Cyanoacrylates (instant super-glue) or some bi-components Epoxy glue, whatever you are comfortable with. There are tutorials available on the Internet to decide what suits you better.  
 
-My only recommendations: make sure the surfaces are clean and dry before to proceed, push the inserts right to the bottom of their holes (the insert should not protrude from its hole<b><sup>1</sup></b>), and wipe and clean any excess of glue before it dries.  
+My only recommendations: make sure the surfaces are clean and dry before to proceed, always use the minimum glue possible, push the inserts right to the bottom of their holes (the insert should not protrude from its hole<b><sup>1</sup></b>), and wipe and clean any excess of glue before it dries.  
 
 <b><sup>1</sup></b> <sub><i>if the insert is protruding from its hole, it is probably because the Epoxy glue you are using is too thick and cannot flow out of the hole when pushing the insert in.</i></sub>
 
