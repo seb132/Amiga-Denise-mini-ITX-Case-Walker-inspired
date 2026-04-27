@@ -237,7 +237,7 @@ In particular because the brass inserts used are blind, it is important to use s
 * TEA2025B Amplifier: https://www.aliexpress.com/item/1005009268828228.html
 
 ### Cables  
-* Motherboard Sound to Amp Breakout PCB: https://www.aliexpress.com/item/1005006389290211.html
+* Motherboard Sound to Amp Breakout PCB: https://www.aliexpress.com/item/1005006389290211.html  
                                          <sup>Female to Female / Length 50 cm (30 cm could work too) / 3 Pin 10 Pces  
                 </sup>
 ## Putting your Denise Walker Case together...
