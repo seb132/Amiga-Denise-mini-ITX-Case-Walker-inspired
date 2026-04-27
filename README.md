@@ -194,3 +194,52 @@ My only recommendations: make sure the surfaces are clean and dry before to proc
 <b><sup>1</sup></b> <sub><i>if the insert is protruding from its hole, it is probably because the Epoxy glue you are using is too thick and cannot flow out of the hole when pushing the insert in.</i></sub>
 
 
+## Bolts, Nuts, and Standard Fasteners  
+
+In this section, we will try to provide the list and links to the required standard fasteners.  
+
+In particular because the brass inserts used are blind, it is important to use screws of the appropriate length for the various assemblies. If too long, the screw will hit the bottom of the insert, and chances are that you are going to damage the bonded assembly.  
+
+### Hexagonal Standoffs  
+
+### M4 Thumb Screws  
+
+### M4 Screws  
+
+### M3 Screws  
+
+### M2 Screws & Bolts
+
+### Washers  
+
+### Nuts  
+
+### Lock Nuts  
+
+
+## Other Parts required before Final Assembly
+
+### Switches  
+
+### Speakers  
+
+### Amplifier  
+
+### Cables  
+
+
+## Putting your Denise Walker Case together...
+
+The case is mainly composed by 2 parts:  
+
+*	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and
+ 
+*	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front fascia possible, which are swappable.
+
+The 2 parts of the case are locked together by 2x M4 Thumb Screws at the rear of the case, after they have been pre-assembled and secured through the 6x “L-shaped” tabs distributed all around the contact frame.  
+
+The MAIN_UPPER_PART assembly is first dropped in place on the MAIN_LOWER_PART assembly, and then slid forward, before to be locked in place with the 2x rear screws.  
+
+Before to reach to this final moment and close the DENISE WALKER CASE, here is how we suggest you proceed to the preparation of each sub-assemblies, cables, PCBs and various components that are required to complete this project:
+
+
