@@ -202,8 +202,8 @@ In particular because the brass inserts used are blind, it is important to use s
 
 ### Hexagonal Standoffs  
 * For Motherboard (Qty 4 required): https://www.aliexpress.com/item/1005002952338852.html  
-                <sup>M4 Thread 6 mm / Length 6 mm
-                </sup>
+  <sup>M4 Thread 6 mm / Length 6 mm
+  </sup>
 ### M4 Thumb Screws  
 
 ### M4 Screws  
@@ -223,11 +223,11 @@ In particular because the brass inserts used are blind, it is important to use s
 
 ### Switches  
 * ON/OF Switch: https://www.aliexpress.com/item/1005009242656603.html  
-                <sup>Diam.12 mm / Blue LED / ON/OFF logo / 12-24V / Momentary or Locking (to be confirmed)  
-                </sup>
+  <sup>Diam.12 mm / Blue LED / ON/OFF logo / 12-24V / Momentary or Locking (to be confirmed)  
+  </sup>
 * Reset Switch: https://www.aliexpress.com/item/4000478401118.html  
-                <sup>Diam.8 mm / Red LED / 12-24V / Momentary  
-                </sup>
+  <sup>Diam.8 mm / Red LED / 12-24V / Momentary  
+  </sup>
 * Wires (for Reset Switch): https://www.aliexpress.com/item/1005007202779956.html  
 
 ### Speakers  
@@ -238,8 +238,8 @@ In particular because the brass inserts used are blind, it is important to use s
 
 ### Cables  
 * Motherboard Sound to Amp Breakout PCB: https://www.aliexpress.com/item/1005006389290211.html  
-                                         <sup>Female to Female / Length 50 cm (30 cm could work too) / 3 Pin 10 Pces  
-                </sup>
+  <sup>Female to Female / Length 50 cm (30 cm could work too) / 3 Pin 10 Pces  
+  </sup>
 ## Putting your Denise Walker Case together...
 
 The case is mainly composed by 2 parts:  
