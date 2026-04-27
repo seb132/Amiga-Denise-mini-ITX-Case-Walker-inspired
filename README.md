@@ -221,10 +221,10 @@ In particular because the brass inserts used are blind, it is important to use s
 
 ### Switches  
 * ON/OF Switch: https://www.aliexpress.com/item/1005009242656603.html  
-                <sup>Diam.12 mm / ON/OFF logo / Blue LED / Momentary + Latch (NO) 
+                <sup>Diam.12 mm / ON/OFF logo / Blue LED / Momentary or Latch (to be confirmed)
                 </sup>
 * Reset Switch: https://www.aliexpress.com/item/4000478401118.html  
-                <sup>Diam.8 mm / Metal / Red LED / Momentary (NO) 
+                <sup>Diam.8 mm / Red LED / 12-24V / Momentary
                 </sup>
 ### Speakers  
 * 40 mm / 1.5" Speakers: https://www.aliexpress.com/item/1005007333711504.html
