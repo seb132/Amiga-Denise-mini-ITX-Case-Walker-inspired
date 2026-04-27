@@ -201,7 +201,9 @@ In this section, we will try to provide the list and links to the required stand
 In particular because the brass inserts used are blind, it is important to use screws of the appropriate length for the various assemblies. If too long, the screw will hit the bottom of the insert, and chances are that you are going to damage the bonded assembly.  
 
 ### Hexagonal Standoffs  
-
+* For Motherboard (Qty 4 required): https://www.aliexpress.com/item/1005002952338852.html  
+                <sup>M4 Thread 6 mm / Length 6 mm
+                </sup>
 ### M4 Thumb Screws  
 
 ### M4 Screws  
