@@ -220,10 +220,17 @@ In particular because the brass inserts used are blind, it is important to use s
 ## Other Parts required before Final Assembly
 
 ### Switches  
-
+* ON/OF Switch: https://www.aliexpress.com/item/1005009242656603.html
+                <sub>Diam.12 mm / ON/OFF logo / Blue LED / Momentary + Latch (NO) 
+                </sub>
+* Reset Switch: https://www.aliexpress.com/item/4000478401118.html  
+                <sub>Diam.8 mm / Metal / Red LED / Momentary (NO) 
+                </sub>
 ### Speakers  
+* 40 mm / 1.5" Speakers: https://www.aliexpress.com/item/1005007333711504.html
 
 ### Amplifier  
+* 2x 3W Analog Amplifier: https://www.aliexpress.com/item/1005009268828228.html
 
 ### Cables  
 
