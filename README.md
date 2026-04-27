@@ -230,7 +230,7 @@ In particular because the brass inserts used are blind, it is important to use s
 * 40 mm / 1.5" Speakers: https://www.aliexpress.com/item/1005007333711504.html
 
 ### Amplifier  
-* 2x 3W Analog Amplifier: https://www.aliexpress.com/item/1005009268828228.html
+* TEA2025B Amplifier: https://www.aliexpress.com/item/1005009268828228.html
 
 ### Cables  
 
