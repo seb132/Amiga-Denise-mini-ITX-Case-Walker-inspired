@@ -158,7 +158,7 @@ The JLC Black Resin has a nice colour finish, pretty faithful to the colour and 
 
 If you would like to improve the finish, the upper case can absolutely be sanded and reworked, but then it will probably need to be professionally painted for the best finish aspect…  
 
-If you are printing the Walker Replica facia, we recommend to print the CD-Rom and the Floppy bezels with the <b>9600 Resin</b> from JLCPCB, which we also recommend to be painted with the appropriate spray can paint, in the whitish Amiga 1200 tone (this resin indeed tends to turn yellow pretty quickly, if left raw from 3D printing).  
+If you are printing the Walker Replica facia, we recommend to print the CD-Rom and the Floppy bezels with the <b>9600 Resin</b> from JLCPCB (white), which we also recommend to be painted with the appropriate spray can paint, in the whitish Amiga 1200 tone (this resin indeed tends to turn yellow pretty quickly, if left raw from 3D printing).  
 
 If you intend to use other manufacturers, or materials, you will be on your own as to the quality outcome, and to the eventual needs to modify the design, for example to increase the mechanical stiffnesses, or to adjust the holes receiving the brass inserts. Unfortunately, we will not support any process we haven’t validated ourselves.  
 
