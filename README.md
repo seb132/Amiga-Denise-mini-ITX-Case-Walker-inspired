@@ -226,6 +226,8 @@ In particular because the brass inserts used are blind, it is important to use s
 * Reset Switch: https://www.aliexpress.com/item/4000478401118.html  
                 <sup>Diam.8 mm / Red LED / 12-24V / Momentary
                 </sup>
+* Wires (for Reset Switch): https://www.aliexpress.com/item/1005007202779956.html
+
 ### Speakers  
 * 40 mm / 1.5" Speakers: https://www.aliexpress.com/item/1005007333711504.html
 
