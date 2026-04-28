@@ -207,7 +207,9 @@ In particular because the brass inserts used are blind, it is important to use s
 ### M4 Thumb Screws  
 
 ### M4 Screws  
-
+* For DENISE motherboard: https://www.aliexpress.com/item/1005004389231856.html  
+  <sup>Purrple / M4 / Length 6 mm
+  </sup>
 ### M3 Screws  
 
 ### M2 Screws & Bolts
