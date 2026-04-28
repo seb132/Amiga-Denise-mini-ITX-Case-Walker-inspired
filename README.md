@@ -205,7 +205,9 @@ In particular because the brass inserts used are blind, it is important to use s
   <sup>M4 Thread / Length 6 mm
   </sup>
 ### M4 Thumb Screws  
-
+* To lock the case (qty 2 required): https://www.aliexpress.com/item/1005008677373301.html
+  <sup>Anodized Black / M4 Thread / Length 8 mm
+  </sup>
 ### M4 Screws  
 * For DENISE motherboard (qty 4 required): https://www.aliexpress.com/item/1005004389231856.html  
   <sup>Anodized Purple / M4 Thread / Length 6 mm
