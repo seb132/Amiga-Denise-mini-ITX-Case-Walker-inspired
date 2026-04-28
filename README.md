@@ -194,6 +194,17 @@ My only recommendations: make sure the surfaces are clean and dry before to proc
 <b><sup>1</sup></b> <sub><i>if the insert is protruding from its hole, it is probably because the Epoxy glue you are using is too thick and cannot flow out of the hole when pushing the insert in.</i></sub>
 
 
+## Power Supply  
+The Walker Case has been designed to be powered with a Flex-ATX 1U mini-PSU.  
+
+Particularly, the 2 following models have been 3D modelled durinmg the design of the Case:  
+
+* Standard PSU (FSP270-60LE): https://www.aliexpress.com/item/1005008487967660.html  
+* Modular PSU (Metalfish Flex 300W):  https://www.aliexpress.com/item/1005010151665903.html  
+
+Although the Case should be able to accomodate both models (I think), my preference went to the modular one due to cable management considerations. On that purpose, we we are recommending the use of a short ATX power cable (14 Pins to 24 Pins), such as this model: https://www.aliexpress.com/item/1005009667976772.html  
+
+
 ## Bolts, Nuts, and Standard Fasteners  
 
 In this section, we will try to provide the list and links to the required standard fasteners.  
