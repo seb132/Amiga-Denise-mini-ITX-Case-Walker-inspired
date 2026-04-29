@@ -254,7 +254,6 @@ For CF Card Bracket assembly, a total of 4 bolts is required (Screw + Nut):
   </sup>
 
 ### Lock Nuts  
-
 You will need 1x M3 Lock Nut to attache ONE of the 3x M3 stand-offs required to mount the Amp & ClockPort Breakout PCB.  
 You can source it on the same link than the M2 Bolts (you'll have plenty of spares for future projects! :laughing: ).  
 
@@ -275,22 +274,32 @@ You can source it on the same link than the M2 Bolts (you'll have plenty of spar
 ### Amplifier  
 * TEA2025B Amplifier: https://www.aliexpress.com/item/1005009268828228.html
 
+### CF-to-IDE Adapter  
+* Must be a V.H2 adapter to work on Amiga: https://www.aliexpress.com/item/33003270607.html  
+ 
+### SD Card Extension Cable  
+I chose 25 cm of cable, but shorter probably could work too (I did not test the PiStorm 500 yet).  
+* SD Card Reader: https://www.aliexpress.com/item/1005003299104936.html  
+ <sup>TF-TF (if you use micro-SD) or TF-SD (if you prefer full size SD0 / Cable Length 25 cm
+ </sup>
+ 
 ### Cables  
 * Motherboard Sound to Amp Breakout PCB: https://www.aliexpress.com/item/1005006389290211.html  
-  <sup>Female to Female / Length 50 cm (30 cm could work too) / 3 Pin 10 Pces  
+  <sup>Female to Female / Length 50 cm (30 cm could work too...) / 3 Pin 10 Pces  
   </sup>
-## Putting your Denise Walker Case together...
 
+### LED Strips  
+I will add some link here when I'll confirm that those I bought are OK...  
+  
+## Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
-
-*	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and
- 
-*	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front fascia possible, which are swappable.
+*	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
+*	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front fascia possible, which are swappable.  
 
 The 2 parts of the case are locked together by 2x M4 Thumb Screws at the rear of the case, after they have been pre-assembled and secured through the 6x “L-shaped” tabs distributed all around the contact frame.  
 
 The MAIN_UPPER_PART assembly is first dropped in place on the MAIN_LOWER_PART assembly, and then slid forward, before to be locked in place with the 2x rear screws.  
 
-Before to reach to this final moment and close the DENISE WALKER CASE, here is how we suggest you proceed to the preparation of each sub-assemblies, cables, PCBs and various components that are required to complete this project:
+Before to reach to this final moment and close the DENISE WALKER CASE, here is how we suggest you proceed to the preparation of each sub-assemblies, cables, PCBs and various components that are required to complete this project:  
 
 
