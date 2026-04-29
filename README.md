@@ -262,7 +262,7 @@ In particular because the brass inserts used are blind, it is important to use s
 
 ### M2 Bolts  
 
-For CF Card Bracket assembly, a total of 4 bolts is required (Screw + Nut):  
+For the CF Card Bracket assembly, a total of 4 bolts is required (Screw + Nut):  
 
 * Screws: https://www.aliexpress.com/item/1005009237990148.html  
   <sup>M2 Thread / Length 10 mm / Qty 4 required
