@@ -92,6 +92,7 @@ To date:</b>
 In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower. It is currently under investigation to INCLUDE onto its PCB, all the components of the FrameThrower, similarly to its primary version, onboarding a RGBtoHDMI…  
 
 The design of the PiStorm version of the CPU Relocator is only at the early stages of the schematics, although it has been completed in the 3D modelling for space allocation.  
+![](./PICTURES/PICS-ILLUSTR/CPU_Relocator_PiStorm.jpg)  
 
 
 ## Facia Designs  
