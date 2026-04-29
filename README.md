@@ -200,7 +200,9 @@ The Walker Case has been designed to be powered with a Flex-ATX 1U mini-PSU.
 Particularly, the 2 following models have been 3D modelled during the design of the Case:  
 
 * Standard PSU (FSP270-60LE): https://www.aliexpress.com/item/1005008487967660.html  
-* Modular PSU (Metalfish Flex 300W):  https://www.aliexpress.com/item/1005010151665903.html  
+* Modular PSU (Metalfish Flex 300W):  https://www.aliexpress.com/item/1005010151665903.html
+
+[](/PICTURES/PICS-ILLUSTR/Standard_and_Modular_PSUs.jpg)  
 
 Although the Case should be able to accommodate both models (I think), my preference went to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins), such as: https://www.aliexpress.com/item/1005009667976772.html  
 
