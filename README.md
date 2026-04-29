@@ -310,7 +310,8 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
   </sup>
 
 ### LED Strips  
-I will add some link here when I'll confirm that those I bought are OK...  
+I will add some link here when I'll confirm that the ones I bought for this project are OK... :sweat_smile:  
+
   
 ## Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
