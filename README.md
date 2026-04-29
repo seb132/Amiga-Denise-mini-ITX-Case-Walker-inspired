@@ -232,10 +232,16 @@ In particular because the brass inserts used are blind, it is important to use s
   <sup>Anodized "PCB Colour" / M3 Thread / Length 6 mm
   </sup>
 ### M2 Bolts (for CF Card bracket assembly)
-* Screws:
-* Lock Nuts: 
+* Screws: https://www.aliexpress.com/item/1005009237990148.html  
+  <sup>M2 Thread / Length 10 mm / Qty 4 required
+  </sup>
+* Lock Nuts: https://www.aliexpress.com/item/1005008314277777.html
+  <sup>M2 Thread / Qty 4 required
+  </sup>
 ### Washers  
-
+* For PCB protection: https://www.aliexpress.com/item/1005004627931370.html  
+  <sup>M3 x 6 mm / M4 x 8 mm
+  </sup>
 ### Nuts  
 
 ### Lock Nuts  
