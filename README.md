@@ -229,7 +229,7 @@ Even worst: I discovered that many other adapters for Slim CD-Roms are also “g
 Not good news for my “OCD” and obsession for tidy cable management… :persevere:
 
 
-## Bolts, Nuts, and Standard Fasteners  
+## Screws, Nuts, and Standard Fasteners  
 
 In this section, we will try to provide the list and links to the required standard fasteners.  
 
