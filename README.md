@@ -203,7 +203,7 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 * <b>Modular PSU</b> (Metalfish Flex 300W):  https://www.aliexpress.com/item/1005010151665903.html
 
 ![](./PICTURES/PICS-ILLUSTR/Standard_and_Modular_PSUs.jpg)  
-Although the Case should be able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins), such as: https://www.aliexpress.com/item/1005009667976772.html  
+Although the Case should be able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
 ## Bolts, Nuts, and Standard Fasteners  
