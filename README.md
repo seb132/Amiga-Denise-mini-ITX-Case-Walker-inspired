@@ -206,6 +206,26 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 Although the Case should be able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
+## CD-Rom TEAC CD-224E-R  
+
+After several attempts to install a 5.25” CD-Rom in the case, I finally dropped the idea, as I couldn’t find a nice solution for its integration, and it was making the case too big for my idea of a mini-ITX Amiga…  
+
+Then I thought: “What about a Slim-CD-Rom?”  
+
+I knew the TEAC CD-224E is compatible with the Amiga (it is a 24X IDE CD-Rom, and not a CD-Burner though, but I can live with that), and I had one in hand that I could model rapidly, so I started to tinkle with its location, until I decided to install it at the bottom of the case, on the MAIN_LOWER_PART.  
+
+Because I thought it was a great idea, I used the 44-Pin IDE connector position, at the back of the CD, as a longitudinal reference for the IDE ribbon cable, and I aligned all the connectors to that reference, again for cable management purpose: the CD-Rom’s IDE connector, the CF-to-IDE adapter’s connector, and the 68030-accelerator board’s IDE connector.  
+
+Since the TF536 also has a 44-Pin IDE connector, the location of the CD-Rom and the design of the CPU Relocator have been adjusted to match and directly align all the connectors.
+For the 68030-TKv2, which has a 40-Pin IDE connector onboard, I decided to design a small IDE-type connector changer PCB, so I could align a 44-Pin IDE connector, with all the other devices and with the IDE ribbon cable, even for this board.  
+
+What I didn’t know at that time, while freezing the location of all components in the case, is that the “Desktop Adapter” (the name for the small PCB at the back of the Slim CD-Rom which has the IDE connector attached to it), was a generic model with no specific reference that I can easily share so people can be sure it will fit the same way in their own cases.  
+
+Even worst: I discovered that many other adapters for Slim CD-Roms are also “generic” and have their IDE connectors at various other locations on the Desktop Adapter, even for the same model of CD-Rom!  
+
+Not good news for my “OCD” and obsession for tidy cable management… :persevere:
+
+
 ## Bolts, Nuts, and Standard Fasteners  
 
 In this section, we will try to provide the list and links to the required standard fasteners.  
