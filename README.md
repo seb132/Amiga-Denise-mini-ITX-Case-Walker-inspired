@@ -211,7 +211,7 @@ Although the Case should be able to accommodate both models, my preference goes 
 
 ## Ventilation of the Case  
 
-A large and thin NOCTUA fan (model NF-A9x14-PWM), is installed at the bottom of the case.  
+A large and thin NOCTUA fan (model <b>NF-A9x14-PWM</b>), is installed at the bottom of the case.  
 
 With its 92 mm diameter but only 15 mm thick, this fan is not blowing air under DENISE (she is not Marylin Monroe!) but is extracting air out of the Walker Case.  
 
