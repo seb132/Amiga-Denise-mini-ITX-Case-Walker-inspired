@@ -298,6 +298,8 @@ You can source it on the same link than the M2 Bolts (and you'll have plenty of 
 
 ## Other Parts required before Final Assembly
 
+In this section, we will provide the list and links to the other items, hardware and equipment required in the DENISE Walker Case.  
+
 ### Switches  
 * ON/OF Switch: https://www.aliexpress.com/item/1005009242656603.html  
   <sup>Diam.12 mm / Blue LED / ON/OFF logo / 12-24V / Momentary or Locking (to be confirmed)  
