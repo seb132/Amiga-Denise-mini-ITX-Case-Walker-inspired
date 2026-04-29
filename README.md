@@ -216,14 +216,19 @@ In particular because the brass inserts used are blind, it is important to use s
 * For DENISE motherboard (qty 4 required): https://www.aliexpress.com/item/1005002952338852.html  
   <sup>M4 Thread / Length 6 mm
   </sup>
+* For the Amp & ClockPort Breakout PCB (qty 3 required): same link  
+  <sup>M3 Thread / Length 6 mm
+  </sup> 
 ### M4 Thumb Screws  
-* To lock the case (qty 2 required): https://www.aliexpress.com/item/1005008677373301.html
+* To lock the case (qty 2 required): https://www.aliexpress.com/item/1005008677373301.html  
   <sup>Anodized Black / M4 Thread / Length 8 mm
   </sup>
+
 ### M4 Screws  
 * For DENISE motherboard (qty 4 required): https://www.aliexpress.com/item/1005004389231856.html  
   <sup>Anodized Purple / M4 Thread / Length 6 mm
   </sup>
+
 ### M3 Screws  
 * For all 3D print / 3D print assemblies: https://www.aliexpress.com/item/1005009291623750.html  
   <sup>M4 Thread / Various Lengths: 6 mm,  8 mm and 10 mm
@@ -231,22 +236,27 @@ In particular because the brass inserts used are blind, it is important to use s
 *  For all PCB installation on the Case: https://www.aliexpress.com/item/1005004389231856.html  
   <sup>Anodized "PCB Colour" / M3 Thread / Length 6 mm
   </sup>
+
 ### M2 Bolts  
+
 For CF Card Bracket assembly, a total of 4 bolts is required (Screw + Nut):  
+
 * Screws: https://www.aliexpress.com/item/1005009237990148.html  
   <sup>M2 Thread / Length 10 mm / Qty 4 required
   </sup>
 * Lock Nuts: https://www.aliexpress.com/item/1005008314277777.html  
   <sup>M2 Thread / Qty 4 required
   </sup>
+
 ### Washers  
 * For PCB protection: https://www.aliexpress.com/item/1005004627931370.html  
   <sup>M3 x 6 mm / M4 x 8 mm
   </sup>
-### Nuts  
 
 ### Lock Nuts  
 
+You will need 1x M3 Lock Nut to attache ONE of the 3x M3 stand-offs required to mount the Amp & ClockPort Breakout PCB.  
+You can source it on the same link than the M2 Bolts (you'll have plenty of spares for future projects! :laughing: ).  
 
 ## Other Parts required before Final Assembly
 
