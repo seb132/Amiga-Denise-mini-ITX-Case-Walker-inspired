@@ -197,12 +197,12 @@ My only recommendations: make sure the surfaces are clean and dry before to proc
 ## Power Supply  
 The Walker Case has been designed to be powered with a Flex-ATX 1U mini-PSU.  
 
-Particularly, the 2 following models have been 3D modelled durinmg the design of the Case:  
+Particularly, the 2 following models have been 3D modelled during the design of the Case:  
 
 * Standard PSU (FSP270-60LE): https://www.aliexpress.com/item/1005008487967660.html  
 * Modular PSU (Metalfish Flex 300W):  https://www.aliexpress.com/item/1005010151665903.html  
 
-Although the Case should be able to accomodate both models (I think), my preference went to the modular one due to cable management considerations. On that purpose, we we are recommending the use of a short ATX power cable (14 Pins to 24 Pins), such as this model: https://www.aliexpress.com/item/1005009667976772.html  
+Although the Case should be able to accommodate both models (I think), my preference went to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins), such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
 ## Bolts, Nuts, and Standard Fasteners  
