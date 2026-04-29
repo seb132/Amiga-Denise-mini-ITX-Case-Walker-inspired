@@ -39,6 +39,8 @@ And the following people for their Open-Source Amiga projects:
 
 ## Specifications  
 
+![](./PICTURES/PICS-ILLUSTR/Specifications.jpg)  
+
 *	DENISE mini-ITX motherboard (170 mm x 170 mm) – the Amiga 500+ ECS replica;  
 
 *	Power Supply: flex-ATX 1U;  
