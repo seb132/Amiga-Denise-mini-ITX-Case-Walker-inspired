@@ -230,10 +230,10 @@ In particular because the brass inserts used are blind, it is important to use s
   </sup>
 
 ### M3 Screws  
-* For all 3D print / 3D print assemblies: https://www.aliexpress.com/item/1005009291623750.html  
+* For all assemblies of 3D print parts: https://www.aliexpress.com/item/1005009291623750.html  
   <sup>M4 Thread / Various Lengths: 6 mm,  8 mm and 10 mm
   </sup>
-*  For all PCB installation on the Case: https://www.aliexpress.com/item/1005004389231856.html  
+*  For all PCB mounting in the Case: https://www.aliexpress.com/item/1005004389231856.html  
   <sup>Anodized "PCB Colour" / M3 Thread / Length 6 mm
   </sup>
 
