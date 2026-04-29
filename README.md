@@ -165,7 +165,7 @@ If you are printing the Walker Replica facia, we recommend to print the CD-Rom a
 
 If you intend to use other manufacturers, or materials, you will be on your own as to the quality outcome, and to the eventual needs to modify the design, for example to increase the mechanical stiffnesses, or to adjust the holes receiving the brass inserts. Unfortunately, we will not support any process we haven’t validated ourselves.  
 
-<i><ins>Note:</ins> as the return of experience from the Amiga Community will grow, I may or may not include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
+<i><ins>Note:</ins> as the return of experience from the Amiga Community will grow, I may include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
 
 
 ## Brass Inserts installation  
