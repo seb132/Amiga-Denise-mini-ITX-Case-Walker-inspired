@@ -209,6 +209,16 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 Although the Case should be able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
+## Ventilation of the Case  
+
+A large and thin NOCTUA fan (model NF-A9x14-PWM), is installed at the bottom of the case.  
+
+With its 92 mm diameter but only 15 mm thick, this fan is not blowing air under DENISE (she is not Marylin Monroe!) but is extracting air out of the Walker Case.  
+
+The natural circulation of air and the airflow is coming from the front of the case, allowed through the gills above the OpenFlops / Gotek PCB.  
+![](./PICTURES/PICS-ILLUSTR/HR_Noctua_Fan_under_the_Case.jpg)  
+
+
 ## CD-Rom TEAC CD-224E-R  
 
 After several attempts to install a 5.25” CD-Rom in the case, I finally dropped the idea, as I couldn’t find a nice solution for its integration, and it was making the case too big for my idea of a mini-ITX Amiga…  
