@@ -195,7 +195,7 @@ My only recommendations: make sure the surfaces are clean and dry before to proc
 
 
 ## Power Supply  
-The Walker Case has been designed to be powered with a Flex-ATX 1U mini-PSU.  
+The Walker Case has been designed to be powered by a Flex-ATX 1U mini-PSU.  
 
 More specifically, the 2 following PSUs have been modelled for the 3D design of the Case:  
 
