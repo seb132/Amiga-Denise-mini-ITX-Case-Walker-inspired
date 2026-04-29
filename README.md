@@ -216,7 +216,7 @@ A large and thin NOCTUA fan (model NF-A9x14-PWM), is installed at the bottom of 
 With its 92 mm diameter but only 15 mm thick, this fan is not blowing air under DENISE (she is not Marylin Monroe!) but is extracting air out of the Walker Case.  
 
 The natural circulation of air and the airflow is coming from the front of the case, allowed through the gills above the OpenFlops / Gotek PCB.  
-![](./PICTURES/PICS-ILLUSTR/HR_Noctua_Fan_under_the_Case.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Noctua_Fan_under_the_Case.jpg)  
 
 
 ## CD-Rom TEAC CD-224E-R  
