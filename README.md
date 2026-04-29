@@ -279,7 +279,7 @@ For the CF Card Bracket assembly, a total of 4 bolts is required (Screw + Nut):
 ### Lock Nuts  
 You will need 1x M3 Lock Nut to attach ONE of the 3x M3 stand-offs required to mount the Amp & ClockPort Breakout PCB on the PSU_TRANSVERSAL_BRACKET.  
 
-You can source it on the same link than the M2 Bolts (you'll have plenty of spares for future projects! :laughing: ).  
+You can source it on the same link than the M2 Bolts (and you'll have plenty of spares for future projects! :laughing: ).  
 
 
 ## Other Parts required before Final Assembly
