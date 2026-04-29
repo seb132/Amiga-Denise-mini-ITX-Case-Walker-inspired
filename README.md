@@ -26,6 +26,8 @@ This project would have never been possible without the personal involvement of 
 
 *	<b>MrA.</b> for being the father of DENISE, taking the challenge of the mini-ITX form-factor to its utmost limits, and for accepting to provide me with some key design elements of his project that I needed to model the motherboard as precisely and realistically as possible;  
 
+![](./PICTURES/PICS-ILLUSTR/Denise 3D_v15.jpg)  
+
 And the following people for their Open-Source Amiga projects:  
 
 * <b>SukkoPera</b> for the fantastic [OpenFlops](https://github.com/SukkoPera/OpenFlops) Gotek drive;  
