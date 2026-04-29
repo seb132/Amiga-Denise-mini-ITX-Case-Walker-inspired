@@ -206,7 +206,7 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 * <b>Modular PSU</b> (Metalfish Flex 300W):  https://www.aliexpress.com/item/1005010151665903.html
 
 ![](./PICTURES/PICS-ILLUSTR/Standard_and_Modular_PSUs.jpg)  
-Although the Case should be able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
+Although the Case is able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
 ## Ventilation of the Case  
@@ -226,6 +226,8 @@ After several attempts to install a 5.25” CD-Rom in the case, I finally droppe
 Then I thought: “What about a Slim-CD-Rom?”  
 
 I knew the TEAC CD-224E is compatible with the Amiga (it is a 24X IDE CD-Rom, and not a CD-Burner though, but I can live with that), and I had one in hand that I could model rapidly, so I started to tinkle with its location, until I decided to install it at the bottom of the case, on the MAIN_LOWER_PART.  
+
+![](./PICTURES/PICS-ILLUSTR/TEAC_CD-224E-R_with_Logo.jpg)  
 
 Because I thought it was a great idea, I used the 44-Pin IDE connector position, at the back of the CD, as a longitudinal reference for the IDE ribbon cable, and I aligned all the connectors to that reference, again for cable management purpose: the CD-Rom’s IDE connector, the CF-to-IDE adapter’s connector, and the 68030-accelerator board’s IDE connector.  
 
