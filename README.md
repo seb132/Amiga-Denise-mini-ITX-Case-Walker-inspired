@@ -108,7 +108,7 @@ For those who do not want or do not need the speakers and the internal Amplifier
 Of course, these fake devices’ bezels have also been put to scale (80% of their original sizes), and cannot be replaced to mount the real devices, which wouldn’t fit in the case anyway.  
 
 I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy drive in the design, but the case ended up being way too large for my taste, and too far from the mini-ITX spirit of the project...    
-
+![](./PICTURES/PICS-ILLUSTR/Case_Facias.jpg)  
 
 ## Case Manufacturing - 3D printing the parts  
 
