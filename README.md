@@ -203,7 +203,7 @@ The dimensions of the holes have been optimized for the installation of the foll
 * M3: ref. A09-40-03 (M3x OD5mm, length 6 mm);  
 *	M4: ref. A09-40-02 (M4x OD6mm, length 6 mm).  
 
-![](./PICTURES/PICS-ILLUSTR/Case_Facias.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Inserts.jpg)  
 
 In total, <b>27 x M3</b> inserts and <b>6 x M4</b> inserts are required to complete the preparation before assembling the case. Some of them are unfortunately not easy to install, and I may revisit the design, in particular of the MAIN_UPPER_PART to reverse the access to the screw holding the Amplifier in place.  
 
