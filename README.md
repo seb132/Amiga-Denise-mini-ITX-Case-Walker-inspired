@@ -53,7 +53,7 @@ And the following people for their Open-Source Amiga projects:
 
 *	Stereo speakers: onboard 1.5” speakers, powered by an internal 2x 3W analogue Amplifier;  
 
-*	Specific CPU relocator board, also relocating the Denise ECS video chip, inspired from "Ginger" – the relocator allows for the installation of ‘030 accelerator cards such as the TF536 from TerribleFire or the 68030-TKv2 from Matze; the Relocator specific PCB also onboards all the electronic components to provide a separate ClockPort, and the components of a RGB2HDMI, ready to install a Pi0 for 31kHz compatible display (HDMI connection at the rear, on the same breakout PCB carrying the external floppy port);  
+*	Specific CPU relocator board, also relocating the Denise ECS video chip, inspired from "Ginger" – the relocator allows for the installation of ‘030 accelerator cards such as the TF536 from <b>TerribleFire</b> or the 68030-TKv2 from <b>Matze</b>; the Relocator specific PCB also onboards all the electronic components to provide a separate ClockPort, and the components of a RGB2HDMI, ready to install a Pi0 for 31kHz compatible display (HDMI connection at the rear, on the same breakout PCB carrying the external floppy port);  
 
 *	2x ZorroII expansion cards, baseline of the project: RTG through a GBAPII+ Mini board re-designed by <b>Mr.A.</b>, and LAN/Ethernet through an Ariadne2 compatible board from Enterlogic;  
 
@@ -96,33 +96,35 @@ To date:</b>
 In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower. It is currently under investigation to INCLUDE onto its PCB, all the components of the FrameThrower, similarly to its primary version, onboarding a RGBtoHDMI…  
 
 The design of the PiStorm version of the CPU Relocator is only at the early stages of the schematics, although it has been completed in the 3D modelling for space allocation.  
+
 ![](./PICTURES/PICS-ILLUSTR/CPU_Relocator_PiStorm.jpg)  
 
 
 ## Facia Designs  
 
-The Official fascia design includes the openings for the speakers, and for the volume button of the analogue Amplifier.  
+The Official facia design includes the openings for the speakers, and for the volume button of the analogue Amplifier.  
 
 It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo.  
 
 A recessed rectangular area of 50 mm x 13 mm, on the bottom right corner of the facia, allows for a standard "Commodore Amiga" label to be custom-made by third-party talented artists (<b>Badgeman</b>, etc.).  
 
-For those who do not want or do not need the speakers and the internal Amplifier, an alternative fascia design is proposed, with a faithful version of the Amiga Walker prototype design, including a 5.25” CD-Rom and a 3.5” floppy bezels.  
+For those who do not want or do not need the speakers and the internal Amplifier, an alternative facia design is proposed, with a faithful version of the Amiga Walker prototype design, including a 5.25” CD-Rom and a 3.5” floppy bezels.  
 
 Of course, these fake devices’ bezels have also been put to scale (80% of their original sizes), and cannot be replaced to mount the real devices, which wouldn’t fit in the case anyway.  
 
-I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy drive in the design, but the case ended up being way too large for my taste, and too far from the mini-ITX spirit of the project...    
+I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy drive in the design, but the case ended up being way too large for my taste, and too far from the mini-ITX spirit of the project...  
+
 ![](./PICTURES/PICS-ILLUSTR/Case_Facias.jpg)  
 
 ## Case Manufacturing - 3D printing the parts  
 
 All the STL files you need are in the [STL](./STL/) folder and sub-folders of this repository.  
 
-The sub-folders contain principally the 2 versions of the available fascia, and a TOOLS folder which we will explain further.  
+The sub-folders contain principally the 2 versions of the available facias, and a TOOLS folder which we will explain further.  
 
 For the LAN flange cover, you will have to choose the version “L” if you want to install the LAN card in the furthest Zorro Port or the version “R” if your LAN card will be in the closest Zorro Port.  
 
-Once you have chosen the front fascia you want for your own case, you will need to 3D print the following parts, in the following quantities:  
+Once you have chosen the front facia you want for your own case, you will need to 3D print the following parts, in the following quantities:  
 
 ### <ins>MAIN PARTS</ins>  
 
@@ -186,7 +188,7 @@ You will need:
 *	 <b>1 x M3</b> insert on each PSU_VERTICAL_BRACKETS (so 2 in total);  
 *	 <b>2 x M3</b> inserts on the PSU_TRANSVERSAL_BRACKET;  
 *	 <b>4 x M3</b> inserts on each SPEAKERS_BACK_PLATES (so 8 in total);  
-*	 <b>3 x M3</b> inserts on the main part of any FASCIA you are printing.
+*	 <b>3 x M3</b> inserts on the main part of any FACIA you are printing.
 
 In total, <b>27 x M3</b> inserts and <b>6 x M4</b> inserts are required to complete the preparation before assembling the case. Some of them are unfortunately not easy to install, and I may revisit the design, in particular of the MAIN_UPPER_PART to reverse the access to the screw holding the Amplifier in place.  
 
@@ -336,7 +338,7 @@ I will add some link here when I'll confirm that the ones I bought for this proj
 ## Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
 *	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
-*	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front fascia possible, which are swappable.  
+*	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front facia possible, which are swappable.  
 
 The 2 parts of the case are locked together by 2x M4 Thumb Screws at the rear of the case, after they have been pre-assembled and secured through the 6x “L-shaped” tabs distributed all around the contact frame.  
 
