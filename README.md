@@ -75,7 +75,7 @@ And the following people for their Open-Source Amiga projects:
 <b>DISCLAIMER #1: this project is still few months away from being completed!  
 Building this case <ins>today</ins> is at your own risks and costs!  
 
-DISCLAIMER #2: printing these parts at JLCPCB is expensive!
+DISCLAIMER #2: printing these parts at JLCPCB is <ins>expensive</ins>!
 To date, over $1,200 AU has been spent in printing trials and design validations, and over the same sum of AliExpress parts for this project!  
 And we still haven't produced the many little PCBs required for the Case.  
 Again, feel free to follow-up on Discord and here to see how we are progressing and if you are happy with the status of the development before to engage too many $$$ into it...
