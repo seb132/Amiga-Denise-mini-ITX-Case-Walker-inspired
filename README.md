@@ -218,8 +218,8 @@ Once 3D printed, some of the resin parts will require M3 or M4 brass inserts to 
 The dimensions of the holes have been optimized for the installation of the following inserts:  
 
 *	AliExpress Link: https://www.aliexpress.com/item/1005009609935500.html  
-* M3: ref. A09-40-03 (M3x OD5mm, length 6 mm);  
-*	M4: ref. A09-40-02 (M4x OD6mm, length 6 mm).  
+    * M3: ref. A09-40-03 (M3x OD5mm, length 6 mm);  
+    *	M4: ref. A09-40-02 (M4x OD6mm, length 6 mm).  
 
 ![](./PICTURES/PICS-ILLUSTR/Inserts.jpg)  
 
