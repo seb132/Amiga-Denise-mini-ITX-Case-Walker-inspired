@@ -172,11 +172,26 @@ If you intend to use other manufacturers, or materials, you will be on your own 
 <i><ins>Note:</ins> as the return of experience from the Amiga Community will grow, I may include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
 
 
+## Parts preparation  
+
+If you’ve been printing the parts with JLCPCB in their JLC Black Resin, the exposed surfaces should be cosmetically excellent, with no need for further action.  
+
+However, their surface preparation process is slightly “oily”, so the holes for installation of brass inserts (see next section) will require a proper cleaning – I recommend alcohol (IPA), applied with a cotton swab and dried with the other side, to make sure the bonding process will be as good a s possible.  
+
+The MAIN_LOWER_PART though, has been designed with an added stiffening grid, to limit the warping of the part during 3D printing (the first attempts to print this shoe box – no pun intended – were indeed quite spectacularly warped along the longitudinal axis…).  
+
+This stiffening grid (in red below) can be snapped-off with a pair of cutting pliers. Do not cut too close to the part you want to keep, or the brittleness of the resin may take a chip off the part you want to keep (it is not a drama as it is a hidden area when assembled, but still…).  
+
+![](./PICTURES/PICS-ILLUSTR/MAIN_LOWER_PART_Snap-off.jpg)  
+
+If a piece of the stiffening structure is still attached to the MAIN_LOWER_PART, its design includes a weak point on the area where it connects to the part, so just bend it vertically and it will snap-off neatly… or use a small saw or a DREMEL, if you want to be more careful.  
+
+
 ## Brass Inserts installation  
 
 Once 3D printed, some of the resin parts will require M3 or M4 brass inserts to be glued to them, in order to assemble the case, or to attach the PCBs to the case.  
 
-The dimensions of the holes have been optimized for the perfect installation of the following inserts:  
+The dimensions of the holes have been optimized for the installation of the following inserts:  
 
 *	AliExpress Link: https://www.aliexpress.com/item/1005009609935500.html  
 * M3: ref. A09-40-03 (M3x OD5mm, length 6 mm);  
@@ -189,6 +204,8 @@ You will need:
 *	 <b>2 x M3</b> inserts on the PSU_TRANSVERSAL_BRACKET;  
 *	 <b>4 x M3</b> inserts on each SPEAKERS_BACK_PLATES (so 8 in total);  
 *	 <b>3 x M3</b> inserts on the main part of any FACIA you are printing.
+
+![](./PICTURES/PICS-ILLUSTR/MAIN_LOWER_PART_Inserts.jpg)  
 
 In total, <b>27 x M3</b> inserts and <b>6 x M4</b> inserts are required to complete the preparation before assembling the case. Some of them are unfortunately not easy to install, and I may revisit the design, in particular of the MAIN_UPPER_PART to reverse the access to the screw holding the Amplifier in place.  
 
@@ -210,6 +227,7 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 * <b>Modular PSU</b> (Metalfish Flex 300W):  https://www.aliexpress.com/item/1005010151665903.html
 
 ![](./PICTURES/PICS-ILLUSTR/Standard_and_Modular_PSUs.jpg)  
+
 Although the Case is able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
