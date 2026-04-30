@@ -102,12 +102,12 @@ For the best experience with the Denise Walker Case, please follow the recommend
 
 *	<b>DENISE motherboard</b>: the front connectors PWR, RST, LED, as well as the jumpers JP2 and JP3 can be advantageously replaced by 90 degrees angled versions, for easier access with the jumpers or the DuPont cables, once the case is fully assembled:
 
-    *	PWR/RST/LED connector: Adam Tech ref. PH1RB-06-UA:  
+    *	PWR/RST/LED connector: Adam Tech ref. <b>PH1RB-06-UA</b>  
 
         *	Digikey: [2057-PH1RB-06-UA-ND](https://www.digikey.com.au/en/products/detail/adam-tech/ph1rb-06-ua/9830592)  
         *	Mouser: [737-PH1RB-06-UA](https://au.mouser.com/ProductDetail/Adam-Tech/PH1RB-06-UA?qs=HoCaDK9Nz5ena%252ButqymsXQ%3D%3D)  
 
-    *	JP2/JP3 connector: Adam Tech ref. PH2RA-04-UA:  
+    *	JP2/JP3 connector: Adam Tech ref. <b>PH2RA-04-UA</b>  
 
         *	Digikey: [2057-PH2RA-04-UA-ND](https://www.digikey.com.au/en/products/detail/adam-tech/PH2RA-04-UA/9830448)  
         *	Mouser: [737-PH2RA-04-UA](https://au.mouser.com/ProductDetail/Adam-Tech/PH2RA-04-UA?qs=HoCaDK9Nz5cRl%2FbR7CiGNQ%3D%3D)  
