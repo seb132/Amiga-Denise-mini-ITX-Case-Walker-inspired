@@ -260,7 +260,7 @@ With its 92 mm diameter but only 15 mm thick, this fan is not blowing air under 
 
 The natural circulation of air and the airflow is coming from the front of the case, allowed through the gills above the OpenFlops / Gotek PCB.  
 
-![](./PICTURES/PICS-ILLUSTR/Noctua_Fan_under_the_Case_Arrows.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Noctua_Fan_under_the_Case_Arrows_Blue.jpg)  
 
 
 ## CD-Rom TEAC CD-224E-R  
