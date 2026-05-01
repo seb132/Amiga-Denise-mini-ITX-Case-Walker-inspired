@@ -232,9 +232,9 @@ The chosen inserts are blind, to prevent the risk of polluting the threads with 
 
 To glue the inserts in place, you can either use Cyanoacrylates (instant super-glue) or some bi-components Epoxy glue, whatever you are comfortable with. There are tutorials available on the Internet to decide what suits you better.  
 
-My only recommendations: make sure the surfaces are clean and dry before to proceed, always use the minimum glue possible, push the inserts right to the bottom of their holes (the insert should not protrude from its hole<b><sup>1</sup></b>), and wipe and clean any excess of glue before it dries.  
+My only recommendations: make sure the surfaces are clean and dry before to proceed, always use the minimum glue possible, push the inserts right to the bottom of their holes (the insert should not protrude from its hole<b><sup>2</sup></b>), and wipe and clean any excess of glue before it dries.  
 
-<b><sup>1</sup></b> <sub><i>if the insert is protruding from its hole, it is probably because the Epoxy glue you are using is too thick and cannot flow out of the hole when pushing the insert in.</i></sub>
+<b><sup>2</sup></b> <sub><i>if the insert is protruding from its hole, it is probably because the Epoxy glue you are using is too thick and cannot flow out of the hole when pushing the insert in.</i></sub>
 
 You will need:  
 
@@ -394,6 +394,34 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
 
 ### LED Strips  
 I will add some link here when I'll confirm that the ones I bought for this project are OK... :sweat_smile:  
+
+
+## The required other PCBs  
+
+To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of nobodyisinocent.
+Those PBCs are:  
+
+*	The Mega CPU Relocator:
+
+
+
+•	The OpenFlops “Denise Walker Edition”;
+
+
+
+•	The Rear VGA/Floppy/HDMI Breakout ;
+
+
+
+•	The ClockPort & Amp Breakout;
+
+
+
+•	(optional) The IDE Changer TK Adapter (only if your accelerator board is a 68030-TKv2 from Matze).
+
+
+
+All production information (Gerbers, Locators, and BOMs) are freely available on the respective repositories.  
 
   
 ## Putting your Denise Walker Case together...  
