@@ -128,7 +128,7 @@ The design of the PiStorm version of the CPU Relocator is only at the early stag
 
 The Official facia design includes the openings for the speakers, and for the volume button of the analogue Amplifier.  
 
-It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo<sub>1<//sub>.  
+It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo<b><sup>1</sup></b>.  
 
 A recessed rectangular area of 50 mm x 13 mm, on the bottom right corner of the facia, allows for a standard "Commodore Amiga" label to be custom-made by third-party talented artists (<b>Badgeman</b>, etc.).  
 
@@ -139,6 +139,9 @@ Of course, these fake devices’ bezels have also been put to scale (80% of thei
 I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy drive in the design, but the case ended up being way too large for my taste, and too far from the mini-ITX spirit of the project...  
 
 ![](./PICTURES/PICS-ILLUSTR/Case_Facias.jpg)  
+
+<b><sup>1</sup></b> <sub><i>All credits to the beautiful DENISE logo must go to its creator: [Andréas Söderberg](https://andreas-soderberg.se/).</i></sub>  
+
 
 ## Case Manufacturing - 3D printing the parts  
 
