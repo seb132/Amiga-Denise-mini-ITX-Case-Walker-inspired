@@ -385,7 +385,7 @@ I will add some link here when I'll confirm that the ones I bought for this proj
 
 
 ## The required other PCBs  
-To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of nobodyisinocent.
+To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of <b>nobodyisinocent</b>.
 Those PBCs are:  
 
 *	The <b>Mega CPU Relocator</b>:  
@@ -409,7 +409,11 @@ Those PBCs are:
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 All production information (Gerbers, Locators, BOMs...) are freely available on the respective repositories.  
+Thanks [nobodyisinocent](https://github.com/nobodyisinocent)!  
 
+<p align="center">
+  <img src="./PICTURES/PICS-ILLUSTR/Tuxbar81.jpg" width="640" alt="nobodyisinocent" />
+</p>
   
 ## Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
