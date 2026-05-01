@@ -128,7 +128,7 @@ The design of the PiStorm version of the CPU Relocator is only at the early stag
 
 The Official facia design includes the openings for the speakers, and for the volume button of the analogue Amplifier.  
 
-It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo.  
+It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo<sub>1<//sub>.  
 
 A recessed rectangular area of 50 mm x 13 mm, on the bottom right corner of the facia, allows for a standard "Commodore Amiga" label to be custom-made by third-party talented artists (<b>Badgeman</b>, etc.).  
 
