@@ -409,6 +409,7 @@ Those PBCs are:
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 All production information (Gerbers, Locators, BOMs...) are freely available on the respective repositories.  
+
 Thanks [nobodyisinocent](https://github.com/nobodyisinocent)!  
 
 <p align="center">
