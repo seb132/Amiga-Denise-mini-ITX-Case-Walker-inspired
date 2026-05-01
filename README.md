@@ -425,6 +425,8 @@ The 2 parts of the case are locked together by 2x M4 Thumb Screws at the rear of
 
 The MAIN_UPPER_PART assembly is first dropped in place on the MAIN_LOWER_PART assembly, and then slid forward, before to be locked in place with the 2x rear screws.  
 
+![](./PICTURES/PICS-ILLUSTR/Assembly.jpg)  
+
 Before to reach to this final moment and close the DENISE WALKER CASE, here is how we suggest you proceed to the preparation of each sub-assemblies, cables, PCBs and various components that are required to complete this project:  
 
 
