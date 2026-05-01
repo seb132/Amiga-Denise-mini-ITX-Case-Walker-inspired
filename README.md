@@ -410,7 +410,7 @@ Those PBCs are:
 
 All production information (Gerbers, Locators, BOMs...) are freely available on the respective repositories.  
 
-Thanks [nobodyisinocent](https://github.com/nobodyisinocent)!  
+Thanks [nobodyisinocent](https://github.com/nobodyisinocent)! :blush:  
 
 <p align="center">
   <img src="./PICTURES/PICS-ILLUSTR/Tuxbar81.jpg" width="640" alt="nobodyisinocent" />
