@@ -4,7 +4,7 @@
 A 3D printed case inspired by and a tribute to the Commodore Walker last Amiga computer.  
 
 
-## Context  
+## 1. Context  
 This case has been designed specifically for the “Denise”, the Mini-ITX form factor replica of the Commodore Amiga 500+, re-created by MrA. and distributed by Enterlogic.  
 
 More information on the Denise project is available on the following link: [https://www.enterlogic.se/](https://www.enterlogic.se/?page_id=180).  
@@ -16,7 +16,7 @@ The design of this case is loosely inspired by the shapes of the Amiga Walker, t
 The dimensions of the original Walker prototype have been roughly reduced to 80% in all directions, allowing the case to sit nicely on an A4 size footprint.  
 
 
-## Credits  
+## 2. Credits  
 This project would have never been possible without the personal involvement of key people in the amazing Amiga community:  
 
 *	<b>Tuxbar81</b>, akka [nobodyisinocent](https://github.com/nobodyisinocent), for having built my Denise and, after that, for being an essential contributor to this project, with his ideas and skills to design on KiCAD, and build every single PCB required on this project;  
@@ -36,7 +36,7 @@ And the following people for their Open-Source Amiga projects:
 * <b>c0pperdragon</b>, <b>hogetlet67</b>, and <b>solarmon</b> for the [RGBtoHDMI](https://github.com/solarmon/RGBtoHDMI) revolution!  
 
 
-## Specifications  
+## 3.Specifications  
 ![](./PICTURES/PICS-ILLUSTR/Specifications.jpg)  
 
 *	DENISE mini-ITX motherboard (170 mm x 170 mm) – the Amiga 500+ ECS replica;  
@@ -68,7 +68,7 @@ And the following people for their Open-Source Amiga projects:
 •	…  
 
 
-## Project Status :+1:  
+## 4. Project Status :+1:  
 <b>DISCLAIMER #1: this project is still few months away from being completed!  
 Building this case <ins>today</ins> is at your own risks and costs!  
 
@@ -93,7 +93,7 @@ To date:</b>
 -- The PCB "IDE Connector Changer" design is IN PROGRESS (for TK board);
 ```
 
-## Boards Configurations & Modififcations  
+## 5. Boards Configurations & Modififcations  
 For the best experience with the Denise Walker Case, please follow the recommendations below:  
 
 *	<b>DENISE motherboard</b>: the front connectors PWR, RST, LED, as well as the jumpers JP2 and JP3 can be advantageously replaced by 90 degrees angled versions, for easier access with the jumpers or with the DuPont cables connected to the front switches, once the case is fully assembled:
@@ -111,7 +111,7 @@ For the best experience with the Denise Walker Case, please follow the recommend
 *	<b>Accelerator Boards</b>: the IDE port of the TF536 or the 68030-TKv2 must be buffered for the long ribbon IDE cable to function properly with 2x devices (CF-to-IDE and CD-ROM).  
 
 
-## CPU Relocator  
+## 6. Mega CPU Relocator  
 In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower. It is currently under investigation to INCLUDE onto its PCB, all the components of the FrameThrower, similarly to its primary version, onboarding a RGBtoHDMI…  
 
 The design of the PiStorm version of the CPU Relocator is only at the early stages of the schematics, although it has been completed in the 3D modelling for space allocation.  
@@ -119,7 +119,7 @@ The design of the PiStorm version of the CPU Relocator is only at the early stag
 ![](./PICTURES/PICS-ILLUSTR/CPU_Relocator_PiStorm.jpg)  
 
 
-## Facia Designs  
+## 7. Facia Designs  
 The Official facia design includes the openings for the speakers, and for the volume button of the analogue Amplifier.  
 
 It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo<b><sup>1</sup></b>.  
@@ -137,7 +137,7 @@ I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy d
 <b><sup>1</sup></b> <sub><i>All credits to the beautiful DENISE logo must go to its creator: [Andréas Söderberg](https://andreas-soderberg.se/).</i></sub>  
 
 
-## Case Manufacturing - 3D printing the parts  
+## 8. Case Manufacturing - 3D printing the parts  
 All the STL files you need are in the [STL](./STL/) folder and sub-folders of this repository.  
 
 The sub-folders contain principally the 2 versions of the available facias, and a TOOLS folder which we will explain further.  
@@ -192,7 +192,7 @@ If you intend to use other manufacturers, or materials, you will be on your own 
 <i><ins>Note:</ins> as the return of experience from the Amiga Community will grow, I may include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
 
 
-## Parts preparation  
+## 9. Parts preparation  
 If you’ve been printing the parts with JLCPCB in their JLC Black Resin, the exposed surfaces should be cosmetically excellent, with no need for further action.  
 
 However, their surface preparation process is slightly “oily”, so the holes for installation of brass inserts (see next section) will require a proper cleaning – I recommend alcohol (IPA), applied with a cotton swab and dried with the other side, to make sure the bonding process will be as good a s possible.  
@@ -206,7 +206,7 @@ This stiffening grid (in red below) can be snapped-off with a pair of cutting pl
 If a piece of the stiffening structure is still attached to the MAIN_LOWER_PART, its design includes a weak point on the area where it connects to the part, so just bend it vertically and it will snap-off neatly… or use a small saw or a DREMEL, if you want to be more careful.  
 
 
-## Brass Inserts installation  
+## 10. Brass Inserts installation  
 Once 3D printed, some of the resin parts will require M3 or M4 brass inserts to be glued to them, in order to assemble the case, or to attach the PCBs to the case.  
 
 The dimensions of the holes have been optimized for the installation of the following inserts:  
@@ -251,7 +251,7 @@ You will need:
 ![](./PICTURES/PICS-ILLUSTR/FACIA_Inserts.jpg)  
 
 
-## Power Supply  
+## 11. Power Supply  
 The Walker Case has been designed to be powered by a Flex-ATX 1U mini-PSU.  
 
 More specifically, the 2 following PSUs have been modelled for the 3D design of the Case:  
@@ -264,7 +264,7 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 Although the Case is able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
-## Ventilation of the Case  
+## 12. Ventilation of the Case  
 A large and thin NOCTUA fan (model <b>NF-A9x14-PWM</b>), is installed at the bottom of the case.  
 
 With its 92 mm diameter but only 15 mm thick, this fan is not blowing air under DENISE (she is not Marylin Monroe!) but is extracting air out of the Walker Case.  
@@ -274,7 +274,7 @@ The natural circulation of air and the airflow is coming from the front of the c
 ![](./PICTURES/PICS-ILLUSTR/Noctua_Fan_under_the_Case_Arrows_Blue.jpg)  
 
 
-## CD-Rom TEAC CD-224E-R  
+## 13. CD-Rom TEAC CD-224E-R  
 After several attempts to install a 5.25” CD-Rom in the case, I finally dropped the idea, as I couldn’t find a nice solution for its integration, and it was making the case too big for my idea of a mini-ITX Amiga…  
 
 Then I thought: “What about a Slim-CD-Rom?”  
@@ -295,7 +295,7 @@ Even worst: I discovered that many other adapters for Slim CD-Roms are also “g
 Not good news for my “OCD” and obsession for tidy cable management… :persevere:
 
 
-## Screws, Nuts, and other Fasteners  
+## 14. Screws, Nuts, and other Fasteners  
 In this section, we will try to provide the list and links to the required standard fasteners.  
 
 In particular because the brass inserts used are blind, it is important to use screws of the appropriate length for the various assemblies. If too long, the screw will hit the bottom of the insert, and chances are that you are going to damage the bonded assembly.  
@@ -347,7 +347,7 @@ You will need 1x M3 Lock Nut to attach ONE of the 3x M3 stand-offs required to m
 You can source it on the same link than the M2 Bolts (and you'll have plenty of spares for future projects! :laughing: ).  
 
 
-## Other Parts required before Final Assembly
+## 15. Other Parts required before Final Assembly
 
 In this section, we will provide the list and links to the other items, hardware and equipment required in the DENISE Walker Case.  
 
@@ -384,7 +384,7 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
 I will add some link here when I'll confirm that the ones I bought for this project are OK... :sweat_smile:  
 
 
-## The required other PCBs  
+## 16. Other PCBs needed  
 To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of <b>nobodyisinocent</b>.
 Those PBCs are:  
 
@@ -416,7 +416,7 @@ Thanks [nobodyisinocent](https://github.com/nobodyisinocent)! :blush:
   <img src="./PICTURES/PICS-ILLUSTR/Tuxbar81.jpg" width="640" alt="nobodyisinocent" />
 </p>
   
-## Putting your Denise Walker Case together...  
+## 17. Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
 *	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
 *	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front facia possible, which are swappable.  
