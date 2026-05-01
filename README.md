@@ -17,7 +17,6 @@ The dimensions of the original Walker prototype have been roughly reduced to 80%
 
 
 ## Credits  
-
 This project would have never been possible without the personal involvement of key people in the amazing Amiga community:  
 
 *	<b>Tuxbar81</b>, akka [nobodyisinocent](https://github.com/nobodyisinocent), for having built my Denise and, after that, for being an essential contributor to this project, with his ideas and skills to design on KiCAD, and build every single PCB required on this project;  
@@ -38,7 +37,6 @@ And the following people for their Open-Source Amiga projects:
 
 
 ## Specifications  
-
 ![](./PICTURES/PICS-ILLUSTR/Specifications.jpg)  
 
 *	DENISE mini-ITX motherboard (170 mm x 170 mm) – the Amiga 500+ ECS replica;  
@@ -71,7 +69,6 @@ And the following people for their Open-Source Amiga projects:
 
 
 ## Project Status :+1:  
-
 <b>DISCLAIMER #1: this project is still few months away from being completed!  
 Building this case <ins>today</ins> is at your own risks and costs!  
 
@@ -97,7 +94,6 @@ To date:</b>
 ```
 
 ## Boards Configurations & Modififcations  
-
 For the best experience with the Denise Walker Case, please follow the recommendations below:  
 
 *	<b>DENISE motherboard</b>: the front connectors PWR, RST, LED, as well as the jumpers JP2 and JP3 can be advantageously replaced by 90 degrees angled versions, for easier access with the jumpers or with the DuPont cables connected to the front switches, once the case is fully assembled:
@@ -116,7 +112,6 @@ For the best experience with the Denise Walker Case, please follow the recommend
 
 
 ## CPU Relocator  
-
 In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower. It is currently under investigation to INCLUDE onto its PCB, all the components of the FrameThrower, similarly to its primary version, onboarding a RGBtoHDMI…  
 
 The design of the PiStorm version of the CPU Relocator is only at the early stages of the schematics, although it has been completed in the 3D modelling for space allocation.  
@@ -125,7 +120,6 @@ The design of the PiStorm version of the CPU Relocator is only at the early stag
 
 
 ## Facia Designs  
-
 The Official facia design includes the openings for the speakers, and for the volume button of the analogue Amplifier.  
 
 It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo<b><sup>1</sup></b>.  
@@ -144,7 +138,6 @@ I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy d
 
 
 ## Case Manufacturing - 3D printing the parts  
-
 All the STL files you need are in the [STL](./STL/) folder and sub-folders of this repository.  
 
 The sub-folders contain principally the 2 versions of the available facias, and a TOOLS folder which we will explain further.  
@@ -200,7 +193,6 @@ If you intend to use other manufacturers, or materials, you will be on your own 
 
 
 ## Parts preparation  
-
 If you’ve been printing the parts with JLCPCB in their JLC Black Resin, the exposed surfaces should be cosmetically excellent, with no need for further action.  
 
 However, their surface preparation process is slightly “oily”, so the holes for installation of brass inserts (see next section) will require a proper cleaning – I recommend alcohol (IPA), applied with a cotton swab and dried with the other side, to make sure the bonding process will be as good a s possible.  
@@ -215,7 +207,6 @@ If a piece of the stiffening structure is still attached to the MAIN_LOWER_PART,
 
 
 ## Brass Inserts installation  
-
 Once 3D printed, some of the resin parts will require M3 or M4 brass inserts to be glued to them, in order to assemble the case, or to attach the PCBs to the case.  
 
 The dimensions of the holes have been optimized for the installation of the following inserts:  
@@ -274,7 +265,6 @@ Although the Case is able to accommodate both models, my preference goes to the 
 
 
 ## Ventilation of the Case  
-
 A large and thin NOCTUA fan (model <b>NF-A9x14-PWM</b>), is installed at the bottom of the case.  
 
 With its 92 mm diameter but only 15 mm thick, this fan is not blowing air under DENISE (she is not Marylin Monroe!) but is extracting air out of the Walker Case.  
@@ -285,7 +275,6 @@ The natural circulation of air and the airflow is coming from the front of the c
 
 
 ## CD-Rom TEAC CD-224E-R  
-
 After several attempts to install a 5.25” CD-Rom in the case, I finally dropped the idea, as I couldn’t find a nice solution for its integration, and it was making the case too big for my idea of a mini-ITX Amiga…  
 
 Then I thought: “What about a Slim-CD-Rom?”  
@@ -307,7 +296,6 @@ Not good news for my “OCD” and obsession for tidy cable management… :perse
 
 
 ## Screws, Nuts, and other Fasteners  
-
 In this section, we will try to provide the list and links to the required standard fasteners.  
 
 In particular because the brass inserts used are blind, it is important to use screws of the appropriate length for the various assemblies. If too long, the screw will hit the bottom of the insert, and chances are that you are going to damage the bonded assembly.  
@@ -397,31 +385,30 @@ I will add some link here when I'll confirm that the ones I bought for this proj
 
 
 ## The required other PCBs  
-
 To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of nobodyisinocent.
 Those PBCs are:  
 
-*	The Mega CPU Relocator:
+*	The <b>Mega CPU Relocator</b>:  
 
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
+•	The <b>OpenFlops “Walker Edition”</b>:  
 
-•	The OpenFlops “Denise Walker Edition”;
+![](./PICTURES/PICS-ILLUSTR/PCB_OpenFlops_Walker_Edition.jpg)  
 
+•	The <b>Rear VGA/Floppy/HDMI Breakout</b>:  
 
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
-•	The Rear VGA/Floppy/HDMI Breakout ;
+•	The <b>ClockPort & Amp Breakout</b>:  
 
+![](./PICTURES/PICS-ILLUSTR/PCB_Clockport_&_Amp.Breakout.jpg)  
 
+•	(optional) The <b>IDE Changer</b> (only if your accelerator board is a 68030-TKv2 from Matze):
 
-•	The ClockPort & Amp Breakout;
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
-
-
-•	(optional) The IDE Changer TK Adapter (only if your accelerator board is a 68030-TKv2 from Matze).
-
-
-
-All production information (Gerbers, Locators, and BOMs) are freely available on the respective repositories.  
+All production information (Gerbers, Locators, BOMs...) are freely available on the respective repositories.  
 
   
 ## Putting your Denise Walker Case together...  
