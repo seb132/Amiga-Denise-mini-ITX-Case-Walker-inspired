@@ -423,7 +423,7 @@ The case is mainly composed by 2 parts:
 
 The 2 parts of the case are locked together by 2x M4 Thumb Screws at the rear of the case, after they have been pre-assembled and secured through the 6x “L-shaped” tabs distributed all around the contact frame.  
 
-The MAIN_UPPER_PART assembly is first dropped in place on the MAIN_LOWER_PART assembly, and then slid forward, before to be locked in place with the 2x rear screws.  
+The MAIN_UPPER_PART assembly is first dropped in place on the MAIN_LOWER_PART assembly<b><sup>1</sup></b>, and then slid forward, before to be locked in place with the 2x rear screws<b><sup>2</sup></b>.  
 
 ![](./PICTURES/PICS-ILLUSTR/Assembly.jpg)  
 
