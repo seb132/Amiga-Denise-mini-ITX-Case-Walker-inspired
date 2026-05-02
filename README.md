@@ -59,13 +59,13 @@ And the following people for their Open-Source Amiga projects:
 
 *	 CF2IDE card reader, accessible from the front of the case, alternatively replaceable by SD card reader with extension cable (for SDtoIDE adapter on accelerator board, of for direct connection to the Raspberry Pi of a PiStorm…);  
 
-•	Illuminated ON/OF and Reset switches at the front of the case;  
+*	Illuminated ON/OF and Reset switches at the front of the case;  
 
-•	Case cooling through a large Noctua NF-A9x14HS thin fan (92 mm x 14 mm), mounted at the bottom of the case (can be replaced by cheap RGB Chinese fan from AliExpress);  
+*	Case cooling through a large Noctua NF-A9x14HS thin fan (92 mm x 14 mm), mounted at the bottom of the case (can be replaced by cheap RGB Chinese fan from AliExpress);  
 
-•	Undermount and internal LED strips (optional – LED strips are always ON when the machine is ON – I may change this in the future and include some switches…)  
+*	Undermount and internal LED strips (optional – LED strips are always ON when the machine is ON – I may change this in the future and include some switches…)  
 
-•	…  
+*	…  
 
 
 ## 4. Project Status :+1:  
@@ -384,27 +384,39 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
 I will add some link here when I'll confirm that the ones I bought for this project are OK... :sweat_smile:  
 
 
-## 16. Other PCBs needed  
+## 16. Other PCBs required  
 To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of <b>nobodyisinocent</b>.
 Those PBCs are:  
 
-*	The <b>Mega CPU Relocator</b>:  
+### The Mega CPU Relocator  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Mega_CPU_Relocator.jpg)  
 
-•	The <b>OpenFlops “Walker Edition”</b>:  
+### The OpenFlops “Walker Edition”  
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_OpenFlops_Walker_Edition.jpg)  
 
-•	The <b>Rear VGA/Floppy/HDMI Breakout</b>:  
+### The Rear VGA/Floppy/HDMI Breakout  
+
+This PCB adds a second line of connectors to the I/O Shield of the Denise.  
+It contains 3 different circuits:  
+
+* a DB15 VGA Port and a hardware switch, to send to a single capable monitor the video signal from the Denise Motherboard (native Amiga signal), and the RTG signal from the GBAPII+ Mini;  
+* a DB23 Floppy Port, to connect to external floppy drives;  
+* a HDMI Port, to connect the RGB-to-HDMI output, or the PiStorm / FrameThrower output, to a second monitor or to another input of the main monitor.  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
 
-•	The <b>ClockPort & Amp Breakout</b>:  
+### The ClockPort & Amp Breakout  
+
+This PCB is attached to the Bottom Part of the case. The PCB exposes a 20-Pin ClockPort, to attach various Amiga cards (designed for the <b>A314CP</b> and the <b>Picowifi</b> - other cards to be confirmed).  
+The PCB also collects all the audio signals and power supply required to feed the Analogue Amplifier through a custom-made cable and a 5-Pin Molex quick-connector (the amplifier being attached to the Top Part of the case).   
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_Clockport_&_Amp.Breakout.jpg)  
 
-•	(optional) The <b>IDE Changer</b> (only if your accelerator board is a 68030-TKv2 from Matze):
+### (optional) The IDE Changer</b> (only if your accelerator board is a 68030-TKv2 from Matze):  
+
+This PCB is optionnal, if your accelerator board is a 68030-TKv2 from Matze. It changes the IDE connector's type from 40-Pins on the accelerator card to 44-Pins, to align with the CF-to-IDE and with the CD-ROM.  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_IDE_Changer.jpg)  
 
@@ -415,8 +427,26 @@ Thanks [nobodyisinocent](https://github.com/nobodyisinocent)! :blush:
 <p align="center">
   <img src="./PICTURES/PICS-ILLUSTR/Tuxbar81.jpg" width="640" alt="nobodyisinocent" />
 </p>
-  
-## 17. Putting your Denise Walker Case together...  
+
+
+## 17. Custom Cables Required  
+
+Besides the cables you can directly source from AliExpress, that have been quoted in the previous sections, you will have to various cables yourself. These cables are:  
+
+### Breakout Floppy Cable  
+This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 34 lines ribbon cable with IDC floppy connectors, crimped at each end.  
+
+* Flat Cable: https://www.aliexpress.com/item/1005009959298698.html  
+  <sup>34 Pins (Yellow) / 1 Meter  
+  </sup>  
+
+* IDC connector: https://www.aliexpress.com/item/1005002889130633.html  
+  <sup>34 Pins / 10 Pces  
+  </sup>  
+
+* ClockPort Cable: this cable connects the Mega CPU Relocator PCB to the ClockPort & Amp Breakout PCB. It is a 20 lines ribbon cable with IDC clockport connectors, crimped at each end.  
+ 
+## 18. Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
 *	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
 *	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front facia possible, which are swappable.  
