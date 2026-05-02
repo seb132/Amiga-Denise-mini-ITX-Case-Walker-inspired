@@ -376,16 +376,16 @@ I will add some link here when I'll confirm that the ones I bought for this proj
 
 
 ## 15. Other PCBs required  
-To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of <b>nobodyisinocent</b>.
+To take full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of <b>nobodyisinocent</b>.
 Those PBCs are:  
 
 ### The Mega CPU Relocator  
 This PCB is connected to the Denise Motherboard, clipped on the socket of the Motorola 68000 and on the socket of the Denise IC.  
 In its current version, this PCB contains 3 different circuits:  
 
-* a main CPU socket relocation, to change the position of the accelerator board on the motherboard (TF536 or 68030-TKv2) and inside the case, away from the ZORRO II connectors and from the memory board;
+* a main CPU socket relocation, to change the position of the accelerator board on the motherboard (TF536 or 68030-TKv2) and inside the case, away from the ZORRO II connectors and from the memory board;  
 * a single ClockPort circuit connected to the 68000 socket pins, inspired from the GINGER project;  
-* a RGB-to-HDMI "CPLD version", picking the Denise signals, and onboarding all components and a conector for the PiZero processing the video signal.   
+* a RGB-to-HDMI "CPLD version", picking the Denise signals, and onboarding all components and a conector for the PiZero processing the video signal.  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Mega_CPU_Relocator.jpg)  
 
