@@ -129,7 +129,7 @@ I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy d
 <b><sup>1</sup></b> <sub><i>All credits to the beautiful DENISE logo must go to its creator: [Andréas Söderberg](https://andreas-soderberg.se/).</i></sub>  
 
 
-## 7. Case Manufacturing - 3D printing the parts  
+## 7. Case Manufacturing - 3D Printing the Parts  
 All the STL files you need are in the [STL](./STL/) folder and sub-folders of this repository.  
 
 The sub-folders contain principally the 2 versions of the available facias, and a TOOLS folder which we will explain further.  
@@ -184,7 +184,7 @@ If you intend to use other manufacturers, or materials, you will be on your own 
 <i><ins>Note:</ins> as the return of experience from the Amiga Community will grow, I may include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
 
 
-## 8. Parts preparation  
+## 8. Parts Preparation  
 If you’ve been printing the parts with JLCPCB in their JLC Black Resin, the exposed surfaces should be cosmetically excellent, with no need for further action.  
 
 However, their surface preparation process is slightly “oily”, so the holes for installation of brass inserts (see next section) will require a proper cleaning – I recommend alcohol (IPA), applied with a cotton swab and dried with the other side, to make sure the bonding process will be as good a s possible.  
@@ -198,7 +198,7 @@ This stiffening grid (in red below) can be snapped-off with a pair of cutting pl
 If a piece of the stiffening structure is still attached to the MAIN_LOWER_PART, its design includes a weak point on the area where it connects to the part, so just bend it vertically and it will snap-off neatly… or use a small saw or a DREMEL, if you want to be more careful.  
 
 
-## 9. Brass Inserts installation  
+## 9. Brass Inserts Installation  
 Once 3D printed, some of the resin parts will require M3 or M4 brass inserts to be glued to them, in order to assemble the case, or to attach the PCBs to the case.  
 
 The dimensions of the holes have been optimized for the installation of the following inserts:  
@@ -339,7 +339,7 @@ You will need 1x M3 Lock Nut to attach ONE of the 3x M3 stand-offs required to m
 You can source it on the same link than the M2 Bolts (and you'll have plenty of spares for future projects! :laughing: ).  
 
 
-## 14. Other Parts required before Final Assembly
+## 14. Other Parts Required Before Final Assembly
 
 In this section, we will provide the list and links to the other items, hardware and equipment required in the DENISE Walker Case.  
 
@@ -428,7 +428,7 @@ Thanks [nobodyisinocent](https://github.com/nobodyisinocent)! :blush:
 </p>
 
 
-## 16. Mega CPU Relocator future developments  
+## 16. Mega CPU Relocator Future Development  
 
 In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower.  
 
