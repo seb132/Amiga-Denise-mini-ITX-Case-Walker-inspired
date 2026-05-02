@@ -33,7 +33,7 @@ And the following people for their Open-Source Amiga projects:
 
 * <b>mrehkopf</b> for the unbelievable [Ginger](https://github.com/mrehkopf/Ginger) CPU relocating board;  
 
-* <b>c0pperdragon</b>, <b>hogetlet67</b>, and <b>solarmon</b> for the [RGBtoHDMI](https://github.com/solarmon/RGBtoHDMI) revolution!  
+* <b>c0pperdragon</b>, <b>hogetlet67</b>, and <b>solarmon</b> for the [RGB-to-HDMI](https://github.com/solarmon/RGBtoHDMI) revolution!  
 
 
 ## 3.Specifications  
@@ -111,15 +111,7 @@ For the best experience with the Denise Walker Case, please follow the recommend
 *	<b>Accelerator Boards</b>: the IDE port of the TF536 or the 68030-TKv2 must be buffered for the long ribbon IDE cable to function properly with 2x devices (CF-to-IDE and CD-ROM).  
 
 
-## 6. Mega CPU Relocator  
-In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower. It is currently under investigation to INCLUDE onto its PCB, all the components of the FrameThrower, similarly to its primary version, onboarding a RGBtoHDMI…  
-
-The design of the PiStorm version of the CPU Relocator is only at the early stages of the schematics, although it has been completed in the 3D modelling for space allocation.  
-
-![](./PICTURES/PICS-ILLUSTR/CPU_Relocator_PiStorm.jpg)  
-
-
-## 7. Facia Designs  
+## 6. Facia Designs  
 The Official facia design includes the openings for the speakers, and for the volume button of the analogue Amplifier.  
 
 It also highlights the contents of the computer case, with a large cut-out of the Denise official Logo<b><sup>1</sup></b>.  
@@ -137,7 +129,7 @@ I originally started to include the 5.25” CD-Rom and the 3.5” Amiga floppy d
 <b><sup>1</sup></b> <sub><i>All credits to the beautiful DENISE logo must go to its creator: [Andréas Söderberg](https://andreas-soderberg.se/).</i></sub>  
 
 
-## 8. Case Manufacturing - 3D printing the parts  
+## 7. Case Manufacturing - 3D printing the parts  
 All the STL files you need are in the [STL](./STL/) folder and sub-folders of this repository.  
 
 The sub-folders contain principally the 2 versions of the available facias, and a TOOLS folder which we will explain further.  
@@ -192,7 +184,7 @@ If you intend to use other manufacturers, or materials, you will be on your own 
 <i><ins>Note:</ins> as the return of experience from the Amiga Community will grow, I may include some approved manufacturers or alternative materials or processes (for example for cost reductions), or even add to this repository some modified 3D designs or variants to accommodate the specificities of such alternatives.</i>  
 
 
-## 9. Parts preparation  
+## 8. Parts preparation  
 If you’ve been printing the parts with JLCPCB in their JLC Black Resin, the exposed surfaces should be cosmetically excellent, with no need for further action.  
 
 However, their surface preparation process is slightly “oily”, so the holes for installation of brass inserts (see next section) will require a proper cleaning – I recommend alcohol (IPA), applied with a cotton swab and dried with the other side, to make sure the bonding process will be as good a s possible.  
@@ -206,7 +198,7 @@ This stiffening grid (in red below) can be snapped-off with a pair of cutting pl
 If a piece of the stiffening structure is still attached to the MAIN_LOWER_PART, its design includes a weak point on the area where it connects to the part, so just bend it vertically and it will snap-off neatly… or use a small saw or a DREMEL, if you want to be more careful.  
 
 
-## 10. Brass Inserts installation  
+## 9. Brass Inserts installation  
 Once 3D printed, some of the resin parts will require M3 or M4 brass inserts to be glued to them, in order to assemble the case, or to attach the PCBs to the case.  
 
 The dimensions of the holes have been optimized for the installation of the following inserts:  
@@ -251,7 +243,7 @@ You will need:
 ![](./PICTURES/PICS-ILLUSTR/FACIA_Inserts.jpg)  
 
 
-## 11. Power Supply  
+## 10. Power Supply  
 The Walker Case has been designed to be powered by a Flex-ATX 1U mini-PSU.  
 
 More specifically, the 2 following PSUs have been modelled for the 3D design of the Case:  
@@ -264,7 +256,7 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 Although the Case is able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
-## 12. Ventilation of the Case  
+## 11. Ventilation of the Case  
 A large and thin NOCTUA fan (model <b>NF-A9x14-PWM</b>), is installed at the bottom of the case.  
 
 With its 92 mm diameter but only 15 mm thick, this fan is not blowing air under DENISE (she is not Marylin Monroe!) but is extracting air out of the Walker Case.  
@@ -274,7 +266,7 @@ The natural circulation of air and the airflow is coming from the front of the c
 ![](./PICTURES/PICS-ILLUSTR/Noctua_Fan_under_the_Case_Arrows_Blue.jpg)  
 
 
-## 13. CD-Rom TEAC CD-224E-R  
+## 12. CD-Rom TEAC CD-224E-R  
 After several attempts to install a 5.25” CD-Rom in the case, I finally dropped the idea, as I couldn’t find a nice solution for its integration, and it was making the case too big for my idea of a mini-ITX Amiga…  
 
 Then I thought: “What about a Slim-CD-Rom?”  
@@ -295,7 +287,7 @@ Even worst: I discovered that many other adapters for Slim CD-Roms are also “g
 Not good news for my “OCD” and obsession for tidy cable management… :persevere:
 
 
-## 14. Screws, Nuts, and other Fasteners  
+## 13. Screws, Nuts, and other Fasteners  
 In this section, we will try to provide the list and links to the required standard fasteners.  
 
 In particular because the brass inserts used are blind, it is important to use screws of the appropriate length for the various assemblies. If too long, the screw will hit the bottom of the insert, and chances are that you are going to damage the bonded assembly.  
@@ -347,7 +339,7 @@ You will need 1x M3 Lock Nut to attach ONE of the 3x M3 stand-offs required to m
 You can source it on the same link than the M2 Bolts (and you'll have plenty of spares for future projects! :laughing: ).  
 
 
-## 15. Other Parts required before Final Assembly
+## 14. Other Parts required before Final Assembly
 
 In this section, we will provide the list and links to the other items, hardware and equipment required in the DENISE Walker Case.  
 
@@ -384,11 +376,18 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
 I will add some link here when I'll confirm that the ones I bought for this project are OK... :sweat_smile:  
 
 
-## 16. Other PCBs required  
+## 15. Other PCBs required  
 To take the full advantage of the Denise Walker Case, you will need to add few PCBs which have been designed and are available on the GitHub repositories of <b>nobodyisinocent</b>.
 Those PBCs are:  
 
 ### The Mega CPU Relocator  
+
+This PCB connects to the socket of the Motorola 68000 and to the socket of the Denise IC.  
+In its current version, it contains 3 different circuits:  
+
+* a main CPU socket relocation, to change the location of the accelerator board on the motherboard (TF536 or 68030-TKv2), away from the ZORRO II connectors and from the memory board;
+* a single ClockPort circuit connected to the 68000 socket pins, inspired from the GINGER project;  
+* a RGB-to-HDMI "CPLD version", picking the Denise signals, and onboarding all components and a conector for the PiZero processing the video signal.   
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Mega_CPU_Relocator.jpg)  
 
@@ -399,7 +398,7 @@ Those PBCs are:
 ### The Rear VGA/Floppy/HDMI Breakout  
 
 This PCB adds a second line of connectors to the I/O Shield of the Denise.  
-It contains 3 different circuits:  
+It also contains 3 different circuits:  
 
 * a DB15 VGA Port and a hardware switch, to send to a single capable monitor the video signal from the Denise Motherboard (native Amiga signal), and the RTG signal from the GBAPII+ Mini;  
 * a DB23 Floppy Port, to connect to external floppy drives;  
@@ -427,6 +426,17 @@ Thanks [nobodyisinocent](https://github.com/nobodyisinocent)! :blush:
 <p align="center">
   <img src="./PICTURES/PICS-ILLUSTR/Tuxbar81.jpg" width="640" alt="nobodyisinocent" />
 </p>
+
+
+## 16. Mega CPU Relocator future developments  
+
+In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower.  
+
+It is currently under investigation to even INCLUDE onto its PCB all the components of the FrameThrower, similarly to its first version, which onboards the components of a RGB-to-HDMI…  
+
+The design of the PiStorm version of the CPU Relocator is only at the early stages of the schematics, although it has been completed in the 3D modelling for space allocation.  
+
+![](./PICTURES/PICS-ILLUSTR/CPU_Relocator_PiStorm.jpg)  
 
 
 ## 17. Custom Cables Required  
