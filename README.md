@@ -390,7 +390,7 @@ Those PBCs are:
 
 *	The <b>Mega CPU Relocator</b>:  
 
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Mega_CPU_Relocator.jpg)  
 
 •	The <b>OpenFlops “Walker Edition”</b>:  
 
@@ -398,7 +398,7 @@ Those PBCs are:
 
 •	The <b>Rear VGA/Floppy/HDMI Breakout</b>:  
 
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
 
 •	The <b>ClockPort & Amp Breakout</b>:  
 
@@ -406,7 +406,7 @@ Those PBCs are:
 
 •	(optional) The <b>IDE Changer</b> (only if your accelerator board is a 68030-TKv2 from Matze):
 
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/WIP_PCB_IDE_Changer.jpg)  
 
 All production information (Gerbers, Locators, BOMs...) are freely available on the respective repositories.  
 
