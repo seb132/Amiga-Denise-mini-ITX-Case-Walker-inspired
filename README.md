@@ -405,7 +405,6 @@ It also contains 3 different circuits:
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
 
 ### The ClockPort & Amp Breakout  
-
 This PCB is attached to the Bottom Part of the case, on the PSU_TRANSVERSAL_BRACKET.  
 It contains 2 different circuits:  
 
@@ -431,7 +430,6 @@ Thanks [nobodyisinocent](https://github.com/nobodyisinocent)! :blush:
 
 
 ## 16. Mega CPU Relocator Future Development  
-
 In the future (work in-progress), this main PCB of the project will have a separate version, designed for a PiStorm 500 to be installed together with a FrameThrower.  
 
 It is currently under investigation to even INCLUDE onto its PCB all the components of the FrameThrower, similarly to the first version of the Mega CPU Relocator, which already onboards the components of a RGB-to-HDMI…  
@@ -442,8 +440,32 @@ The design of the PiStorm version of the Mega CPU Relocator is only at the early
 
 
 ## 17. Custom Cables Required  
-
 Besides the cables you can directly source from AliExpress, that have been quoted in the previous sections, you will have to various cables yourself. These cables are:  
+
+### Motherboard Floppy Cable  
+
+
+### Motherboard Video Cable  
+
+
+### ClockPort Cable  
+
+
+### RTG Video Cable  
+
+
+### OpenFlops Floppy Cable
+
+
+### IDE Cable 
+
+
+### Audio Amplifier Connection Cable
+
+
+
+
+
 
 ### Breakout Floppy Cable  
 This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 34 lines ribbon cable with IDC floppy connectors, crimped at each end.  
