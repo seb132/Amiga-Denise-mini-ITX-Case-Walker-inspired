@@ -383,14 +383,14 @@ Those PBCs are:
 This PCB is connected to the Denise Motherboard, clipped on the socket of the Motorola 68000 and on the socket of the Denise IC.  
 In its current version, this PCB contains 3 different circuits:  
 
-* a main CPU socket relocation, to change the position of the accelerator board on the motherboard (TF536 or 68030-TKv2) and inside the case, away from the ZORRO II connectors and from the memory board;  
-* a single ClockPort circuit connected to the 68000 socket pins, inspired from the GINGER project;  
-* a RGB-to-HDMI "CPLD version", picking the Denise signals, and onboarding all components and a conector for the PiZero processing the video signal.  
+* A main CPU socket relocation, to change the position of the accelerator board on the motherboard (TF536 or 68030-TKv2) and inside the case, away from the ZORRO II connectors and from the memory board;  
+* A single ClockPort circuit connected to the 68000 socket pins, inspired from the GINGER project;  
+* A RGB-to-HDMI "CPLD version", picking the Denise signals, and onboarding all components and a connector for the Pi-Zero board, processing the video signals.  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Mega_CPU_Relocator.jpg)  
 
 ### The OpenFlops “Walker Edition”  
-This is "only" the OpenFlops projetc, re-arranged to fit on a PCB suitable for the Denise Walker case:  
+This is "only" the OpenFlops project, re-arranged to fit on a PCB suitable for the Denise Walker case:  
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_OpenFlops_Walker_Edition.jpg)  
 
@@ -398,9 +398,9 @@ This is "only" the OpenFlops projetc, re-arranged to fit on a PCB suitable for t
 This PCB is mounted on the MAIN_LOWER_PART, and adds a second line of connectors at the back of the Denise computer.  
 It also contains 3 different circuits:  
 
-* a DB15 VGA Port and a hardware switch, to send to a single capable monitor the video signal from the Denise Motherboard (native Amiga signal), and the RTG signal from the GBAPII+ Mini;  
-* a DB23 Floppy Port, to connect to external floppy drives;  
-* a HDMI Port, to connect the RGB-to-HDMI output, or the PiStorm / FrameThrower output, to a second monitor or to another input of the main monitor.  
+* A DB15 VGA Port and a hardware switch, to send to a single capable monitor the video signal from the Denise Motherboard (native Amiga signal), and the RTG signal from the GBAPII+ Mini;  
+* A DB23 Floppy Port, to connect to external floppy drives;  
+* A HDMI Port, to connect the RGB-to-HDMI output, or the PiStorm / FrameThrower output, to a second monitor or to another input of the main monitor.  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
 
@@ -409,14 +409,14 @@ It also contains 3 different circuits:
 This PCB is attached to the Bottom Part of the case, on the PSU_TRANSVERSAL_BRACKET.  
 It contains 2 different circuits:  
 
-* a ClockPort relocator, picking the signals of the clockport on the Mega CPU Relocator, to attach various Amiga cards (this PCB has been designed with the <b>A314CP</b> and the <b>Picowifi</b> in mind - other ClockPort cards to be confirmed).  
+* A ClockPort relocator, picking the signals of the clockport on the Mega CPU Relocator, to attach various Amiga cards (this PCB has been designed with the <b>A314CP</b> and the <b>Picowifi</b> in mind - other ClockPort cards to be confirmed).  
 * a Breakout Board to the Analogue Amplifier. The PCB collects all the audio signals and power supply required to feed the amplifier, connected to it through a custom-made cable, via a 5-Pin Molex quick-connector (the amplifier being attached to the Top Part of the case, directly on the MAIN_UPPER_PART).   
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_Clockport_&_Amp.Breakout.jpg)  
 
-### The IDE Changer:  
-This PCB is optionnal, and will be required (or recommended), if your accelerator board is a 68030-TKv2, from Matze.  
-It changes the IDE connector's type from the 40-Pin type on the 68030-TKv2 card, to the 44-Pins type used on the rest of the IDE chain, to avoid a complex custom-made cable to be used. 
+### The IDE Changer  
+This PCB is optional, and will be required (or recommended), only if your accelerator board is a 68030-TKv2, from Matze.  
+It changes the IDE connector's type from the 40-Pin type on the 68030-TKv2 card, to the 44-Pins type used on the rest of the IDE chain, to avoid a complex custom-made cable to be used.  
 Also, for the satisfaction of my personal "OCD", it exactly aligns with the CF-to-IDE and with the CD-ROM IDE connectors.  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_IDE_Changer.jpg)  
