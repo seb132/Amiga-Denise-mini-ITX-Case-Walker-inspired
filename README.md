@@ -448,13 +448,15 @@ The design of the PiStorm version of the Mega CPU Relocator is only at the early
 Besides the cables you can directly source from AliExpress, that have been quoted in the previous sections, you will have to build various cables yourself. These cables are:  
 
 ## Fan Power Cable  
-This is an extension cable require to power the NOCTUA fan at the bottom of the case.  
+This is an extension cable required to power the NOCTUA fan at the bottom of the case.  
 
+*	Components: …  
+*	Length & Design:  
 
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### Motherboard Floppy Cable  
-This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 34 lines ribbon cable, with 1.27 mm pitch, and 2.54 mm pitch IDC 34-Pin floppy connectors, crimped at each end.  
+This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a simple 34 wires flat ribbon cable, with 1.27 mm pitch, and 2.54 mm pitch IDC 34-Pin floppy connectors, crimped at each end.  
 
 * Flat Cable: https://www.aliexpress.com/item/1005009959298698.html  
   <sup>34 Pins (Yellow) / 1 Meter  
@@ -467,40 +469,51 @@ This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout 
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### Motherboard Video Cable  
-This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 lines ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
+This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
 
-* Flat Cable: TO BE FOUND  
-  <sup>Details XXXXXXXX/ 1 Meter  
-  </sup>  
-* IDC connector: TO BE FOUND  
-  <sup>10 Pins / 10 Pces  
-  </sup>  
-* Length & Design:  
+*	Components: …  
+*	Length & Design:  
 
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
-### ClockPort Cable:
-This cable connects the Mega CPU Relocator PCB to the ClockPort & Amp Breakout PCB. It is a 20 lines ribbon cable with IDC clockport connectors, crimped at each end.  
-
-
-
-
 ### ClockPort Cable  
+This cable connects the Mega CPU Relocator PCB to the ClockPort & Amp Breakout PCB. It is a 22 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 22-Pin floppy connectors, crimped at each end.  
 
+*	Components: …  
+*	Length & Design:  
+
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### RTG Video Cable  
+This cable connects the GBAPII+ Mini board to Rear the VGA/Floppy/HDMI Breakout PCB. It is a 20 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 20-Pin floppy connectors, crimped at each end.  
 
+*	Components: …  
+*	Length & Design:  
+
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### OpenFlops Floppy Cable
+Using the same components and design than the Motherboard Floppy Cable, this cable connects Rear VGA/Floppy/HDMI Breakout PCB to the OpenFlops “Walker Edition” PCB, at the front of the case.  
 
+*	Length & Design:  
+
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### IDE Cable 
+This cable connects to the IDE controller of the accelerator board, then to the Slim CD-ROM, before to connect at its other end to the CF-to-IDE Adpater. It is a standard 44 wires 44-Pin flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 44-Pin floppy connectors, crimped at each end and in the middle.  
 
+*	Components: …  
+*	Length & Design:  
+
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### Audio Amplifier Connection Cable
+This is a 5 wires cable, directly connected to the terminal blocks of the Analogue Amplifier, to supply power, ground, and audio signals IN to the amplifier. On its other end, a Molex connector # 5037-5053, allow to connect and disconnect from the ClockPort & Amp Breakout PCB, when opening the Walker Case.  
 
+*	Components: …  
+*	Length & Design:  
 
-
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 
  
