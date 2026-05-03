@@ -445,12 +445,44 @@ The design of the PiStorm version of the Mega CPU Relocator is only at the early
 
 
 ## 17. Custom Cables Required  
-Besides the cables you can directly source from AliExpress, that have been quoted in the previous sections, you will have to various cables yourself. These cables are:  
+Besides the cables you can directly source from AliExpress, that have been quoted in the previous sections, you will have to build various cables yourself. These cables are:  
+
+## Fan Power Cable  
+This is an extension cable require to power the NOCTUA fan at the bottom of the case.  
+
+
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### Motherboard Floppy Cable  
+This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 34 lines ribbon cable, with 1.27 mm pitch, and 2.54 mm pitch IDC 34-Pin floppy connectors, crimped at each end.  
 
+* Flat Cable: https://www.aliexpress.com/item/1005009959298698.html  
+  <sup>34 Pins (Yellow) / 1 Meter  
+  </sup>  
+* IDC connector: https://www.aliexpress.com/item/1005002889130633.html  
+  <sup>34 Pins / 10 Pces  
+  </sup>  
+* Length & Design:  
+
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 ### Motherboard Video Cable  
+This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 lines ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
+
+* Flat Cable: TO BE FOUND  
+  <sup>Details XXXXXXXX/ 1 Meter  
+  </sup>  
+* IDC connector: TO BE FOUND  
+  <sup>10 Pins / 10 Pces  
+  </sup>  
+* Length & Design:  
+
+![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+
+### ClockPort Cable:
+This cable connects the Mega CPU Relocator PCB to the ClockPort & Amp Breakout PCB. It is a 20 lines ribbon cable with IDC clockport connectors, crimped at each end.  
+
+
 
 
 ### ClockPort Cable  
@@ -471,19 +503,6 @@ Besides the cables you can directly source from AliExpress, that have been quote
 
 
 
-
-### Breakout Floppy Cable  
-This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 34 lines ribbon cable with IDC floppy connectors, crimped at each end.  
-
-* Flat Cable: https://www.aliexpress.com/item/1005009959298698.html  
-  <sup>34 Pins (Yellow) / 1 Meter  
-  </sup>  
-
-* IDC connector: https://www.aliexpress.com/item/1005002889130633.html  
-  <sup>34 Pins / 10 Pces  
-  </sup>  
-
-* ClockPort Cable: this cable connects the Mega CPU Relocator PCB to the ClockPort & Amp Breakout PCB. It is a 20 lines ribbon cable with IDC clockport connectors, crimped at each end.  
  
 ## 18. Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
