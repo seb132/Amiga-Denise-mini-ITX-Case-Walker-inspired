@@ -618,8 +618,8 @@ You can now close the WALKER CASE! 😎
 Just before that, don’t forget to connect the 5-Pin Molex connector at the lose end of the Amplifier Connect Cable, to the female connector on the ClockPort & Amp Breakout PCB , attached to Bottom Part of the case.  
 
 ## 19. FUTURE IDEAS / IMPROVEMENTS  
-Without any priority or order of improtance, I have started to record improvemnet ideas.  
-No doubt the list will ocntinue to grow as the development progresses, and the assembly of the first prototype.  
+Without any priority or order of importance, I have started to record improvement ideas.  
+No doubt the list will continue to grow as the development progresses, and the assembly of the first prototype.  
 
 *	<b>Idea 2026-001</b> – Re-design the MAIN_BOTTOM_PART to make it “non-board dependant”, and design a separate custom tray (aluminium sheet-metal) to interchange different mini-ITX motherboards in the same case (ALICIA 1200 / DENISE…);  
 
