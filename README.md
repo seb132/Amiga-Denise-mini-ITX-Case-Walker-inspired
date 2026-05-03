@@ -519,13 +519,10 @@ This is a 5 wires cable, directly connected to the terminal blocks of the Analog
 ## 18. Putting your Denise Walker Case together...  
 
 :warning: WHEN INSTALLING SCREWS, PLEASE BE GENTLE WITH THE TORQUE USED TO TIGHTEN THEM.  
+
 SCREWS ONLY REQUIRE TO BE BROUGHT TO CONTACT. DO NOT USE EXCESSIVE FORCE. IF SOMETHING DOESN’T GO SMOOTHLY, CHECK THE INSERT, CHECK THE SCREW (ITS LENGTH, THREAD AND DIAMETER), BUT DO NOT FORCE!  
 
-
-
-
-
-The case is mainly composed by 2 parts:  
+Now... The case is mainly composed by 2 parts:  
 *	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
 *	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front facia possible, which are swappable.  
 
@@ -535,6 +532,93 @@ The MAIN_UPPER_PART assembly is first dropped in place on the MAIN_LOWER_PART as
 
 ![](./PICTURES/PICS-ILLUSTR/Assembly.jpg)  
 
-Before to reach to this final moment and close the DENISE WALKER CASE, here is how we suggest you proceed to the preparation of each sub-assemblies, cables, PCBs and various components that are required to complete this project:  
+Before to reach to this final moment and close the DENISE WALKER CASE, here is how we suggest you proceed to the preparation of each sub-assemblies, cables, PCBs and various components that are required to complete this project, before installing them in each part of the case:  
 
+
+## A) CF-Card (or SD-Card) Bracket Assembly Preparation  
+*	CARD_BRACKET_CF: bolt-on the CF-to-IDE Adapter to the bracket (4x M2 bolts);  
+*	CARD_BRACKET_SD: slide the SD card reader extension inside the bracket.  
+
+## B) PSU_TRANSVERSAL_BRACKET Assembly Preparation  
+*	Installation of the 3x Brass Spacers on the bracket;  
+* Installation of the CLOCKPORT & AMP BREAKOUT PCB (3x M3 screws).  
+
+## C)	MAIN_LOWER_PART Preparation  
+* Install the 4x M4 motherboard standoffs;  
+*	Installation of the PSU_VERTICAL_BRACKETS assemblies (2x M3 screws);  
+*	Installation of the Reset Switch and the ON/OF switch on the front (with their cables);  
+*	Installation of the WALKER GOTEK PCB (5x M3 screws);  
+*	Installation of the CARD_BRACKET_CF (or CARD_BRACKET_SD) assemblies (2x M3 screws).  
+
+## D)	Slim CD-ROM Installation  
+*	Slide the Slim CD-ROM half-way inside its drawer (do not push it to its final position);  
+*	Connect the IDE cable middle connector at the back of the Slim CD-ROM drive;  
+*	Push the CD-ROM to its final position;  
+*	Install the CD_BRACKET to secure the Slim CD-ROM drive in place (2x M3 screws);  
+*	Connect the short side of the cable to the CF-to-IDE Adapter at the front of the case.  
+
+## E)	Denise Motherboard Preparation  
+*	Connect the Motherboard Internal Audio Cable to Denise, on the 3-Pin connector at the back left of the card;  
+*	Remove the MC68000 CPU and the Denise IC;  
+*	Install the Mega CPU Relocator PCB;  
+*	Re-Install the Denise IC on the Mega CPU Relocator PCB;  
+*	Connect the Motherboard Floppy Cable to the motherboard, on the 34-Pin floppy connector at the back left of the card;  
+*	Connect the Motherboard Video Cable to the motherboard, on the 10-Pin video connector close to the floppy connector at the rear of the card;  
+*	Install the chosen accelerator card onto the Mega CPU Relocator PCB;  
+*	Install the optional IDE Changer PCB on the Accelerator Board (only if 68030-TKv2 board is installed);  
+*	Connect the ClockPort Cable to the Mega CPU Relocator PCB;  
+*	(optional) Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the RTG Video Cable to it;  
+*	(optional) Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
+
+## F)	Fan Installation  
+*	The NOCTUA fan is mounted under the Denise Motherboard, at the bottom of the case. Check the flow arrow before to attach the fan to the case, as per the manufacturer’s instructions (4x screws): the arrow must face down, and the cable connectors, should be inside the case (!);  
+*	Connect the Fan Power Cable and run the cable along the bottom of the Case for future connection to the front of the PSU. Remember that once the Denise Motherboard will be in place, the fan connector will be impossible to access…  
+
+## G) Motherboard Installation   
+*	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (4x M4 screws);  
+*	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);  
+*	(optional) Install the Raspberry Pi-Zero for RGB-to-HDMI, and connect its HDMI Cable (the mini-HDMI angled connector).  
+
+## H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
+*	Connect the Motherboard Floppy Cable to the Rear VGA/Floppy/HDMI Breakout PCB;  
+*	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and fasten it with the 4x Hex screws from the DB23 Floppy connector and the DB 15 VGA connector;  
+*	Connect the Video Cables (Motherboard and RTG);  
+*	(optional) Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed (the straight HDMI connector).  
+
+## J)	PSU Installation  
+*	Connect the ClockPort Cable to the back of the ClockPort & Amp Breakout mounted on the PSU_TRANSVERSAL_BRACKET Assembly;  
+*	Mount the PSU_TRANSVERSAL_BRACKET Assembly onto the PSU_VERTICAL_BRACKETS (2x M3 screws);  
+*	Install the PSU and secure it with the required screws at the back;  
+*	If you have chosen the Modular PSU, there is no screw at the front to secure the PSU on the bracket, but you can use an electrical plastic tie-wrap to secure the PSU on the bracket (see the slots on the bracket to insert the tie-wrap);  
+* Connect the main Power cable to the Denise ATX power connector, the Fan Power Cable and all the 4-Pin power connectors (floppy-type) on the various PCBs located in the case:  
+    * On the OpenFlops “Walker Edition” PCB, at the front of the case;  
+    * On the Rear VGA/Floppy/HDMI Breakout PCB, at the rear of the case;  
+    * On the ClockPort & Amp Breakout PCB, next to the PSU.  
+ 
+The Bottom Part assembly of the Denise Walker case is now complete, congratulations! 😊
+
+H)	MAIN_UPPER_PART PREPARATION
+•	Present the FACIA you want to install on the MAIN_UPPER_PART;
+•	Install the 3x FACIA_LOCK_PINS inside the Top Part of the case (they should fit in the existing groove), and attach the FACIA with 3x M3 screws;
+•	If you have chosen the Official one, with the large Denise Logo: using Cyanoacrylate glue, fix permanently the FACIA_LOGO_DENISE_D, and the 2x FACIA_LOGO_DENISE_E in the appropriate areas of the MAIN_UPPER_PART to complete the FACIA design… An anti-fool design should prevent any mistake here. 
+•	If you have chosen the Walker Replica Facia, you glue in place the small Floppy bezel and the small CD-ROM bezels replicas in their respective areas, on the FACIA_WALKER_REPLICA;
+•	
+I)	SPEAKERS INSTALLATION
+•	Present the 2x Speakers (to which you have already soldered the power cables) in their respective locations, wires facing down, and bring the SPEAKERS_BACK_PLATES on the other side, inside the Top Part of the case. 
+•	The locating round pins will help positioning the SPEAKERS_BACK_PLATES, and a triangle marking, on the part, to be aligned with a triangle marking on the case, will give the final orientation of the Back Plates;
+•	Once positioned, attach the 2x Speakers with the 4x M3 Screws per speaker (8 in total);
+•	Cut the speakers’ wires to the required length and connect permanently to the Analogue Amplifier;
+Connect to the Analogue Amplifier the individual wires of the Amplifier Connect Cable
+•	
+•	Install the Analogue Amplifier inside the MAIN_UPPER_PART. The PCB is secured with 1x M3 screw (which is not very easy to access, I know… My bad).
+The Top Part assembly of the Denise Walker case is now complete, congratulations! 😊
+You can now close the WALKER CASE! 😎
+Just before that, don’t forget to connect the 5-Pin Molex connector at the lose end of the Amplifier Connect Cable, to the female connector on the ClockPort & Amp Breakout PCB , attached to Bottom Part of the case.
+
+19.	FUTURE IDEAS / IMPROVEMENTS
+•	Idea 001 – Re-design the MAIN_BOTTOM_PART to make it “non-board dependant”, and design a separate custom tray (aluminium sheet-metal) to interchange different mini-ITX motherboards in the same case (ALICIA 1200 / DENISE…);
+
+•	Idea 002 – Reverse the brass insert access to secure the Amplifier inside the MAIN_UPPER_PART;
+
+•	Idea 003 – Add ON/OFF-switches for LED strips…
 
