@@ -517,6 +517,14 @@ This is a 5 wires cable, directly connected to the terminal blocks of the Analog
 
 
 ## 18. Putting your Denise Walker Case together...  
+
+:warning: WHEN INSTALLING SCREWS, PLEASE BE GENTLE WITH THE TORQUE USED TO TIGHTEN THEM.  
+SCREWS ONLY REQUIRE TO BE BROUGHT TO CONTACT. DO NOT USE EXCESSIVE FORCE. IF SOMETHING DOESN’T GO SMOOTHLY, CHECK THE INSERT, CHECK THE SCREW (ITS LENGTH, THREAD AND DIAMETER), BUT DO NOT FORCE!  
+
+
+
+
+
 The case is mainly composed by 2 parts:  
 *	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
 *	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front facia possible, which are swappable.  
