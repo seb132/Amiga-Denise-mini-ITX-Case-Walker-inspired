@@ -492,14 +492,14 @@ This cable connects the GBAPII+ Mini board to Rear the VGA/Floppy/HDMI Breakout 
 
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
-### OpenFlops Floppy Cable
+### OpenFlops Floppy Cable  
 Using the same components and design than the Motherboard Floppy Cable, this cable connects Rear VGA/Floppy/HDMI Breakout PCB to the OpenFlops “Walker Edition” PCB, at the front of the case.  
 
 *	Length & Design:  
 
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
-### IDE Cable 
+### IDE Cable  
 This cable connects to the IDE controller of the accelerator board, then to the Slim CD-ROM, before to connect at its other end to the CF-to-IDE Adpater. It is a standard 44 wires 44-Pin flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 44-Pin floppy connectors, crimped at each end and in the middle.  
 
 *	Components: …  
@@ -507,7 +507,7 @@ This cable connects to the IDE controller of the accelerator board, then to the 
 
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
-### Audio Amplifier Connection Cable
+### Audio Amplifier Connection Cable  
 This is a 5 wires cable, directly connected to the terminal blocks of the Analogue Amplifier, to supply power, ground, and audio signals IN to the amplifier. On its other end, a Molex connector # 5037-5053, allow to connect and disconnect from the ClockPort & Amp Breakout PCB, when opening the Walker Case.  
 
 *	Components: …  
@@ -516,7 +516,6 @@ This is a 5 wires cable, directly connected to the terminal blocks of the Analog
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
 
- 
 ## 18. Putting your Denise Walker Case together...  
 The case is mainly composed by 2 parts:  
 *	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
