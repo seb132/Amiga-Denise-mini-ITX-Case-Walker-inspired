@@ -33,9 +33,6 @@ LAN_FLANGE_L_v1.0 - alternative
 ![](../PICTURES/PICS-STL/LAN_FLANGE_R_v1.0.jpg)  
 LAN_FLANGE_L_v1.0 - alternative  
 
-![](../PICTURES/PICS-STL/CD_BRACKET_v1.0.jpg)  
-CD_BRACKET_v1.0  
-
 ![](../PICTURES/PICS-STL/PSU_VERTICAL_BRACKETS_v1.0.jpg)  
 PSU_VERTICAL_BRACKETS_v1.0 - qty 2 needed  
 
