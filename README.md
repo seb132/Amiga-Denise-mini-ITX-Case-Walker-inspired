@@ -298,24 +298,25 @@ In particular because the brass inserts used are blind, it is important to use s
   </sup>
 * For the Amp & ClockPort Breakout PCB (qty 3 required): same link  
   <sup>M3 Thread / Length 6 mm
-  </sup> 
+  </sup>
+  
 ### M4 Thumb Screws  
 * To lock the case (qty 2 required): https://www.aliexpress.com/item/1005008677373301.html  
   <sup>Anodized Black / M4 Thread / Length 8 mm
-  </sup>
+  </sup>  
 
 ### M4 Screws  
 * For DENISE motherboard (qty 4 required): https://www.aliexpress.com/item/1005004389231856.html  
   <sup>Anodized Purple / M4 Thread / Length 6 mm
-  </sup>
+  </sup>  
 
 ### M3 Screws  
 * For all assemblies of 3D print parts: https://www.aliexpress.com/item/1005009291623750.html  
   <sup>M4 Thread / Various Lengths: 6 mm,  8 mm and 10 mm
-  </sup>
+  </sup>  
 *  For all PCB mounting in the Case: https://www.aliexpress.com/item/1005004389231856.html  
   <sup>Anodized "PCB Colour" / M3 Thread / Length 6 mm
-  </sup>
+  </sup>  
 
 ### M2 Bolts  
 
@@ -323,10 +324,10 @@ For the CF Card Bracket assembly, a total of 4 bolts is required (Screw + Nut):
 
 * Screws: https://www.aliexpress.com/item/1005009237990148.html  
   <sup>M2 Thread / Length 10 mm / Qty 4 required
-  </sup>
+  </sup>  
 * Lock Nuts: https://www.aliexpress.com/item/1005008314277777.html  
   <sup>M2 Thread / Qty 4 required
-  </sup>
+  </sup>  
 
 ### Washers  
 * For PCB protection: https://www.aliexpress.com/item/1005004627931370.html  
@@ -367,9 +368,13 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
  </sup>
  
 ### Cables  
-* Motherboard Sound to Amp Breakout PCB: https://www.aliexpress.com/item/1005006389290211.html  
+* Motherboard Internal Audio Cable: https://www.aliexpress.com/item/1005006389290211.html  
   <sup>Female to Female / Length 50 cm (30 cm could work too...) / 3 Pin 10 Pces  
-  </sup>
+  </sup>  
+*	HDMI Cable for RGB-to-HDMI: https://www.aliexpress.com/item/1005007287739531.html  
+  <sup>Color C (Mini-HDMI to HDMI) / Length 30 cm  
+ 	</sup>  
+*	HDMI Cable (PiStorm 500): TBC after development.  
 
 ### LED Strips  
 I will add some link here when I'll confirm that the ones I bought for this project are OK... :sweat_smile:  
