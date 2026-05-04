@@ -587,7 +587,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
 *	Connect the Motherboard Floppy Cable and the Motherboard Video Cable to the [Rear VGA/Floppy/HDMI Breakout](#rear-breakout) PCB;  
-*	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and secure it with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port;  
+*	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and secure it with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port on the PCB;  
 *	<i><b>(optional)</i></b> Connect the RTG Video Cable (if the GBPII+ Mini RTG card is installed);  
 *	<i><b>(optional)</i></b> Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed (the straight HDMI connector).  
 
