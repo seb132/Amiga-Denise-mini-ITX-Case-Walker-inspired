@@ -569,15 +569,15 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Install your preferred accelerator card on the Mega CPU Relocator PCB;  
 *	Install the optional [IDE Changer](#the-ide-changer) PCB on the Accelerator Board (only if a 68030-TKv2 board is in-use);  
 *	Connect the [ClockPort Cable](#clockport-cable) to the Mega CPU Relocator PCB;  
-*	(optional) Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the [RTG Video Cable](#rtg-video-cable) to it;  
-*	(optional) Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
+*	<ins>(optional)</ins> Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the [RTG Video Cable](#rtg-video-cable) to it;  
+*	<ins>(optional)</ins> Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
 
 ### F)	Fan Installation  
-*	The NOCTUA fan is mounted under the Denise Motherboard, at the bottom of the case. Check the flow arrow before to attach the fan to the case, as per the manufacturer’s instructions (4x screws): the arrow must face down, and the cable connectors, should be inside the case (!);  
-*	Connect the Fan Power Cable and run the cable along the bottom of the Case for future connection to the front of the PSU. Remember that once the Denise Motherboard will be in place, the fan connector will be impossible to access…  
+*	The NOCTUA fan is mounted under the Denise Motherboard, at the bottom of the case. Check the flow arrow before to attach the fan to the case, as per the manufacturer’s instructions (with the 4x supplied screws, coming with the fan): the arrow must face down, and the cable connectors, should be inside the case;  
+*	Connect the [Fan Power Cable](#fan-power-cable) and run the cable along the bottom of the Case for future connection to the Power Supply. Don't miss this step: once the Denise Once the Denise Motherboard will be in place, the fan connector will be impossible to access…  
 
 ### G) Motherboard Installation   
-*	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (4x M4 screws);  
+*	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws);  
 *	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);  
 *	(optional) Install the Raspberry Pi-Zero for RGB-to-HDMI, and connect its HDMI Cable (the mini-HDMI angled connector).  
 
