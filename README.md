@@ -253,7 +253,7 @@ More specifically, the 2 following PSUs have been modelled for the 3D design of 
 
 ![](./PICTURES/PICS-ILLUSTR/Standard_and_Modular_PSUs.jpg)  
 
-Although the Case is able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX power cable (14 Pins to 24 Pins) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
+Although the Case is able to accommodate both models, my preference goes to the modular one due to cable management considerations. On that purpose, I am recommending the use of a short ATX Power Cable (14-Pin to 24-Pin) to connect to the DENISE motherboard, such as: https://www.aliexpress.com/item/1005009667976772.html  
 
 
 ## 11. Ventilation of the Case  
@@ -588,20 +588,20 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 ### H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
 *	Connect the Motherboard Floppy Cable and the Motherboard Video Cable to the [Rear VGA/Floppy/HDMI Breakout](#rear-breakout) PCB;  
 *	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and secure it with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port on the PCB;  
-*	<i><b>(optional)</i></b> Connect the RTG Video Cable (if the GBPII+ Mini RTG card is installed);  
-*	<i><b>(optional)</i></b> Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed (the straight HDMI connector).  
+*	<i><b>(optional)</i></b> Connect the RTG Video Cable to the PCB (if the GBPII+ Mini RTG card is installed);  
+*	<i><b>(optional)</i></b> Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed, to the PCB (the straight HDMI connector).  
 
 ### J)	PSU Installation  
 *	Connect the ClockPort Cable to the back of the ClockPort & Amp Breakout mounted on the PSU_TRANSVERSAL_BRACKET Assembly;  
-*	Mount the PSU_TRANSVERSAL_BRACKET Assembly onto the PSU_VERTICAL_BRACKETS (2x M3 screws);  
-*	Install the PSU and secure it with the required screws at the back;  
+*	Mount the PSU_TRANSVERSAL_BRACKET Assembly onto the 2x PSU_VERTICAL_BRACKETS (with 2x M3 screws);  
+*	Install the PSU and secure it with the required screws at the back of the case (Screws to be detailed in <b>Section 13</b> - WORK IN PROGRESS);  
 *	If you have chosen the Modular PSU, there is no screw at the front to secure the PSU on the bracket, but you can use an electrical plastic tie-wrap to secure the PSU on the bracket (see the slots on the bracket to insert the tie-wrap);  
-* Connect the main Power cable to the Denise ATX power connector, the Fan Power Cable and all the 4-Pin power connectors (floppy-type) on the various PCBs located in the case:  
-        * On the OpenFlops “Walker Edition” PCB, at the front of the case;  
-        * On the Rear VGA/Floppy/HDMI Breakout PCB, at the rear of the case;  
-        * On the ClockPort & Amp Breakout PCB, next to the PSU.  
+* Always if you have chosen the Modular PSU, connect the short ATX Power Cable (14-Pin to 24-Pin) to the Denise ATX power connector, the Fan Power Cable, and each of the 4-Pin power connectors (floppy-type) on the various PCBs located in the case:  
+        * 1x on the OpenFlops “Walker Edition” PCB, at the front of the case;  
+        * 1x on the Rear VGA/Floppy/HDMI Breakout PCB, at the rear of the case;  
+        * 1x on the ClockPort & Amp Breakout PCB, next to the PSU.  
 
-The Bottom Part assembly of the Denise Walker case is now complete, congratulations! 😊  
+<b>The Bottom Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
 
 ### K)	MAIN_UPPER_PART Preparation  
 *	Present the FACIA you want to install on the MAIN_UPPER_PART;  
