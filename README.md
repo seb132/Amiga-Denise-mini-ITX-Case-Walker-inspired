@@ -563,12 +563,12 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Connect the short side of the IDE Cable to the CF-to-IDE Adapter, at the front of the case.  
 
 ### E)	Denise Motherboard Preparation  
-* Connect the Internal Audio Cable to the motherboard, on the 3-Pin connector at the rear corner of the card, next to the nearest M4 Screw to the DB23 Video Port;  
+* Connect the Internal Audio Cable to the motherboard, to H10, the 3-Pin connector at the rear corner of the card, next to the M4 Screw and to the DB23 Video Port;  
 *	Remove the MC68000 CPU and the Denise IC;  
 *	Install the [Mega CPU Relocator](#the-mega-cpu-relocator) PCB;  
 *	Re-Install the Denise IC on the Mega CPU Relocator PCB;  
-*	Connect the [Motherboard Floppy Cable](#motherboard-floppy-cable) to the motherboard, on the 34-Pin floppy connector at the rear of the card, just behind the DB23 Video Port;  
-*	Next to it, connect the [Motherboard Video Cable](#motherboard-video-cable) to the motherboard, on the small 10-Pin video connector in front of the floppy connector, at the rear of the card;  
+*	Connect the [Motherboard Floppy Cable](#motherboard-floppy-cable) to the motherboard, on the 34-Pin Floppy connector at the rear of the card, just behind the DB23 Video Port;  
+*	Next to it, connect the [Motherboard Video Cable](#motherboard-video-cable) to the motherboard, on H1, the shrouded small 10-Pin video connector at the back of the Floppy connector (rear of the card);  
 *	Install your preferred accelerator card on the Mega CPU Relocator PCB;  
 *	Install the optional [IDE Changer](#the-ide-changer) PCB on the Accelerator Board (only if a 68030-TKv2 board is in-use);  
 *	Connect the [ClockPort Cable](#clockport-cable) to the Mega CPU Relocator PCB;  
