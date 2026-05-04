@@ -541,7 +541,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### B) PSU_TRANSVERSAL_BRACKET Assembly Preparation  
 *	Install 3x M3 Hexagonal Standoffs on the bracket (2x directly on the Brass Inserts available on the bracket, and 1x with the M3 Lock Nut);  
-*	Install the [ClockPort & Amp Breakout PCB](##the clockport & amp breakout) (with 3x M3 screws).  
+*	Install the [ClockPort & Amp Breakout PCB](##the-clockport-&-amp-breakout) (with 3x M3 screws).  
 
 ### C)	MAIN_LOWER_PART Preparation  
 * Install the 4x M4 motherboard standoffs;  
