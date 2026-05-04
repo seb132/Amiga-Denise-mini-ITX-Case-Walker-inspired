@@ -371,8 +371,8 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
 * Motherboard Internal Audio Cable: https://www.aliexpress.com/item/1005006389290211.html  
   <sup>Female to Female / Length 50 cm (30 cm could work too...) / 3 Pin 10 Pces  
   </sup>
-* Motherboard LED+/- Splitter Cable: https://www.aliexpress.com/item/1005008733424881.html
-<sup>To split the LED+/- lighting signal to the 2x illuminated switches on the case (ON/OFF and Reset)  
+* Motherboard LED+/- Splitter Cable: https://www.aliexpress.com/item/1005008733424881.html  
+  <sup>To split the LED+/- lighting signal to the 2x illuminated switches on the case (ON/OFF and Reset)  
   </sup>   
 *	HDMI Cable for RGB-to-HDMI: https://www.aliexpress.com/item/1005007287739531.html  
   <sup>Color C (Mini-HDMI to HDMI) / Length 30 cm  
