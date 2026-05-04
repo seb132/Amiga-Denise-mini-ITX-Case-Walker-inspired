@@ -524,7 +524,7 @@ SCREWS ONLY REQUIRE TO BE BROUGHT TO CONTACT. DO NOT USE EXCESSIVE FORCE. IF SOM
 
 Now... The case is mainly composed by 2 parts:  
 *	the <b>MAIN_LOWER_PART</b>, the Bottom Part of the case, on which is installed the Motherboard, the Power Supply, and all the required and specifically designed PCBs (OpenFlops Gotek, Rear Breakout, etc.), and  
-*	the <b>MAIN_UPPER_PART</b>, the Top Part of the case, to which are attached the cosmetic Front Facia of the case, the 2x Speakers and the Amplifier, and the different front facia possible, which are swappable.  
+*	the <b>MAIN_UPPER_PART</b>, the Top Part of the case, to which are attached the 2x Speakers, the Amplifier, and the different decorative Front Facia possible, which are swappable.  
 
 The 2 parts of the case are locked together by 2x M4 Thumb Screws at the rear of the case, after they have been pre-assembled and secured through the 6x “L-shaped” tabs distributed all around the contact frame.  
 
@@ -537,11 +537,11 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### A) CF-Card (or SD-Card) Bracket Assembly Preparation  
 *	CARD_BRACKET_CF: bolt-on the CF-to-IDE Adapter to the bracket (4x M2 bolts);  
-*	CARD_BRACKET_SD: slide the SD card reader extension inside the bracket.  
+*	CARD_BRACKET_SD: slide the SD Card Reader Extension inside the bracket.  
 
 ### B) PSU_TRANSVERSAL_BRACKET Assembly Preparation  
-*	Installation of the 3x Brass Spacers on the bracket;  
-* Installation of the CLOCKPORT & AMP BREAKOUT PCB (3x M3 screws).  
+*	Install 3x M3 Hexagonal Standoffs on the bracket (2x directly on the Brass Inserts available on the bracket, and 1x with the M3 Lock Nut);  
+*	Install the [ClockPort & Amp Breakout PCB](##the clockport & amp breakout) (with 3x M3 screws).  
 
 ### C)	MAIN_LOWER_PART Preparation  
 * Install the 4x M4 motherboard standoffs;  
