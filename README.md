@@ -399,6 +399,7 @@ This is "only" the OpenFlops project, re-arranged to fit on a PCB suitable for t
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_OpenFlops_Walker_Edition.jpg)  
 
+<a id="rear-breakout"></a>
 ### The Rear VGA/Floppy/HDMI Breakout  
 This PCB is mounted on the MAIN_LOWER_PART, and adds a second line of connectors at the back of the Denise computer.  
 It also contains 3 different circuits:  
@@ -409,6 +410,7 @@ It also contains 3 different circuits:
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
 
+<a id="ramp-breakout"></a>
 ### The ClockPort & Amp Breakout  
 This PCB is attached to the Bottom Part of the case, on the PSU_TRANSVERSAL_BRACKET.  
 It contains 2 different circuits:  
@@ -541,7 +543,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### B) PSU_TRANSVERSAL_BRACKET Assembly Preparation  
 *	Install 3x M3 Hexagonal Standoffs on the bracket (2x directly on the Brass Inserts available on the bracket, and 1x with the M3 Lock Nut);  
-*	Install the [ClockPort & Amp Breakout PCB](#the-clockport-&-amp-breakout) (with 3x M3 screws).  
+*	Install the [ClockPort & Amp Breakout PCB](#amp-breakout) (with 3x M3 screws).  
 
 ### C)	MAIN_LOWER_PART Preparation  
 * Install the 4x M4 motherboard standoffs;  
