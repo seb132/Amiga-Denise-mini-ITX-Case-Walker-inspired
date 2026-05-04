@@ -350,7 +350,7 @@ In this section, we will provide the list and links to the other items, hardware
 * Reset Switch: https://www.aliexpress.com/item/4000478401118.html  
   <sup>Diam.8 mm / Red LED / 12-24V / Momentary  
   </sup>
-* Wires (for Reset Switch): https://www.aliexpress.com/item/1005007202779956.html  
+* Wires (for the Reset Switch): https://www.aliexpress.com/item/1005007202779956.html  
 
 ### Speakers  
 * 40 mm / 1.5" Speakers: https://www.aliexpress.com/item/1005007333711504.html
@@ -370,7 +370,10 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
 ### Cables  
 * Motherboard Internal Audio Cable: https://www.aliexpress.com/item/1005006389290211.html  
   <sup>Female to Female / Length 50 cm (30 cm could work too...) / 3 Pin 10 Pces  
-  </sup>  
+  </sup>
+* Motherboard LED+/- Splitter Cable: https://www.aliexpress.com/item/1005008733424881.html
+<sup>To split the LED+/- lighting signal to the 2x illuminated switches on the case (ON/OFF and Reset)  
+  </sup>   
 *	HDMI Cable for RGB-to-HDMI: https://www.aliexpress.com/item/1005007287739531.html  
   <sup>Color C (Mini-HDMI to HDMI) / Length 30 cm  
  	</sup>  
@@ -569,8 +572,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Install your preferred accelerator card on the Mega CPU Relocator PCB;  
 *	Install the optional [IDE Changer](#the-ide-changer) PCB on the Accelerator Board (only if a 68030-TKv2 board is in-use);  
 *	Connect the [ClockPort Cable](#clockport-cable) to the Mega CPU Relocator PCB;  
-*	<ins>(optional)</ins> Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the [RTG Video Cable](#rtg-video-cable) to it;  
-*	<ins>(optional)</ins> Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
+*	<i><b>(optional)</b></i> Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the [RTG Video Cable](#rtg-video-cable) to it;  
+*	<i><b>(optional)</b></i> Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
 
 ### F)	Fan Installation  
 *	The NOCTUA fan is mounted under the Denise Motherboard, at the bottom of the case. Check the flow arrow before to attach the fan to the case, as per the manufacturer’s instructions (with the 4x supplied screws, coming with the fan): the arrow must face down, and the cable connectors, should be inside the case;  
@@ -578,8 +581,9 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### G) Motherboard Installation   
 *	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws);  
-*	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);  
-*	(optional) Install the Raspberry Pi-Zero for RGB-to-HDMI, and connect its HDMI Cable (the mini-HDMI angled connector).  
+*	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);
+*	Coonect the 8 wires of the ON/OF and Reset cables to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest to connect the 4x wires together on the 2x LED +/- pins, either with a piggy-back connection at the back of the switches (the neatest way), or by adding a small split cable on the 2x pins of the motherboard connector, which can be sourced from AliExpress;
+*	<i><b>(optional)</i></b> Install the Raspberry Pi-Zero for RGB-to-HDMI, and connect its HDMI Cable (the mini-HDMI angled connector).  
 
 ### H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
 *	Connect the Motherboard Floppy Cable to the Rear VGA/Floppy/HDMI Breakout PCB;  
