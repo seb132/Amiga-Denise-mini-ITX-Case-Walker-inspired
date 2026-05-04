@@ -157,19 +157,19 @@ Once you have chosen the front facia you want for your own case, you will need t
 
 | FILE NAME | REV. | DESIGNATION | QTY |
 | :--- | :--- | :---: | :---: |
-|FACIA_DENISE	|v1.0|Main part of the Facia	|1|
-|FACIA_LOGO_DENISE_D	|v1.0|The inner part of the “Denise” logo (D letter)	|1|
-|FACIA_LOGO_DENISE_E	|v1.0|The inner part of the “Denise” logo (E letter)	|2|
-|FACIA_LOCK_PINS	|v1.0|Parts which hold the facia in place	|3|
+|[FACIA_DENISE](.STL/FACIA_OFFICIAL/FACIA_DENISE_v1.0.stl)	|v1.0|Main part of the Facia	|1|
+|[FACIA_LOGO_DENISE_D](.STL/FACIA_OFFICIAL/FACIA_LOGO_DENISE_D_v1.0.stl)	|v1.0|The inner part of the “Denise” logo (D letter)	|1|
+|[FACIA_LOGO_DENISE_E](.STL/FACIA_OFFICIAL/FACIA_LOGO_DENISE_E_v1.0.stl)	|v1.0|The inner part of the “Denise” logo (E letter)	|2|
+|[FACIA_LOCK_PINS](.STL/FACIA_OFFICIAL/FACIA_LOCK_PINS_v1.0.stl)	|v1.0|Parts which hold the facia in place	|3|
 
 ### <ins>FACIA_WALKER_REPLICA (Option 2)</ins>  
 
 | FILE NAME | REV. | DESIGNATION | QTY |
 | :--- | :--- | :---: | :---: |
-|FACIA_WALKER_REPLICA	|v1.0|Main part of the Facia	|1|
-|FACIA_WALKER_CD	|v1.0|The 4/5th scaled CD-Rom 5.25” front bezel	|1|
-|FACIA_WALKER_FLOPPY	|v1.0|The 4/5th scaled Floppy drive 3.5” front bezel	|1|
-|FACIA_LOCK_PINS	|v1.0|Parts which hold the facia in place	|3|
+|[FACIA_WALKER_REPLICA](.STL/FACIA_WALKER_REPLICA/FACIA_WALKER_REPLICA_v1.0.stl)	|v1.0|Main part of the Facia	|1|
+|[FACIA_WALKER_CD](.STL/FACIA_WALKER_REPLICA/FACIA_WALKER_CD_v1.0.stl)	|v1.0|The 4/5th scaled CD-Rom 5.25” front bezel	|1|
+|[FACIA_WALKER_FLOPPY](.STL/FACIA_WALKER_REPLICA/FACIA_WALKER_FLOPPY_v1.0.stl)	|v1.0|The 4/5th scaled Floppy drive 3.5” front bezel	|1|
+|[FACIA_LOCK_PINS](.STL/FACIA_WALKER_REPLICA/FACIA_LOCK_PINS_v1.0.stl)	|v1.0|Parts which hold the facia in place	|3|
 
 The design has been validated using JLCPCB, SLA 3D printing services. Multiple trials have been made, and design changes during the development. The parts have been printed specifically with <b>JLC Black Resin</b>, which provides a great surface finish, precise tolerances, and excellent mechanical properties.  
 
