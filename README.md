@@ -617,9 +617,9 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 * Connect to the appropriate Terminal Blocks of the Analogue Amplifier the 5 individual wires of the [Amplifier Connect Cable](#amplifier-connect-cable);  
 * Mount the Analogue Amplifier inside the MAIN_UPPER_PART. Just like the main Switches, the Amplifier is mounted on the front facia of the case by its volume button (with a large nut). There is a pin and a matching hole inside the case to ensure the perfect orientation of the amplifier The PCB can be then secured with 1x M3 screw (which is not very easy to access, I know… My bad...).  
 
-<b>The Top Part assembly of the Denise Walker case is now complete, congratulations!</> 😊  
+<b>The Top Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
 
-You can now close the WALKER CASE! 😎  
+<b>You can now close the WALKER CASE!</b> 😎  
 
 But just before that, don’t forget to connect the 5-Pin Molex connector at the lose end of the Amplifier Connect Cable, to the female connector on the ClockPort & Amp Breakout PCB, attached to Bottom Part of the case... and don’t forget to disconnect it when you want to open the case again!  
 
