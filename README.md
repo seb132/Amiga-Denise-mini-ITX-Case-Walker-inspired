@@ -452,7 +452,7 @@ The design of the PiStorm version of the Mega CPU Relocator is only at the early
 ## 17. Custom Cables Required  
 Besides the cables you can directly source from AliExpress, that have been quoted in the previous sections, you will have to build various cables yourself. These cables are:  
 
-## Fan Power Cable  
+### Fan Power Cable  
 This is an extension cable required to power the NOCTUA fan at the bottom of the case.  
 
 *	Components: …  
@@ -512,7 +512,7 @@ This cable connects to the IDE controller of the accelerator board, then to the 
 
 ![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
 
-### Audio Amplifier Connection Cable  
+### Amplifier Connect Cable  
 This is a 5 wires cable, directly connected to the terminal blocks of the Analogue Amplifier, to supply power, ground, and audio signals IN to the amplifier. On its other end, a Molex connector # 5037-5053, allow to connect and disconnect from the ClockPort & Amp Breakout PCB, when opening the Walker Case.  
 
 *	Components: …  
