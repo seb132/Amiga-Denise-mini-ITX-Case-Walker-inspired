@@ -140,36 +140,36 @@ Once you have chosen the front facia you want for your own case, you will need t
 
 ### <ins>MAIN PARTS</ins>  
 
-| FILE NAME | DESIGNATION | QTY |
-| :--- | :--- | :---: |
-|MAIN_LOWER_PART |Bottom part of the Walker case |1|  
-|MAIN_UPPER_PART |Top part of the Walker case |1|
-|LAN_FLANGE_L (or _R) |RJ45 LAN flange cover |1|
-|PSU_VERTICAL_BRACKETS |2 vertical brackets holding the PSU bracket |2|
-|PSU_TRANSVERSAL_BRACKET |Main PSU bracket |1|
-|SPEAKERS_BACK_PLATES |The parts which allow to mount the speakers |2|
-|SPEAKERS_FRONT_FRAMES |(optional) Fabrics frame to hide the speakers |2|
-|CD_BRACKET |To hold the Slim CD in place |1|
-|CARD_BRACKET_CF |To hold the CF2IDE adapter |1|
-|CARD_BRACKET_SD |(optional) If you prefer SD cards rather than CF |-|
+| FILE NAME | REV. | DESIGNATION | QTY |
+| :--- | :--- | :---: | :---: |
+|[MAIN_LOWER_PART](./STL/MAIN_LOWER_PART_v1.0.stl) |v1.0|Bottom part of the Walker case |1|  
+|[MAIN_UPPER_PART](./STL/MAIN_UPPER_PART_v1.0.stl) |v1.0|Top part of the Walker case |1|
+|[LAN_FLANGE_L (or _R)](./STL/LAN_FLANGE_R_v1.0.stl) |v1.0|RJ45 LAN flange cover |1|
+|[PSU_VERTICAL_BRACKETS](./STL/PSU_VERTICAL_BRACKETS_v1.0.stl) |v1.0|2 vertical brackets holding the PSU bracket |2|
+|[PSU_TRANSVERSAL_BRACKET](.STL/PSU_TRANSVERSAL_BRACKET_v1.0.stl) |v1.0|Main PSU bracket |1|
+|[SPEAKERS_BACK_PLATES](./STL/SPEAKERS_BACK_PLATES_v1.0.stl) |v1.0|The parts which allow to mount the speakers |2|
+|[SPEAKERS_FRONT_FRAMES](./STL/SPEAKERS_FRONT_FRAMES_v1.0.stl) |v1.0|(optional) Fabrics frame to hide the speakers |2|
+|[CD_BRACKET](./STL/CD_BRACKET_v1.0.stl) |v1.0|To hold the Slim CD in place |1|
+|[CARD_BRACKET_CF](./STL/CARD_BRACKET_CF_v1.0.stl) |v1.0|To hold the CF2IDE adapter |1|
+|[CARD_BRACKET_SD](./STL/CARD_BRACKET_SD_v1.0.stl) |v1.0|(optional) If you prefer SD cards rather than CF |-|
 
 ### <ins>FACIA_OFFICIAL (Option 1)</ins>  
 
-| FILE NAME | DESIGNATION | QTY |
-| :--- | :--- | :---: |
-|FACIA_DENISE	|Main part of the Facia	|1|
-|FACIA_LOGO_DENISE_D	|The inner part of the “Denise” logo (D letter)	|1|
-|FACIA_LOGO_DENISE_E	|The inner part of the “Denise” logo (E letter)	|2|
-|FACIA_LOCK_PINS	|Parts which hold the facia in place	|3|
+| FILE NAME | REV. | DESIGNATION | QTY |
+| :--- | :--- | :---: | :---: |
+|FACIA_DENISE	|v1.0|Main part of the Facia	|1|
+|FACIA_LOGO_DENISE_D	|v1.0|The inner part of the “Denise” logo (D letter)	|1|
+|FACIA_LOGO_DENISE_E	|v1.0|The inner part of the “Denise” logo (E letter)	|2|
+|FACIA_LOCK_PINS	|v1.0|Parts which hold the facia in place	|3|
 
 ### <ins>FACIA_WALKER_REPLICA (Option 2)</ins>  
 
-| FILE NAME | DESIGNATION | QTY |
-| :--- | :--- | :---: |
-|FACIA_WALKER_REPLICA	|Main part of the Facia	|1|
-|FACIA_WALKER_CD	|The 4/5th scaled CD-Rom 5.25” front bezel	|1|
-|FACIA_WALKER_FLOPPY	|The 4/5th scaled Floppy drive 3.5” front bezel	|1|
-|FACIA_LOCK_PINS	|Parts which hold the facia in place	|3|
+| FILE NAME | REV. | DESIGNATION | QTY |
+| :--- | :--- | :---: | :---: |
+|FACIA_WALKER_REPLICA	|v1.0|Main part of the Facia	|1|
+|FACIA_WALKER_CD	|v1.0|The 4/5th scaled CD-Rom 5.25” front bezel	|1|
+|FACIA_WALKER_FLOPPY	|v1.0|The 4/5th scaled Floppy drive 3.5” front bezel	|1|
+|FACIA_LOCK_PINS	|v1.0|Parts which hold the facia in place	|3|
 
 The design has been validated using JLCPCB, SLA 3D printing services. Multiple trials have been made, and design changes during the development. The parts have been printed specifically with <b>JLC Black Resin</b>, which provides a great surface finish, precise tolerances, and excellent mechanical properties.  
 
