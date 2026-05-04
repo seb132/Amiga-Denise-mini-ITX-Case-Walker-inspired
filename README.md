@@ -605,31 +605,31 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### K)	MAIN_UPPER_PART Preparation  
 *	Present the FACIA you want to install on the MAIN_UPPER_PART;  
-*	Install the 3x FACIA_LOCK_PINS inside the Top Part of the case (they should fit in the existing groove), and attach the FACIA with 3x M3 screws;  
+*	Install the 3x FACIA_LOCK_PINS inside the Top Part of the case (they should fit in the existing grooves), and attach the FACIA with 3x M3 screws;  
 *	If you have chosen the Official one, with the large Denise Logo: using Cyanoacrylate glue, fix permanently the FACIA_LOGO_DENISE_D, and the 2x FACIA_LOGO_DENISE_E in the appropriate areas of the MAIN_UPPER_PART to complete the FACIA design… An anti-fool design should prevent any mistake here;   
-*	If you have chosen the Walker Replica Facia, you glue in place the small Floppy bezel and the small CD-ROM bezels replicas in their respective areas, on the FACIA_WALKER_REPLICA.  
+*	If you have chosen the Walker Replica Facia: directly glue the small Floppy bezel and the small CD-ROM bezel replicas in their respective locations, on the FACIA_WALKER_REPLICA.  
 
 ### L)	Speakers Installation  
 *	Present the 2x Speakers (to which you have already soldered the +/- power cables) in their respective locations, wires facing down, and bring the SPEAKERS_BACK_PLATES on the other side, inside the Top Part of the case;  
-*	The locating round pins will help positioning the SPEAKERS_BACK_PLATES, and a triangle marking, on the part, to be aligned with a triangle marking on the case, will give the final orientation of the Back Plates;  
-*	Once positioned, attach the 2x Speakers with the 4x M3 Screws per speaker (8 in total);  
-*	Cut the speakers’ wires to the required length and connect permanently to the Analogue Amplifier;  
-* Connect on the terminal blocks of the Analogue Amplifier the 5 individual wires of the Amplifier Connect Cable;  
-* Mount the Analogue Amplifier inside the MAIN_UPPER_PART. The amplifier is mounted on the fron facia of the case by its volume button (large nut). There is a pin and a matching hole on the case to ensure the perfect orientation of the amplifier The PCB can be then secured with 1x M3 screw (which is not very easy to access, I know… My bad...).  
+*	The locating round pins will help positioning the SPEAKERS_BACK_PLATES, and a triangle marking, on the part, to be aligned with a triangle marking on the case, will give you the final orientation of the Back Plates;  
+*	Once positioned, attach the 2x Speakers with 4x M3 Screws per speaker (8x screws in total);  
+* Cut the speakers’ wires to the required length, and connect respectively to the Left and Right output Terminal Blocks, on the Analogue Amplifier;  
+* Connect to the appropriate Terminal Blocks of the Analogue Amplifier the 5 individual wires of the [Amplifier Connect Cable](#amplifier-connect-cable);  
+* Mount the Analogue Amplifier inside the MAIN_UPPER_PART. Just like the main Switches, the Amplifier is mounted on the front facia of the case by its volume button (with a large nut). There is a pin and a matching hole inside the case to ensure the perfect orientation of the amplifier The PCB can be then secured with 1x M3 screw (which is not very easy to access, I know… My bad...).  
 
-The Top Part assembly of the Denise Walker case is now complete, congratulations! 😊  
+<b>The Top Part assembly of the Denise Walker case is now complete, congratulations!</> 😊  
 
 You can now close the WALKER CASE! 😎  
 
-Just before that, don’t forget to connect the 5-Pin Molex connector at the lose end of the Amplifier Connect Cable, to the female connector on the ClockPort & Amp Breakout PCB, attached to Bottom Part of the case.  
+But just before that, don’t forget to connect the 5-Pin Molex connector at the lose end of the Amplifier Connect Cable, to the female connector on the ClockPort & Amp Breakout PCB, attached to Bottom Part of the case... and don’t forget to disconnect it when you want to open the case again!  
 
 ## 19. FUTURE IDEAS / IMPROVEMENTS  
 Without any priority or order of importance, I have started to record improvement ideas.  
-No doubt the list will continue to grow as the development progresses, and the assembly of the first prototype.  
+No doubt the list will continue to grow as the development progresses, and during the assembly of the first prototype.  
 
-*	<b>Idea 2026-001</b> – Re-design the MAIN_BOTTOM_PART to make it “non-board dependant”, and design a separate custom tray (aluminium sheet-metal) to interchange different mini-ITX motherboards in the same case (ALICIA 1200 / DENISE…);  
+*	<b>Idea # 2026-001</b> – Re-design the MAIN_BOTTOM_PART to make it “non-board dependant”, and design a separate custom tray (aluminium sheet-metal) to interchange different mini-ITX motherboards in the same case (ALICIA 1200 / DENISE…);  
 
-*	<b>Idea 2026-002</b> – Reverse the brass insert access to secure the Amplifier inside the MAIN_UPPER_PART;  
+*	<b>Idea # 2026-002</b> – Reverse the brass insert access to secure the Amplifier inside the MAIN_UPPER_PART;  
 
-*	<b>Idea 2026-003</b> – Add ON/OFF-switches for LED strips…  
+*	<b>Idea # 2026-003</b> – Add ON/OFF-switches for LED strips…  
 
