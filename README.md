@@ -409,7 +409,7 @@ It also contains 3 different circuits:
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
 
-### The ClockPort and Amp Breakout  
+### The ClockPort & Amp Breakout  
 This PCB is attached to the Bottom Part of the case, on the PSU_TRANSVERSAL_BRACKET.  
 It contains 2 different circuits:  
 
@@ -541,7 +541,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### B) PSU_TRANSVERSAL_BRACKET Assembly Preparation  
 *	Install 3x M3 Hexagonal Standoffs on the bracket (2x directly on the Brass Inserts available on the bracket, and 1x with the M3 Lock Nut);  
-*	Install the [ClockPort & Amp Breakout PCB](#the-clockport-and-amp-breakout) (with 3x M3 screws).  
+*	Install the [ClockPort & Amp Breakout PCB](#the-clockport-amp-breakout) (with 3x M3 screws).  
 
 ### C)	MAIN_LOWER_PART Preparation  
 * Install the 4x M4 motherboard standoffs;  
