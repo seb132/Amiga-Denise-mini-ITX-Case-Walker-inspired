@@ -582,14 +582,14 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 ### G) Motherboard Installation   
 *	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws);  
 *	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);
-*	Coonect the 8 wires of the ON/OF and Reset cables to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest to connect the 4x wires together on the 2x LED +/- pins, either with a piggy-back connection at the back of the switches (the neatest way), or by adding a small split cable on the 2x pins of the motherboard connector, which can be sourced from AliExpress;
+*	Connect the 8x wires of the ON/OF and Reset Switches to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest connecting the 4x wires together on the 2x LED +/- pins, either with a custom piggy-back connection at the rear of the switches (the neatest way), or by using the small 2-to-4 DuPont Splitter Cable on the 2x pins of the motherboard connector;
 *	<i><b>(optional)</i></b> Install the Raspberry Pi-Zero for RGB-to-HDMI, and connect its HDMI Cable (the mini-HDMI angled connector).  
 
 ### H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
-*	Connect the Motherboard Floppy Cable to the Rear VGA/Floppy/HDMI Breakout PCB;  
-*	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and fasten it with the 4x Hex screws from the DB23 Floppy connector and the DB 15 VGA connector;  
-*	Connect the Video Cables (Motherboard and RTG);  
-*	(optional) Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed (the straight HDMI connector).  
+*	Connect the Motherboard Floppy Cable and the Motherboard Video Cable to the [Rear VGA/Floppy/HDMI Breakout](#rear-breakout) PCB;  
+*	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and secure it with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port;  
+*	<i><b>(optional)</i></b> Connect the RTG Video Cable (if the GBPII+ Mini RTG card is installed);  
+*	<i><b>(optional)</i></b> Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed (the straight HDMI connector).  
 
 ### J)	PSU Installation  
 *	Connect the ClockPort Cable to the back of the ClockPort & Amp Breakout mounted on the PSU_TRANSVERSAL_BRACKET Assembly;  
