@@ -560,16 +560,16 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Connect the short side of the IDE Cable to the CF-to-IDE Adapter, at the front of the case.  
 
 ### E)	Denise Motherboard Preparation  
-*	Connect the Motherboard Internal Audio Cable to Denise, on the 3-Pin connector at the back left of the card;  
+* Connect the Internal Audio Cable to the motherboard, on the 3-Pin connector at the rear corner of the card, next to the nearest M4 Screw to the DB23 Video Port;  
 *	Remove the MC68000 CPU and the Denise IC;  
-*	Install the Mega CPU Relocator PCB;  
+*	Install the [Mega CPU Relocator](#the-mega-cpu-relocator) PCB;  
 *	Re-Install the Denise IC on the Mega CPU Relocator PCB;  
-*	Connect the Motherboard Floppy Cable to the motherboard, on the 34-Pin floppy connector at the back left of the card;  
-*	Connect the Motherboard Video Cable to the motherboard, on the 10-Pin video connector close to the floppy connector at the rear of the card;  
-*	Install the chosen accelerator card onto the Mega CPU Relocator PCB;  
-*	Install the optional IDE Changer PCB on the Accelerator Board (only if 68030-TKv2 board is installed);  
-*	Connect the ClockPort Cable to the Mega CPU Relocator PCB;  
-*	(optional) Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the RTG Video Cable to it;  
+*	Connect the [Motherboard Floppy Cable](#motherboard-floppy-cable) to the motherboard, on the 34-Pin floppy connector at the rear of the card, just behind the DB23 Video Port;  
+*	Next to it, connect the [Motherboard Video Cable](#motherboard-video-cable) to the motherboard, on the small 10-Pin video connector in front of the floppy connector, at the rear of the card;  
+*	Install your preferred accelerator card on the Mega CPU Relocator PCB;  
+*	Install the optional [IDE Changer](#the-ide-changer) PCB on the Accelerator Board (only if a 68030-TKv2 board is in-use);  
+*	Connect the [ClockPort Cable](#clockport-cable) to the Mega CPU Relocator PCB;  
+*	(optional) Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the [RTG Video Cable](#rtg-video-cable) to it;  
 *	(optional) Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
 
 ### F)	Fan Installation  
