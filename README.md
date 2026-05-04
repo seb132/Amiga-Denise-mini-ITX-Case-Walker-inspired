@@ -275,7 +275,7 @@ I knew the TEAC CD-224E is compatible with the Amiga (it is a 24X IDE CD-Rom, an
 
 ![](./PICTURES/PICS-ILLUSTR/TEAC_CD-224E-R_with_Logo.jpg)  
 
-Because I thought it was a great idea, I used the 44-Pin IDE connector position, at the back of the CD, as a longitudinal reference for the IDE ribbon cable, and I aligned all the connectors to that reference, again for cable management purpose: the CD-Rom’s IDE connector, the CF-to-IDE adapter’s connector, and the 68030-accelerator board’s IDE connector.  
+Because I thought it was a great idea (lol), I used the 44-Pin IDE connector position, at the back of the CD, as a transversal distance reference for the IDE ribbon cable, and I aligned all the connectors to that reference, for cable management purpose (again!): the CD-Rom’s IDE connector, the CF-to-IDE adapter’s connector, and the 68030-accelerator board’s IDE connector.  
 
 Since the TF536 also has a 44-Pin IDE connector, the location of the CD-Rom and the design of the CPU Relocator have been adjusted to match and directly align all the connectors.
 For the 68030-TKv2, which has a 40-Pin IDE connector onboard, I decided to design a small IDE-type connector changer PCB, so I could align a 44-Pin IDE connector, with all the other devices and with the IDE ribbon cable, even for this board.  
@@ -523,8 +523,8 @@ This is a 5 wires cable, directly connected to the terminal blocks of the Analog
 SCREWS ONLY REQUIRE TO BE BROUGHT TO CONTACT. DO NOT USE EXCESSIVE FORCE. IF SOMETHING DOESN’T GO SMOOTHLY, CHECK THE INSERT, CHECK THE SCREW (ITS LENGTH, THREAD AND DIAMETER), BUT DO NOT FORCE!  
 
 Now... The case is mainly composed by 2 parts:  
-*	the MAIN_LOWER_PART, on which is installed the motherboard, the power supply, and most of the required and specifically designed PCBs (Gotek, Rear Breakout PCB, etc.), and  
-*	the MAIN_UPPER_PART, to which are attached the speakers and the Amplifier, and the different front facia possible, which are swappable.  
+*	the <b>MAIN_LOWER_PART</b>, the Bottom Part of the case, on which is installed the Motherboard, the Power Supply, and all the required and specifically designed PCBs (OpenFlops Gotek, Rear Breakout, etc.), and  
+*	the <b>MAIN_UPPER_PART</b>, the Top Part of the case, to which are attached the cosmetic Front Facia of the case, the 2x Speakers and the Amplifier, and the different front facia possible, which are swappable.  
 
 The 2 parts of the case are locked together by 2x M4 Thumb Screws at the rear of the case, after they have been pre-assembled and secured through the 6x “L-shaped” tabs distributed all around the contact frame.  
 
