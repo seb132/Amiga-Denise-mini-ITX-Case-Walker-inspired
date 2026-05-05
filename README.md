@@ -544,6 +544,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	CARD_BRACKET_CF: bolt-on the CF-to-IDE Adapter to the bracket (4x M2 bolts);  
 *	CARD_BRACKET_SD: slide the SD Card Reader Extension inside the bracket.  
 
+![](./PICTURES/PICS-ILLUSTR/CF-Card_SD-Card_Assemblies.jpg)  
+
 ### B) PSU_TRANSVERSAL_BRACKET Assembly Preparation  
 *	Install 3x M3 Hexagonal Standoffs on the bracket (2x directly on the Brass Inserts available on the bracket, and 1x with the M3 Lock Nut);  
 *	Install the [ClockPort & Amp Breakout](#amp-breakout) PCB (with 3x M3 screws).  
