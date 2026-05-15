@@ -368,6 +368,12 @@ I chose 25 cm of cable, but shorter probably could work too (I did not test the 
  </sup>
  
 ### Cables  
+* 4-Pin Fan to PSU Cable (if Molex): https://www.aliexpress.com/item/32858198601.html  
+  <sup>1-Port / Length 0.25 m  
+  </sup>
+* 4-Pin Fan to PSU Cable (if SATA): https://www.aliexpress.com/item/1005004456086323.html  
+  <sup>Qty 1 / Length 0.27 m  
+  </sup>
 * Motherboard Internal Audio Cable: https://www.aliexpress.com/item/1005006389290211.html  
   <sup>Female to Female / Length 50 cm (30 cm could work too...) / 3 Pin 10 Pces  
   </sup>
@@ -450,15 +456,7 @@ The design of the PiStorm version of the Mega CPU Relocator is only at the early
 
 
 ## 17. Custom Cables Required  
-Besides the cables you can directly source from AliExpress, that have been quoted in the previous sections, you will have to build various cables yourself. These cables are:  
-
-### Fan Power Cable  
-This is an extension cable required to power the NOCTUA fan at the bottom of the case.  
-
-*	Components: …  
-*	Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+Besides the cables you can directly source from AliExpress, that have been linked in the previous sections, you will have to build various cables yourself. These cables are:  
 
 ### Motherboard Floppy Cable  
 This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a simple 34 wires flat ribbon cable, with 1.27 mm pitch, and 2.54 mm pitch IDC 34-Pin floppy connectors, crimped at each end.  
