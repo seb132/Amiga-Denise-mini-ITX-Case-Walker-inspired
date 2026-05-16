@@ -429,10 +429,12 @@ It contains 2 different circuits:
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_Clockport_&_Amp.Breakout.jpg)  
 
-### The IDE Changer  
-This PCB is optional, and will be required (or recommended), only if your accelerator board is a 68030-TKv2, from Matze.  
-It changes the IDE connector's type from the 40-Pin type on the 68030-TKv2 card, to the 44-Pins type used on the rest of the IDE chain, to avoid a complex custom-made cable to be used.  
-Also, for the satisfaction of my personal "OCD", it exactly aligns with the CF-to-IDE and with the CD-ROM IDE connectors.  
+### The IDE Relocators  
+These PCBs are to be used in accordance with your Accelerator Board.  
+There is a version for the TF536, which is only changing the orientation of the 44-Pin connector, to avoid twisting the ribbon IDE cable inside the case.  
+The other version is for the 68030-TKv2, from Matze.  
+This last one also changes the IDE connector's type from the 40-Pin type on the 68030-TKv2 card, to the 44-Pins type used on rest of the IDE chain, to avoid a complex custom-made cable to be used.  
+These adapter boards both ensure that the same IDE cable can be used, independently of the Accelerator Board installed and, for the personal satisfaction of my "OCD", they exactly align the 44-Pin connectors of the Boards with the CF-to-IDE and with the CD-ROM IDE connectors.  
 
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_IDE_Changer.jpg)  
 
