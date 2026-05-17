@@ -580,10 +580,10 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### D)	Slim CD-ROM Installation  
 *	Slide the Slim CD-ROM half-way inside its drawer (do not push it to its final position);  
-*	Connect the [IDE Cable](#ide-cable)'s 44-Pin middle connector at the back of the Slim CD-ROM drive;  
+*	Connect the [IDE Cable](#ide-cable)'s 44-Pin short end connector at the back of the Slim CD-ROM drive;  
 *	Now push the CD-ROM to its final position;  
 *	Install the CD_BRACKET to secure the Slim CD-ROM drive in place (with 2x M3 screws);  
-*	Connect the short side of the IDE Cable to the CF-to-IDE Adapter, at the front of the case.  
+*	Connect the middle connector of the IDE Cable to the CF-to-IDE Adapter, at the front of the case.  
 
 ### E)	Denise Motherboard Preparation  
 * Connect the Internal Audio Cable to the motherboard, to H10, the 3-Pin connector at the rear corner of the card, next to the M4 Screw and to the DB23 Video Port;  
