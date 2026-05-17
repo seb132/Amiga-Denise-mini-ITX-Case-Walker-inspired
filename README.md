@@ -85,7 +85,7 @@ To date:</b>
 ++ The TF536, the 68030-TKv2 and the LAN cards are sourced and working;
 + The Case's 3D parts are designed, validated, and printed, but not FULLY ASSEMBLED; 
 + The Amplifier and the Speakers are sourced but NOT TESTED;
-++ All small hardware are identified and sourced (CFtoIDE adapter, SD extension, ON/OFF & Reset switches, LED strips, fasteners...); 
+++ All small hardware is identified and sourced (CFtoIDE adapter, SD extension, ON/OFF & Reset switches, LED strips, fasteners...); 
 - The PCB "OpenFlops" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
 - The PCB "ClockPort & Amp Breakout" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
 -- The PCB "CPU Relocator" design is IN PROGRESS;
