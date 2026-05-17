@@ -107,8 +107,12 @@ For the best experience with the Denise Walker Case, please follow the recommend
 
         *	Digikey: [2057-PH2RA-04-UA-ND](https://www.digikey.com.au/en/products/detail/adam-tech/PH2RA-04-UA/9830448)  
         *	Mouser: [737-PH2RA-04-UA](https://au.mouser.com/ProductDetail/Adam-Tech/PH2RA-04-UA?qs=HoCaDK9Nz5cRl%2FbR7CiGNQ%3D%3D)
-     
- ![](./PICTURES/PICS-ILLUSTR/Replacement_Connectors.jpg)  
+
+<p align="center">  
+ 
+![](./PICTURES/PICS-ILLUSTR/Replacement_Connectors.jpg)  
+
+</p>  
 
 *	<b>Accelerator Boards</b>: the IDE port of the TF536 or the 68030-TKv2 must be buffered for the long ribbon IDE cable to function properly with 2x devices (CF-to-IDE and CD-ROM).  
 
