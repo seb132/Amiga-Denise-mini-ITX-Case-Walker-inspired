@@ -90,7 +90,7 @@ To date:</b>
 - The PCB "ClockPort & Amp Breakout" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
 -- The PCB "CPU Relocator" design is IN PROGRESS;
 -- The PCB "Rear Breakout" design is IN PROGRESS;
--- The PCB "IDE Connector Changer" design is IN PROGRESS (for TK board);
+-- The 2x PCB "IDE Relocators" design is IN PROGRESS (for TF or TK board);
 ```
 
 ## 5. Boards Configurations & Modififcations  
@@ -529,14 +529,14 @@ This cable connects to the IDE controller of the accelerator board, then to the 
 ### Amplifier Connect Cable  
 This is a 5 wires cable, directly connected to the terminal blocks of the Analogue Amplifier, to supply power, ground, and the audio signals IN to the Amplifier. On its other end, a 5-Pin connector allows to quickly connect and disconnect from the ClockPort & Amp Breakout PCB, when opening of before to close the Walker Case.  
 
-*	Wires: …
+*	Wires: I recommend 22-24G for the 3x Audio signals (White-Black-Red) and 24-28G for the DC power supply (Black-Red) 
 *	5-Pin Connector (Qty 1): Molex ref.<b>50-37-5053</b>  
     * Digikey: [WM18875-ND](https://www.digikey.com.au/en/products/detail/molex/0050375053/403513)  
     * Mouser: [538-50-37-5053](https://au.mouser.com/ProductDetail/Molex/50-37-5053?qs=uJX40y%252BSWqiDzEW%252BqN%252BlGA%3D%3D)  
 *	Crimped tin pins (Qty 5): Molex ref.<b>08-70-1039</b>  
     * Digikey: [WM18889TR-ND](https://www.digikey.com.au/en/products/detail/molex/0008701039/765268)  
     * Mouser: [538-08-70-1039](https://au.mouser.com/ProductDetail/Molex/08-70-1039?qs=o4r9IV%252BgZWM%252BaRyteQikmA%3D%3D)  
-*	Length & Design:  100 mm minimum for the DC Power -/+ (Black GND / Red +12V) and 190 mm minimum for the Audio signals (White L-IN / Black GND / Red R-IN)  
+*	Length & Design:  100 mm minimum for the DC Power -/+ (Black GND / Red +12V) and 190 mm minimum for the Audio signals (White L-IN / Black GND / Red R-IN). You can add 100 to 150 mm to those lengths, to be more comfortable when opening of closing the Walker Case.  
 ![](./PICTURES/PICS-ILLUSTR/Cable-Amplifier.jpg)  
 
 
