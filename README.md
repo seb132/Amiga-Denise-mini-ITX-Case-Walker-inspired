@@ -72,9 +72,9 @@ And the following people for their Open-Source Amiga projects:
 <b>DISCLAIMER #1: this project is still few months away from being completed!  
 Building this case <ins>today</ins> is at your own risks and costs!  
 
-DISCLAIMER #2: completing the Walker Case for Denise is <ins>expensive</ins>!  
+DISCLAIMER #2: building the Walker Case for Denise is <ins>expensive</ins>!  
 To date, almost $1,000 AU has been spent in printing trials and design validations, and more than that to choose the AliExpress parts for it!  
-... And we almost haven't produced any of little PCBs needed for the Case, or even completed their designs and tests!  
+... And we almost haven't produced any of the small PCBs needed for the Case, or even completed their designs and tests!  
 Again, feel free to follow-up on Discord and here to see how we are progressing and how comfortable you are to spend some $$ into it!  
 
 To date:</b>
