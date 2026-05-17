@@ -591,6 +591,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Install the CD_BRACKET to secure the Slim CD-ROM drive in place (with 2x M3 screws - 8 mm long);  
 *	Connect the middle connector of the IDE Cable to the CF-to-IDE Adapter, at the front of the case.  
 
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-D.jpg)  
+
 ### E)	Denise Motherboard Preparation  
 * Connect the Internal Audio Cable to the motherboard, to H10, the 3-Pin connector at the rear corner of the card, next to the M4 Screw and to the DB23 Video Port;  
 *	Remove the MC68000 CPU and the Denise IC;  
