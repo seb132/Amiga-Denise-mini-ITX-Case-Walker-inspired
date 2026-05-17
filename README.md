@@ -90,7 +90,7 @@ To date:</b>
 - The PCB "ClockPort & Amp Breakout" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
 -- The PCB "CPU Relocator" design is IN PROGRESS;
 -- The PCB "Rear Breakout" design is IN PROGRESS;
--- The 2x PCB "IDE Relocators" design is IN PROGRESS (for TF or TK board);
+-- The 2x PCB "IDE Relocators" designs are IN PROGRESS (for TF or TK board);
 ```
 
 ## 5. Boards Configurations & Modififcations  
