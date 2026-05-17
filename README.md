@@ -466,17 +466,32 @@ This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout 
 * Flat Cable: https://www.aliexpress.com/item/1005009959298698.html  
   <sup>34 Pins (Yellow) / 1 Meter  
   </sup>  
-* IDC connector: https://www.aliexpress.com/item/1005002889130633.html  
+* IDC connector (Qty 2): https://www.aliexpress.com/item/1005002889130633.html  
   <sup>34 Pins / 10 Pces  
   </sup>  
-* Length & Design:  Connector #1 UP <--- 100 mm ---> Connector #2 DOWN
+* Length & Design: Connector #1 UP <--- 100 mm ---> Connector #2 DOWN  
 ![](./PICTURES/PICS-ILLUSTR/Cable-Floppy.jpg)  
 
 ### Motherboard Video Cable  
 This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
 
-*	Components: …  
-*	Length & Design:  
+
+
+    *	PWR/RST/LED connector: Adam Tech ref. <b>PH1RB-06-UA</b>  
+
+        *	Digikey: [2057-PH1RB-06-UA-ND](https://www.digikey.com.au/en/products/detail/adam-tech/ph1rb-06-ua/9830592)  
+        *	Mouser: [737-PH1RB-06-UA](https://au.mouser.com/ProductDetail/Adam-Tech/PH1RB-06-UA?qs=HoCaDK9Nz5ena%252ButqymsXQ%3D%3D)  
+
+
+
+
+* Flat Cable: https://www.aliexpress.com/item/1005006263028665.html  
+  <sup>10P / 1 Meter  
+  </sup>  
+* IDC connector (Qty 2): TE Connectivity AMP ref. <b>1-111623-8</b>
+    * Digikey: [AKA10L-ND](https://www.digikey.com.au/en/products/detail/te-connectivity-amp-connectors/1-111623-8/765777)  
+    * Mouser: [571-1-111623-8](https://au.mouser.com/ProductDetail/TE-Connectivity/1-111623-8?qs=ZDXmSm13591KkuGi5zbvUA%3D%3D)  
+*	Length & Design: Connector #1 UP <--- 110 mm ---> Connector #2 DOWN
 ![](./PICTURES/PICS-ILLUSTR/Cable-Video.jpg)  
 
 ### ClockPort Cable  
