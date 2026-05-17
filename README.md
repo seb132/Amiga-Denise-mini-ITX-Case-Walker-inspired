@@ -475,16 +475,6 @@ This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout 
 ### Motherboard Video Cable  
 This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
 
-
-
-    *	PWR/RST/LED connector: Adam Tech ref. <b>PH1RB-06-UA</b>  
-
-        *	Digikey: [2057-PH1RB-06-UA-ND](https://www.digikey.com.au/en/products/detail/adam-tech/ph1rb-06-ua/9830592)  
-        *	Mouser: [737-PH1RB-06-UA](https://au.mouser.com/ProductDetail/Adam-Tech/PH1RB-06-UA?qs=HoCaDK9Nz5ena%252ButqymsXQ%3D%3D)  
-
-
-
-
 * Flat Cable: https://www.aliexpress.com/item/1005006263028665.html  
   <sup>10P / 1 Meter  
   </sup>  
