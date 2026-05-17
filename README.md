@@ -469,7 +469,7 @@ This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout 
 * IDC connector: https://www.aliexpress.com/item/1005002889130633.html  
   <sup>34 Pins / 10 Pces  
   </sup>  
-* Length & Design:  
+* Length & Design:  Connector #1 UP <--- 100 mm ---> Connector #2 DOWN
 ![](./PICTURES/PICS-ILLUSTR/Cable-Floppy.jpg)  
 
 ### Motherboard Video Cable  
