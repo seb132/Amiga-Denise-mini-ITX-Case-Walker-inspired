@@ -93,7 +93,7 @@ To date:</b>
 -- The 2x PCB "IDE Relocators" designs are IN PROGRESS (for TF or TK board);
 ```
 
-## 5. Boards Configurations & Modififcations  
+## 5. Boards Configurations & Modifications  
 For the best experience with the Denise Walker Case, please follow the recommendations below:  
 
 *	<b>DENISE motherboard</b>: the front connectors PWR, RST, LED, as well as the jumpers JP2 and JP3 can be advantageously replaced by 90 degrees angled versions, for easier access with the jumpers or with the DuPont cables connected to the front switches, once the case is fully assembled:
