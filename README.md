@@ -81,7 +81,7 @@ To date:</b>
 
 ```diff
 ++ The DENISE board is assembled and working;
-++ The PSU sourced (2 models);
+++ The PSU is sourced (2 models);
 ++ The TF536, the 68030-TKv2 and the LAN cards are sourced and working;
 + The Case's 3D parts are designed, validated, and printed, but not FULLY ASSEMBLED; 
 + The Amplifier and the Speakers are sourced but NOT TESTED;
