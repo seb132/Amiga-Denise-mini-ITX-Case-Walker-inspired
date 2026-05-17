@@ -572,21 +572,21 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### B) PSU_TRANSVERSAL_BRACKET Assembly Preparation  
 *	Install 3x M3 Hexagonal Standoffs on the bracket (2x directly on the Brass Inserts available on the bracket, and 1x with the M3 Lock Nut);  
-*	Install the [ClockPort & Amp Breakout](#amp-breakout) PCB (with 3x M3 screws).  
+*	Install the [ClockPort & Amp Breakout](#amp-breakout) PCB (with 3x M3 screws - 6 mm long).  
 ![](./PICTURES/PICS-ILLUSTR/PSU_TRANSVERSAL_BRACKET_Assembly.jpg)  
 
 ### C)	MAIN_LOWER_PART Preparation  
 * Install the 4x M4 Hexagonal Standoffs at the bottom of the case;  
-*	Install the 2x PSU_VERTICAL_BRACKETS (with 2x M3 screws);  
+*	Install the 2x PSU_VERTICAL_BRACKETS (with 2x M3 screws - 8 mm long);  
 *	At the front of the case, install the Reset Switch button and the ON/OF Switch button (with their cables lying inside the case);  
-* Immediately next to them, install the [OpenFlops “Walker Edition”](#the-openflops-walker-edition) PCB (with 5x M3 screws);  
-* Install the CARD_BRACKET_CF assembly (or the CARD_BRACKET_SD assembly, with 2x M3 screws).  
+* Immediately next to them, install the [OpenFlops “Walker Edition”](#the-openflops-walker-edition) PCB (with 5x M3 screws - 6 mm long);  
+* Install the CARD_BRACKET_CF assembly (or the CARD_BRACKET_SD assembly, with 2x M3 screws - 8 mm long).  
 
 ### D)	Slim CD-ROM Installation  
 *	Slide the Slim CD-ROM half-way inside its drawer (do not push it to its final position);  
 *	Connect the [IDE Cable](#ide-cable)'s 44-Pin short end connector at the back of the Slim CD-ROM drive;  
 *	Now push the CD-ROM to its final position;  
-*	Install the CD_BRACKET to secure the Slim CD-ROM drive in place (with 2x M3 screws);  
+*	Install the CD_BRACKET to secure the Slim CD-ROM drive in place (with 2x M3 screws - 8 mm long);  
 *	Connect the middle connector of the IDE Cable to the CF-to-IDE Adapter, at the front of the case.  
 
 ### E)	Denise Motherboard Preparation  
