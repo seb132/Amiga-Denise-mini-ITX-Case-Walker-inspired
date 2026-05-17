@@ -582,6 +582,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 * Immediately next to them, install the [OpenFlops “Walker Edition”](#the-openflops-walker-edition) PCB (with 5x M3 screws - 6 mm long);  
 * Install the CARD_BRACKET_CF assembly (or the CARD_BRACKET_SD assembly, with 2x M3 screws - 8 mm long).  
 
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-C.jpg)  
+
 ### D)	Slim CD-ROM Installation  
 *	Slide the Slim CD-ROM half-way inside its drawer (do not push it to its final position);  
 *	Connect the [IDE Cable](#ide-cable)'s 44-Pin short end connector at the back of the Slim CD-ROM drive;  
