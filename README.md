@@ -592,8 +592,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Re-Install the Denise IC on the Mega CPU Relocator PCB;  
 *	Connect the [Motherboard Floppy Cable](#motherboard-floppy-cable) to the motherboard, on the 34-Pin Floppy connector at the rear of the card, just behind the DB23 Video Port;  
 *	Next to it, connect the [Motherboard Video Cable](#motherboard-video-cable) to the motherboard, on H1, the shrouded small 10-Pin video connector at the back of the Floppy connector (rear of the card);  
-*	Install your preferred accelerator card on the Mega CPU Relocator PCB;  
-*	Install the optional [IDE Changer](#the-ide-changer) PCB on the Accelerator Board (only if a 68030-TKv2 board is in-use);  
+*	Install your preferred Accelerator Board on the Mega CPU Relocator PCB (TF536 or 68030-TKv2);  
+*	Install the [IDE Relocator](#the-ide-changer) PCB corresponding to your Accelerator Board (TF536 or 68030-TKv2);  
 *	Connect the [ClockPort Cable](#clockport-cable) to the Mega CPU Relocator PCB;  
 *	<i><b>(optional)</b></i> Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the [RTG Video Cable](#rtg-video-cable) to it;  
 *	<i><b>(optional)</b></i> Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
