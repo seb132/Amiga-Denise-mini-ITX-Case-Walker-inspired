@@ -39,6 +39,8 @@ And the following people for their Open-Source Amiga projects:
 ## 3.Specifications  
 ![](./PICTURES/PICS-ILLUSTR/Specifications.jpg)  
 
+*	The case (almost) fits on a A4 page. Dimensions are L 30.80 cm x W 22.20 cm x H 21.30 cm;
+
 *	DENISE mini-ITX motherboard (170 mm x 170 mm) – the Amiga 500+ ECS replica;  
 
 *	Power Supply: flex-ATX 1U;  
