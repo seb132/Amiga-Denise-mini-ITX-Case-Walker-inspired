@@ -470,55 +470,48 @@ This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout 
   <sup>34 Pins / 10 Pces  
   </sup>  
 * Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Cable-Floppy.jpg)  
 
 ### Motherboard Video Cable  
 This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
 
 *	Components: …  
 *	Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Cable-Video.jpg)  
 
 ### ClockPort Cable  
 This cable connects the Mega CPU Relocator PCB to the ClockPort & Amp Breakout PCB. It is a 22 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 22-Pin floppy connectors, crimped at each end.  
 
 *	Components: …  
 *	Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Cable-Clockport.jpg)  
 
 ### RTG Video Cable  
 This cable connects the GBAPII+ Mini board to Rear the VGA/Floppy/HDMI Breakout PCB. It is a 20 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 20-Pin floppy connectors, crimped at each end.  
 
 *	Components: …  
 *	Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Cable-RTG.jpg)  
 
 ### OpenFlops Floppy Cable  
 Using the same components and design than the Motherboard Floppy Cable, this cable connects Rear VGA/Floppy/HDMI Breakout PCB to the OpenFlops “Walker Edition” PCB, at the front of the case.  
 
 *	Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Cable-Gotek.jpg)  
 
 ### IDE Cable  
 This cable connects to the IDE controller of the accelerator board, then to the Slim CD-ROM, before to connect at its other end to the CF-to-IDE Adpater. It is a standard 44 wires 44-Pin flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 44-Pin floppy connectors, crimped at each end and in the middle.  
 
 *	Components: …  
 *	Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Cable-IDE.jpg)  
 
 ### Amplifier Connect Cable  
 This is a 5 wires cable, directly connected to the terminal blocks of the Analogue Amplifier, to supply power, ground, and audio signals IN to the amplifier. On its other end, a Molex connector # 5037-5053, allow to connect and disconnect from the ClockPort & Amp Breakout PCB, when opening the Walker Case.  
 
 *	Components: …  
 *	Length & Design:  
-
-![](./PICTURES/PICS-ILLUSTR/Work-in-Progress.jpg)  
+![](./PICTURES/PICS-ILLUSTR/Cable-Amplifier.jpg)  
 
 
 ## 18. Putting your Denise Walker Case together...  
