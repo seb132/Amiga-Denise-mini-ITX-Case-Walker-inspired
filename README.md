@@ -478,37 +478,52 @@ This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Brea
 * Flat Cable: https://www.aliexpress.com/item/1005006263028665.html  
   <sup>10P / 1 Meter  
   </sup>  
-* IDC connector (Qty 2): TE Connectivity AMP ref. <b>1-111623-8</b>
-    * Digikey: [AKA10L-ND](https://www.digikey.com.au/en/products/detail/te-connectivity-amp-connectors/1-111623-8/765777)  
-    * Mouser: [571-1-111623-8](https://au.mouser.com/ProductDetail/TE-Connectivity/1-111623-8?qs=ZDXmSm13591KkuGi5zbvUA%3D%3D)  
+* IDC connector (Qty 2): Molex ref. <b>087568-1073</b>
+    * Digikey: [WM14310-ND](https://www.digikey.com.au/en/products/detail/molex/0875681073/699259)  
+    * Mouser: [538-87568-1073](https://au.mouser.com/ProductDetail/Molex/87568-1073?qs=8PELaTI4Pt8t%2FPfbUnDDZA%3D%3D)  
 *	Length & Design: Connector #1 UP <--- 110 mm ---> Connector #2 DOWN
 ![](./PICTURES/PICS-ILLUSTR/Cable-Video.jpg)  
 
 ### ClockPort Cable  
 This cable connects the Mega CPU Relocator PCB to the ClockPort & Amp Breakout PCB. It is a 22 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 22-Pin floppy connectors, crimped at each end.  
 
-*	Components: …  
-*	Length & Design:  
+* Flat Cable: https://www.aliexpress.com/item/1005006263028665.html  
+  <sup>24P (remove 2!) / 1 Meter  
+  </sup>  
+* IDC connector (Qty 2): Molex ref. <b>087568-2293</b>
+    * Digikey: [WM14322-ND](https://www.digikey.com.au/en/products/detail/molex/0875682293/699264)  
+    * Mouser: [538-87568-2293](https://au.mouser.com/ProductDetail/Molex/87568-2293?qs=%2FB1RQGSXGA%252BTRdC1SOOQZQ%3D%3D)  
+*	Length & Design: Connector #1 UP <--- 60 mm ---> Connector #2 UP  
 ![](./PICTURES/PICS-ILLUSTR/Cable-Clockport.jpg)  
 
 ### RTG Video Cable  
 This cable connects the GBAPII+ Mini board to Rear the VGA/Floppy/HDMI Breakout PCB. It is a 20 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 20-Pin floppy connectors, crimped at each end.  
 
-*	Components: …  
-*	Length & Design:  
+* Flat Cable: https://www.aliexpress.com/item/1005006263028665.html  
+  <sup>20P / 1 Meter  
+  </sup>  
+* IDC connector (Qty 2): Molex ref. <b>087568-2093</b>
+    * Digikey: [WM14320-ND](https://www.digikey.com.au/en/products/detail/molex/0875682093/699263)  
+    * Mouser: [538-87568-2093](https://au.mouser.com/ProductDetail/Molex/87568-2093?qs=FvmhYe8IiUlhaed8ZyQrCA%3D%3D)  
+*	Length & Design: Connector #1 UP <--- 150 mm ---> Connector #2 DOWN  
 ![](./PICTURES/PICS-ILLUSTR/Cable-RTG.jpg)  
 
 ### OpenFlops Floppy Cable  
 Using the same components and design than the Motherboard Floppy Cable, this cable connects Rear VGA/Floppy/HDMI Breakout PCB to the OpenFlops “Walker Edition” PCB, at the front of the case.  
 
-*	Length & Design:  
+*	Length & Design: Connector #1 UP <--- 280 mm ---> Connector #2 DOWN  
 ![](./PICTURES/PICS-ILLUSTR/Cable-Gotek.jpg)  
 
 ### IDE Cable  
 This cable connects to the IDE controller of the accelerator board, then to the Slim CD-ROM, before to connect at its other end to the CF-to-IDE Adpater. It is a standard 44 wires 44-Pin flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 44-Pin floppy connectors, crimped at each end and in the middle.  
 
-*	Components: …  
-*	Length & Design:  
+* Flat Cable: https://www.aliexpress.com/item/1005006263028665.html  
+  <sup>44P / 1 Meter  
+  </sup>  
+* IDC connector (Qty 3): Molex ref. <b>087568-4493</b>
+    * Digikey: [WM14344-ND](https://www.digikey.com.au/en/products/detail/molex/0875684493/699270)  
+    * Mouser: [538-87568-4493](https://au.mouser.com/ProductDetail/Molex/87568-4493?qs=zSw%2FV05vmENOpmphUkNpPg%3D%3D)  
+*	Length & Design: Connector #1 UP <--- 180 mm ---> Connector #2 DOWN <--- 100 mm ---> Connector #3 DOWN  
 ![](./PICTURES/PICS-ILLUSTR/Cable-IDE.jpg)  
 
 ### Amplifier Connect Cable  
