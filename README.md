@@ -606,6 +606,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	<i><b>(optional)</b></i> Install the GBPII+ Mini RTG card on the out-board Zorro II connector of the motherboard, and the [RTG Video Cable](#rtg-video-cable) to it;  
 *	<i><b>(optional)</b></i> Install the LAN/NIC card on the in-board Zorro II connector of the motherboard, and the right LAN_FLANGE (_R) to it.  
 
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-E.jpg)  
+
 ### F)	Fan Installation  
 *	The NOCTUA fan is mounted under the Denise Motherboard, at the bottom of the case. Check the flow arrow before to attach the fan to the case, as per the manufacturer’s instructions (with the 4x supplied screws, coming with the fan): the arrow must face down, and the cable connectors, should be inside the case;  
 *	Connect the [Fan Power Cable](#fan-power-cable) and run the cable along the bottom of the Case for future connection to the Power Supply. Don't miss this step: once the Denise Once the Denise Motherboard will be in place, the fan connector will be impossible to access…  
