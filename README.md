@@ -629,6 +629,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	<i><b>(optional)</i></b> Connect the RTG Video Cable to the PCB (20-Pin connector, if the GBPII+ Mini RTG card is installed);  
 *	<i><b>(optional)</i></b> Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed, to the PCB (the straight HDMI connector).  
 
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-H.jpg)  
+
 ### J)	PSU Installation  
 *	Connect the ClockPort Cable to the back of the ClockPort & Amp Breakout mounted on the PSU_TRANSVERSAL_BRACKET Assembly;  
 *	Mount the PSU_TRANSVERSAL_BRACKET Assembly onto the 2x PSU_VERTICAL_BRACKETS (with 2x M3 screws);  
@@ -640,6 +642,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
         * 1x on the ClockPort & Amp Breakout PCB, next to the PSU.  
 
 <b>The Bottom Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
+
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-J.jpg)  
 
 ### K)	MAIN_UPPER_PART Preparation  
 *	Present the FACIA you want to install on the MAIN_UPPER_PART;  
