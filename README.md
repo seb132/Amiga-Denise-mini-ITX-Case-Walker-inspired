@@ -615,10 +615,10 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 ![](./PICTURES/PICS-ILLUSTR/Assembly_Step-F.jpg)  
 
 ### G) Motherboard Installation   
-*	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws);  
+*	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws - 6 mm long);  
 *	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);
 *	Connect the 8x wires of the ON/OF and Reset Switches to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest connecting the 4x wires together on the 2x LED +/- pins, either with a custom piggy-back connection at the rear of the switches (the neatest way), or by using the small 2-to-4 DuPont Splitter Cable on the 2x pins of the motherboard connector;
-*	<i><b>(optional)</i></b> Install the Raspberry Pi-Zero for RGB-to-HDMI, and connect its HDMI Cable (the mini-HDMI angled connector).  
+*	<i><b>(optional)</i></b> Install the Raspberry Pi-Zero for RGB-to-HDMI (components UP!), and connect its HDMI Cable (the mini-HDMI angled connector).  
 
 ![](./PICTURES/PICS-ILLUSTR/Assembly_Step-G.jpg)  
 
@@ -634,9 +634,9 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 ### J)	PSU Installation  
 *	Connect the ClockPort Cable to the back of the ClockPort & Amp Breakout mounted on the PSU_TRANSVERSAL_BRACKET Assembly;
 *	Connect the 3-Pin connector of the Motherboard Internal Audio Cable to the ClockPort & Amp Breakout PCB, next to the PSU;  
-*	Mount the PSU_TRANSVERSAL_BRACKET Assembly onto the 2x PSU_VERTICAL_BRACKETS (with 2x M3 screws);  
+*	Mount the PSU_TRANSVERSAL_BRACKET Assembly onto the 2x PSU_VERTICAL_BRACKETS (with 2x M3 screws - 8 mm long);  
 *	Install the PSU and secure it with the required screws at the back of the case (Screws to be detailed in <b>Section 13</b> - WORK IN PROGRESS);  
-*	If you have chosen the Modular PSU, there is no screw at the front to secure the PSU on the bracket. They are not really needed but  you can use an electrical plastic tie-wrap to secure the PSU on the bracket (see the slots on the bracket to insert the tie-wrap);  
+*	If you have chosen the Modular PSU, there is no screw at the front to secure the PSU on the bracket. They are not really needed but you can use an electrical plastic tie-wrap to secure the PSU on the bracket (see the slots on the bracket to insert the tie-wrap);  
 * Connect the main Power cable to the Denise ATX power connector;
 * Use a Molex power connector (or SATA) to connect to the Fan Power Cable;
 * Finally, connect all the 4-Pin power connectors (floppy-type) on the various PCBs located in the case:  
@@ -651,7 +651,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### K)	MAIN_UPPER_PART Preparation  
 *	Present the FACIA you want to install on the MAIN_UPPER_PART;  
-*	Install the 3x FACIA_LOCK_PINS inside the Top Part of the case (they should fit in the existing grooves), and attach the FACIA with 3x M3 screws;  
+*	Install the 3x FACIA_LOCK_PINS inside the Top Part of the case (they should fit in the existing grooves), and attach the FACIA with 3x M3 screws - 8 mm long;  
 *	If you have chosen the Official one, with the large Denise Logo: using Cyanoacrylate glue, fix permanently the FACIA_LOGO_DENISE_D, and the 2x FACIA_LOGO_DENISE_E in the appropriate areas of the MAIN_UPPER_PART to complete the FACIA design… An anti-fool design should prevent any mistake here;   
 *	If you have chosen the Walker Replica Facia: directly glue the small Floppy bezel and the small CD-ROM bezel replicas in their respective locations, on the FACIA_WALKER_REPLICA.  
 
@@ -661,7 +661,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Once positioned, attach the 2x Speakers with 4x M3 Screws per speaker (8x screws in total);  
 * Cut the speakers’ wires to the required length, and connect respectively to the Left and Right output Terminal Blocks, on the Analogue Amplifier;  
 * Connect to the appropriate Terminal Blocks of the Analogue Amplifier the 5 individual wires of the [Amplifier Connect Cable](#amplifier-connect-cable);  
-* Mount the Analogue Amplifier inside the MAIN_UPPER_PART. Just like the main Switches, the Amplifier is mounted on the front facia of the case by its volume button (with a large nut). There is a pin and a matching hole inside the case to ensure the perfect orientation of the amplifier The PCB can be then secured with 1x M3 screw (which is not very easy to access, I know… My bad...).  
+* Mount the Analogue Amplifier inside the MAIN_UPPER_PART. Just like the main Switches, the Amplifier is mounted on the front facia by its volume button (with a large nut). There is a locating pin and a matching hole inside the case to ensure the horizontal orientation of the amplifier The PCB can be then secured with 1x M3 screw - 6 mm (which is not very easy to access, I know... My bad...).  
 
 <b>The Top Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
 
