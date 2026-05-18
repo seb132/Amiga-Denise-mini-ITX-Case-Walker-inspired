@@ -660,7 +660,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 ### L)	Speakers Installation  
 *	Present the 2x Speakers (to which you have already soldered the +/- power cables) in their respective locations, wires facing down, and bring the SPEAKERS_BACK_PLATES on the other side, inside the Top Part of the case;  
 *	The locating round pins will help positioning the SPEAKERS_BACK_PLATES, and a triangle marking, on the part, to be aligned with a triangle marking on the case, will give you the final orientation of the Back Plates;  
-*	Once positioned, attach the 2x Speakers with 4x M3 Screws per speaker (8x screws in total);
+*	Once positioned, attach the 2x Speakers with 4x M3 Screws per speaker (8x screws in total - 8-10 mm long);
 *	<i><b>(optional)</i></b> You can install the fabrics frame if you prefer to hide the speakers (speaker's fabric mesh can be glued around the frame);
 
 ![](./PICTURES/PICS-ILLUSTR/Assembly_Step-L1.jpg)  
