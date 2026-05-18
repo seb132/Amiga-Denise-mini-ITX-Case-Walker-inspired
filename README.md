@@ -620,6 +620,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Connect the 8x wires of the ON/OF and Reset Switches to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest connecting the 4x wires together on the 2x LED +/- pins, either with a custom piggy-back connection at the rear of the switches (the neatest way), or by using the small 2-to-4 DuPont Splitter Cable on the 2x pins of the motherboard connector;
 *	<i><b>(optional)</i></b> Install the Raspberry Pi-Zero for RGB-to-HDMI, and connect its HDMI Cable (the mini-HDMI angled connector).  
 
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-G.jpg)  
+
 ### H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
 *	Connect the Motherboard Floppy Cable and the Motherboard Video Cable to the [Rear VGA/Floppy/HDMI Breakout](#rear-breakout) PCB;  
 *	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and secure it with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port on the PCB;  
