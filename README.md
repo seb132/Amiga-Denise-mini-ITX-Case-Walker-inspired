@@ -632,14 +632,18 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 ![](./PICTURES/PICS-ILLUSTR/Assembly_Step-H.jpg)  
 
 ### J)	PSU Installation  
-*	Connect the ClockPort Cable to the back of the ClockPort & Amp Breakout mounted on the PSU_TRANSVERSAL_BRACKET Assembly;  
+*	Connect the ClockPort Cable to the back of the ClockPort & Amp Breakout mounted on the PSU_TRANSVERSAL_BRACKET Assembly;
+*	Connect the 3-Pin connector of the Motherboard Internal Audio Cable to the ClockPort & Amp Breakout PCB, next to the PSU;  
 *	Mount the PSU_TRANSVERSAL_BRACKET Assembly onto the 2x PSU_VERTICAL_BRACKETS (with 2x M3 screws);  
 *	Install the PSU and secure it with the required screws at the back of the case (Screws to be detailed in <b>Section 13</b> - WORK IN PROGRESS);  
-*	If you have chosen the Modular PSU, there is no screw at the front to secure the PSU on the bracket, but you can use an electrical plastic tie-wrap to secure the PSU on the bracket (see the slots on the bracket to insert the tie-wrap);  
-* Always if you have chosen the Modular PSU, connect the short ATX Power Cable (14-Pin to 24-Pin) to the Denise ATX power connector, the Fan Power Cable, and each of the 4-Pin power connectors (floppy-type) on the various PCBs located in the case:  
-        * 1x on the OpenFlops “Walker Edition” PCB, at the front of the case;  
-        * 1x on the Rear VGA/Floppy/HDMI Breakout PCB, at the rear of the case;  
-        * 1x on the ClockPort & Amp Breakout PCB, next to the PSU.  
+*	If you have chosen the Modular PSU, there is no screw at the front to secure the PSU on the bracket. They are not really needed but  you can use an electrical plastic tie-wrap to secure the PSU on the bracket (see the slots on the bracket to insert the tie-wrap);  
+* Connect the main Power cable to the Denise ATX power connector;
+* Use a Molex power connector (or SATA) to connect to the Fan Power Cable;
+* Finally, connect all the 4-Pin power connectors (floppy-type) on the various PCBs located in the case:  
+    * 1x on the OpenFlops “Walker Edition” PCB, at the front of the case;  
+    * 1x on the Rear VGA/Floppy/HDMI Breakout PCB, at the rear of the case;  
+    * 1x on the ClockPort & Amp Breakout PCB, next to the PSU;
+    * <i><b>(optional)</i></b> 1x on the IDE Relocator PCB, if you are using the TK68030-v2 Accelerator Board.  
 
 <b>The Bottom Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
 
