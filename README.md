@@ -655,12 +655,16 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	If you have chosen the Official one, with the large Denise Logo: using Cyanoacrylate glue, fix permanently the FACIA_LOGO_DENISE_D, and the 2x FACIA_LOGO_DENISE_E in the appropriate areas of the MAIN_UPPER_PART to complete the FACIA design… An anti-fool design should prevent any mistake here;   
 *	If you have chosen the Walker Replica Facia: directly glue the small Floppy bezel and the small CD-ROM bezel replicas in their respective locations, on the FACIA_WALKER_REPLICA.  
 
-![](./PICTURES/PICS-ILLUSTR/Assembly_Step-K.jpg) 
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-K.jpg)  
 
 ### L)	Speakers Installation  
 *	Present the 2x Speakers (to which you have already soldered the +/- power cables) in their respective locations, wires facing down, and bring the SPEAKERS_BACK_PLATES on the other side, inside the Top Part of the case;  
 *	The locating round pins will help positioning the SPEAKERS_BACK_PLATES, and a triangle marking, on the part, to be aligned with a triangle marking on the case, will give you the final orientation of the Back Plates;  
-*	Once positioned, attach the 2x Speakers with 4x M3 Screws per speaker (8x screws in total);  
+*	Once positioned, attach the 2x Speakers with 4x M3 Screws per speaker (8x screws in total);
+*	<i><b>(optional)</i></b> You can install the fabrics frame if you prefer to hide the speakers (speaker's fabric mesh can be glued around the frame);
+
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-L1.jpg)  
+
 * Cut the speakers’ wires to the required length, and connect respectively to the Left and Right output Terminal Blocks, on the Analogue Amplifier;  
 * Connect to the appropriate Terminal Blocks of the Analogue Amplifier the 5 individual wires of the [Amplifier Connect Cable](#amplifier-connect-cable);  
 * Mount the Analogue Amplifier inside the MAIN_UPPER_PART. Just like the main Switches, the Amplifier is mounted on the front facia by its volume button (with a large nut). There is a locating pin and a matching hole inside the case to ensure the horizontal orientation of the amplifier The PCB can be then secured with 1x M3 screw - 6 mm (which is not very easy to access, I know... My bad...).  
