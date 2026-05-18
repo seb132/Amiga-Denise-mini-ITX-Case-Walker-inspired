@@ -612,6 +612,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	The NOCTUA fan is mounted under the Denise Motherboard, at the bottom of the case. Check the flow arrow before to attach the fan to the case, as per the manufacturer’s instructions (with the 4x supplied screws, coming with the fan): the arrow must face down, and the cable connectors, should be inside the case;  
 *	Connect the [Fan Power Cable](#fan-power-cable) and run the cable along the bottom of the Case for future connection to the Power Supply. Don't miss this step: once the Denise Once the Denise Motherboard will be in place, the fan connector will be impossible to access…  
 
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-F.jpg)  
+
 ### G) Motherboard Installation   
 *	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws);  
 *	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);
