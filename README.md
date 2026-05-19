@@ -677,6 +677,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 Just before that, don’t forget to connect the 5-Pin Molex connector (at the lose end of the Amplifier Connect Cable), to the female connector on the ClockPort & Amp Breakout PCB, which is attached to Bottom Part of the case... and don’t forget to disconnect it next time you want to open the case!  
 
+![](./PICTURES/PICS-ILLUSTR/WALKER_Front.jpg)  
+
 ## 19. FUTURE IDEAS / IMPROVEMENTS  
 Without any priority or order of importance, I have started to record improvement ideas.  
 No doubt the list will continue to grow as the development progresses, and during the assembly of the first prototype.  
