@@ -645,9 +645,9 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
     * 1x on the ClockPort & Amp Breakout PCB, next to the PSU;
     * <i><b>(optional)</i></b> 1x on the IDE Relocator PCB, if you are using the TK68030-v2 Accelerator Board.  
 
-<b>The Bottom Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
-
 ![](./PICTURES/PICS-ILLUSTR/Assembly_Step-J.jpg)  
+
+<b>The Bottom Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
 
 ### K)	MAIN_UPPER_PART Preparation  
 *	Present the FACIA you want to install on the MAIN_UPPER_PART;  
@@ -668,6 +668,8 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 * Cut the speakers’ wires to the required length, and connect respectively to the Left and Right output Terminal Blocks, on the Analogue Amplifier;  
 * Connect to the appropriate Terminal Blocks of the Analogue Amplifier the 5 individual wires of the [Amplifier Connect Cable](#amplifier-connect-cable);  
 * Mount the Analogue Amplifier inside the MAIN_UPPER_PART. Just like the main Switches, the Amplifier is mounted on the front facia by its volume button (with a large nut). There is a locating pin and a matching hole inside the case to ensure the horizontal orientation of the amplifier The PCB can be then secured with 1x M3 screw - 6 mm (which is not very easy to access, I know... My bad...).  
+
+![](./PICTURES/PICS-ILLUSTR/Assembly_Step-L2.jpg)  
 
 <b>The Top Part assembly of the Denise Walker case is now complete, congratulations!</b> 😊  
 
