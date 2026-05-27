@@ -298,7 +298,7 @@ In particular because the brass inserts used are blind, it is important to use s
 
 ### Hexagonal Standoffs  
 * For DENISE motherboard (qty 4 required): https://www.aliexpress.com/item/1005002952338852.html  
-  <sup>M4 Thread / Length 6 mm
+  <sup>M4 Thread / Length 5 mm
   </sup>
 * For the Amp & ClockPort Breakout PCB (qty 3 required): same link  
   <sup>M3 Thread / Length 6 mm
