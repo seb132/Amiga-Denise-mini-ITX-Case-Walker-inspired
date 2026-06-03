@@ -226,7 +226,7 @@ My only recommendations: make sure the surfaces are clean and dry before to proc
 
 You will need:  
 
-*	<b>11 x M3</b> inserts and <b>6 x M4</b> inserts on the MAIN_LOWER_PART;
+*	<b>11 x M3</b> inserts and <b>6 x M4</b> inserts on the MAIN_LOWER_PART (the 4x 8 mm long are for the motherboard);
 
 ![](./PICTURES/PICS-ILLUSTR/MAIN_LOWER_PART_Inserts.jpg)  
 
