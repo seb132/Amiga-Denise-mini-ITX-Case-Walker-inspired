@@ -210,7 +210,7 @@ The dimensions of the holes have been optimized for the installation of the foll
 *	AliExpress Link: https://www.aliexpress.com/item/1005009609935500.html  
     * M3: ref. A09-40-03 (M3x OD5mm, length 6 mm);  
     *	M4: ref. A09-40-02 (M4x OD6mm, length 6 mm);
-    *	M4: ref. A09-40-02 (M4x OD6mm, length 8 mm).  
+    *	M4: ref. A09-40-<b>0x</b> (M4x OD6mm, length 8 mm).  
 
 ![](./PICTURES/PICS-ILLUSTR/Inserts.jpg)  
 
