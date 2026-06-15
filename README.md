@@ -214,7 +214,7 @@ The dimensions of the holes have been optimized for the installation of the foll
 
 ![](./PICTURES/PICS-ILLUSTR/Inserts.jpg)  
 
-In total, <b>27 x M3</b> inserts and <b>6 x M4</b> inserts (4x L= 8 mm and 2x L= 6 mm) are required to complete the preparation before assembling the case. Some of them are unfortunately not easy to install, and I may revisit the design, in particular of the MAIN_UPPER_PART to reverse the access to the screw holding the Amplifier in place.  
+In total, <b>27 x M3</b> inserts (L= 6 mm), and <b>6 x M4</b> inserts (4x L= 8 mm and 2x L= 6 mm) are required to complete the preparation before assembling the case. Some of them are unfortunately not easy to install, and I may revisit the design, in particular of the MAIN_UPPER_PART to reverse the access to the screw holding the Amplifier in place.  
 
 The chosen inserts are blind, to prevent the risk of polluting the threads with glue during the bonding process.  
 
