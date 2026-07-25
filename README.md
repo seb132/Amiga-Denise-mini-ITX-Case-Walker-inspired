@@ -410,7 +410,7 @@ In its current version, this PCB contains 3 different circuits:
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Mega_CPU_Relocator.jpg)  
 
 ### The OpenFlops “Walker Edition”  
-This is "only" the OpenFlops project, re-arranged to fit on a PCB suitable for the Denise Walker case:  
+This is "only" the OpenFlops project, re-arranged to fit on a PCB suitable for the Dehttps://github.com/seb132/Amiga-Denise-mini-ITX-Case-Walker-inspired/blob/main/README.mdnise Walker case:  
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_OpenFlops_Walker_Edition.jpg)  
 
@@ -597,7 +597,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Remove the MC68000 CPU and the Denise IC;  
 *	Install the [Mega CPU Relocator](#the-mega-cpu-relocator) PCB;  
 *	Re-Install the Denise IC on the Mega CPU Relocator PCB;  
-* Install the Floppy Ribbon PCB vertically on the on the 34-Pin floppy connector, at the rear of the Denise motherboard, just behind the DB23 Video Port;  
+* Install the [Floppy Ribbon](#the-floppy-ribbon-PCB) PCB vertically on the on the 34-Pin floppy connector, at the rear of the Denise motherboard, just behind the DB23 Video Port;  
 * Next to it, connect the [Motherboard Video Cable](#motherboard-video-cable) to the motherboard, on H1, the shrouded small 10-Pin video connector at the back of the Floppy connector (rear of the card), and connect the other end of the cable to the identical 10-Pin connector on the Floppy Ribbon PCB;  
   
   
