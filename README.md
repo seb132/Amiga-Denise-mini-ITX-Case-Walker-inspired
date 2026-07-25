@@ -598,10 +598,7 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 *	Install the [Mega CPU Relocator](#the-mega-cpu-relocator) PCB;  
 *	Re-Install the Denise IC on the Mega CPU Relocator PCB;  
 * Install the [Floppy Ribbon](#the-floppy-ribbon-PCB) PCB vertically on the on the 34-Pin floppy connector, at the rear of the Denise motherboard, just behind the DB23 Video Port;  
-* Next to it, connect the [Motherboard Video Cable](#motherboard-video-cable) to the motherboard, on H1, the shrouded small 10-Pin video connector at the back of the Floppy connector (rear of the card), and connect the other end of the cable to the identical 10-Pin connector on the Floppy Ribbon PCB;  
-  
-  
-
+* Next to it, connect the [Motherboard Video Cable](#motherboard-video-cable) to the motherboard, on H1, the shrouded small 10-Pin video connector at the back of the Floppy connector (rear of the card), and connect the other end of the cable to the identical 10-Pin connector on the Floppy Ribbon PCB; 
 *	Install your preferred Accelerator Board on the Mega CPU Relocator PCB (TF536 or 68030-TKv2);  
 *	Install the [IDE Relocator](#the-ide-relocators) PCB corresponding to your Accelerator Board (TF536 or 68030-TKv2);  
 *	Connect the [ClockPort Cable](#clockport-cable) to the Mega CPU Relocator PCB;  
@@ -618,16 +615,17 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### G) Motherboard Installation   
 *	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws - 6 mm long);  
-*	Connect the long side of the IDE Cable to the accelerator board (TF536) or to the IDE Changer PCB (if you have installed a 68030-TKv2);
+* Secure the Rear VGA/FLOPPY/HDMI Breakout PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port on the breakout PCB;  
+*	Connect the long side of the IDE Cable to the 44-Pin IDE connector of the IDE Relocator PCB of the mounted Accelerator Board;
 *	Connect the 8x wires of the ON/OF and Reset Switches to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest connecting the 4x wires together on the 2x LED +/- pins, either with a custom piggy-back connection at the rear of the switches (the neatest way), or by using the small 2-to-4 DuPont Splitter Cable on the 2x pins of the motherboard connector;
 *	<i><b>(optional)</i></b> Install the Raspberry Pi-Zero for RGB-to-HDMI (components UP!), and connect its HDMI Cable (the mini-HDMI angled connector).  
 
 ![](./PICTURES/PICS-ILLUSTR/Assembly_Step-G.jpg)  
 
 ### H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
-*	Connect the Motherboard Floppy Cable and the Motherboard Video Cable to the [Rear VGA/Floppy/HDMI Breakout](#rear-breakout) PCB;  
-*	Install the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, and secure it with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port on the PCB;
-*	Connect the Motherboard Video Cable to the PCB (10-Pin connector);
+* On the 44-Pin female connector of the Floppy Ribbon PCB, install the [Rear VGA/Floppy/HDMI Breakout](#rear-breakout) PCB, with the DB23 floppy connector, the DB15 VGA connector and the HDMI connector immediately above the I/O connectors at the rear of the motherboard;  
+*	Connect the 44-Pin connector at the bottom of the [Rear VGA/Floppy/HDMI Breakout](#rear-breakout) PCB to the vertical Floppy Ribbon PCB coming from the Denise Motherboard;  
+*	Secure the PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port on the PCB;  
 *	<i><b>(optional)</i></b> Connect the RTG Video Cable to the PCB (20-Pin connector, if the GBPII+ Mini RTG card is installed);  
 *	<i><b>(optional)</i></b> Connect the HDMI Cable from the Pi-Zero of the HDMI-to-RGB, if installed, to the PCB (the straight HDMI connector).  
 
