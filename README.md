@@ -88,12 +88,12 @@ To date:</b>
 + The Case's 3D parts are designed, validated, and printed, but not FULLY ASSEMBLED; 
 + The Amplifier and the Speakers are sourced but NOT TESTED;
 ++ All small hardware is identified and sourced (CFtoIDE adapter, SD extension, ON/OFF & Reset switches, LED strips, fasteners...); 
-- The PCB "OpenFlops" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
-- The PCB "ClockPort & Amp Breakout" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
-
--- The PCB "CPU Relocator" design is IN PROGRESS;
--- The PCB "Rear Breakout" design is IN PROGRESS;
--- The 2x PCB "IDE Relocators" designs are IN PROGRESS (for TF or TK board);
+- The PCB "OpenFlops Walker Edition" is completely designed, but NOT PRODUCED or TESTED;
+- The PCB "Rear VGA/Floppy/HDMI Breakout" is completely designed, but NOT PRODUCED or TESTED;
+- The PCB "Floppy Ribbon" is completely designed, but NOT PRODUCED;
+- The PCB "Clockport &  Amplifier Breakout" is completely designed, but NOT PRODUCED;
+- The 2x IDE relocator PCBs are completely designed, but NOT PRODUCED (for TF or TK board);
+-- The PCB "Mega CPU Relocator" design is still IN PROGRESS;
 ```
 
 ## 5. Boards Configurations & Modifications  
