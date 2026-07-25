@@ -425,7 +425,7 @@ It also contains 3 different circuits:
 ![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
 
 <a id="amp-breakout"></a>
-### The ClockPort & Amp Breakout  
+### The ClockPort & Amplifier Breakout  
 This PCB is attached to the Bottom Part of the case, on the PSU_TRANSVERSAL_BRACKET.  
 It contains 2 different circuits:  
 
