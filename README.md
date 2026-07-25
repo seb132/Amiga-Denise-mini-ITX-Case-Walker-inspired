@@ -615,11 +615,9 @@ Before to reach to this final moment and close the DENISE WALKER CASE, here is h
 
 ### G) Motherboard Installation   
 *	Install the Motherboard Assembly inside the MAIN_LOWER_PART, on the 4x Brass Standoffs previously installed (with 4x M4 screws - 6 mm long);  
-* Secure the Rear VGA/FLOPPY/HDMI Breakout PCB at the back of the MAIN_LOWER_PART, above the Denise Motherboard, with the 4x Hex Screws from the DB23 Floppy Port and the DB15 VGA Port on the breakout PCB;  
-*	Connect the long side of the IDE Cable to the 44-Pin IDE connector of the IDE Relocator PCB of the mounted Accelerator Board;
-*	Connect the 8x wires of the ON/OF and Reset Switches to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest connecting the 4x wires together on the 2x LED +/- pins, either with a custom piggy-back connection at the rear of the switches (the neatest way), or by using the small 2-to-4 DuPont Splitter Cable on the 2x pins of the motherboard connector;
+*	Connect the long side of the IDE Cable to the 44-Pin IDE connector of the IDE Relocator PCB of the mounted Accelerator Board;  
+*	Connect the 8x wires of the ON/OF and Reset Switches to the 6-Pin header at the front of the Denise Motherboard -- the 2x Switches being illuminated, I suggest connecting the 4x wires together on the 2x LED +/- pins, either with a custom piggy-back connection at the rear of the switches (the neatest way), or by using the small 2-to-4 DuPont Splitter Cable on the 2x pins of the motherboard connector;  
 *	<i><b>(optional)</i></b> Install the Raspberry Pi-Zero for RGB-to-HDMI (components UP!), and connect its HDMI Cable (the mini-HDMI angled connector).  
-
 ![](./PICTURES/PICS-ILLUSTR/Assembly_Step-G.jpg)  
 
 ### H)	Rear VGA/FLOPPY/HDMI Breakout PCB Installation   
