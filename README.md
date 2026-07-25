@@ -90,6 +90,7 @@ To date:</b>
 ++ All small hardware is identified and sourced (CFtoIDE adapter, SD extension, ON/OFF & Reset switches, LED strips, fasteners...); 
 - The PCB "OpenFlops" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
 - The PCB "ClockPort & Amp Breakout" is designed (Gerbers) but NOT YET PRODUCED, and NOT TESTED;
+
 -- The PCB "CPU Relocator" design is IN PROGRESS;
 -- The PCB "Rear Breakout" design is IN PROGRESS;
 -- The 2x PCB "IDE Relocators" designs are IN PROGRESS (for TF or TK board);
@@ -425,7 +426,9 @@ It also contains 3 different circuits:
 ![](./PICTURES/PICS-ILLUSTR/PCB_Rear_Breakout.jpg)  
 
 ### The Floppy Ribbon PCB  
-Due to the compacity of the Denise motherboard, connecting the Rear VGA/Floppy/HDMI Breakout PCB to the motherboard with ribbon cables is not easy. Therefore we decided to create a small vertical PCB, to replace the ribbon cables, and we redesigned the Rear VGA/Floppy/HDMI Breakout PCB to receive its connection from the bottom.  
+Due to the compacity of the Denise motherboard, we realized that connecting the <b>Rear VGA/Floppy/HDMI Breakout</b> PCB to the motherboard with ribbon cables would not be very easy.  
+
+Therefore, we decided to create a small vertical PCB, to replace the ribbon cables, and we redesigned the <b>Rear VGA/Floppy/HDMI Breakout</b> PCB to receive its connections to the motherboard from the bottom.  
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_Floppy_Ribbon.jpg)  
 
