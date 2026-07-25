@@ -422,7 +422,12 @@ It also contains 3 different circuits:
 * A DB23 Floppy Port, to connect to external floppy drives;  
 * A HDMI Port, to connect the RGB-to-HDMI output, or the PiStorm / FrameThrower output, to a second monitor or to another input of the main monitor.  
 
-![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Rear_Breakout.jpg)  
+![](./PICTURES/PICS-ILLUSTR/PCB_Rear_Breakout.jpg)  
+
+### The Floppy Ribbon PCB  
+Due to the compacity of the Denise motherboard, connecting the Rear VGA/Floppy/HDMI Breakout PCB to the motherboard with ribbon cables is not easy. Therefore we decided to create a small vertical PCB, to replace the ribbon cables, and we redesigned the Rear VGA/Floppy/HDMI Breakout PCB to receive its connection from the bottom.  
+
+![](./PICTURES/PICS-ILLUSTR/PCB_Floppy_Ribbon.jpg)  
 
 <a id="amp-breakout"></a>
 ### The ClockPort & Amplifier Breakout  
@@ -437,13 +442,15 @@ It contains 2 different circuits:
 ### The IDE Relocators  
 These PCBs are to be used in accordance with your Accelerator Board.  
 
+These adapter boards both ensure that the same IDE cable can be used, independently of the Accelerator Board installed and, for the personal satisfaction of my "OCD", they exactly align the 44-Pin connectors of the Boards with the CF-to-IDE and with the CD-ROM IDE connectors.  
+
 There is a version for the TF536, which is only changing the orientation of the 44-Pin connector, to avoid twisting the ribbon IDE cable inside the case.  
+
+![](./PICTURES/PICS-ILLUSTR/PCB_IDE_Relocator_44to44.jpg)  
 
 The other version is for the 68030-TKv2, from Matze. This second one also changes the IDE connector's type from the 40-Pin type on the 68030-TKv2 card, to the 44-Pins type used on rest of the IDE chain, to avoid a complex custom-made cable to be used.  
 
-These adapter boards both ensure that the same IDE cable can be used, independently of the Accelerator Board installed and, for the personal satisfaction of my "OCD", they exactly align the 44-Pin connectors of the Boards with the CF-to-IDE and with the CD-ROM IDE connectors.  
-
-![](./PICTURES/PICS-ILLUSTR/WIP_PCB_IDE_Changer.jpg)  
+![](./PICTURES/PICS-ILLUSTR/PCB_IDE_Relocator_40to44.jpg)  
 
 For all these PCBs, the required production information (Gerbers, Locators, BOMs...) are freely available on the respective repositories of their creator.  
 
