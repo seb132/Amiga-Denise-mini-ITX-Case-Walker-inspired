@@ -474,18 +474,6 @@ The design of the PiStorm version of the Mega CPU Relocator is only at the early
 ## 17. Custom Cables Required  
 Besides the cables you can directly source from AliExpress, that have been linked in the previous sections, you will have to build various cables yourself. These cables are:  
 
-### Motherboard Floppy Cable  
-This cable connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a simple 34 wires flat ribbon cable, with 1.27 mm pitch, and 2.54 mm pitch IDC 34-Pin floppy connectors, crimped at each end.  
-
-* Flat Cable: https://www.aliexpress.com/item/1005009959298698.html  
-  <sup>34 Pins (Yellow) / 1 Meter  
-  </sup>  
-* IDC connector (Qty 2): https://www.aliexpress.com/item/1005002889130633.html  
-  <sup>34 Pins / 10 Pces  
-  </sup>  
-* Length & Design: Connector #1 UP <--- 100 mm ---> Connector #2 DOWN  
-![](./PICTURES/PICS-ILLUSTR/Cable-Floppy.jpg)  
-
 ### Motherboard Video Cable  
 This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
 
@@ -495,7 +483,7 @@ This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Brea
 * IDC connector (Qty 2): Molex ref. <b>087568-1073</b>
     * Digikey: [WM14310-ND](https://www.digikey.com.au/en/products/detail/molex/0875681073/699259)  
     * Mouser: [538-87568-1073](https://au.mouser.com/ProductDetail/Molex/87568-1073?qs=8PELaTI4Pt8t%2FPfbUnDDZA%3D%3D)  
-*	Length & Design: Connector #1 UP <--- 110 mm ---> Connector #2 DOWN
+*	Length & Design: Connector #1 UP <--- 50 mm ---> Connector #2 DOWN
 ![](./PICTURES/PICS-ILLUSTR/Cable-Video.jpg)  
 
 ### ClockPort Cable  
