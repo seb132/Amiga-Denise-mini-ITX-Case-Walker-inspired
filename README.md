@@ -93,7 +93,7 @@ To date:</b>
 - The PCB "Floppy Ribbon" is completely designed, but NOT PRODUCED;
 - The PCB "Clockport & Amplifier Breakout" is completely designed, but NOT PRODUCED;
 - The 2x IDE relocator PCBs are completely designed, but NOT PRODUCED (for TF or TK board);
--- The PCB "Mega CPU Relocator" design is still IN PROGRESS;
+-- The PCB "Mega CPU Relocator" is completely designed, but NOT PRODUCED;
 ```
 
 ## 5. Boards Configurations & Modifications  
