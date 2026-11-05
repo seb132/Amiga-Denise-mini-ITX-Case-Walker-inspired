@@ -407,7 +407,7 @@ In its current version, this PCB contains 3 different circuits:
 * A single ClockPort circuit connected to the 68000 socket pins, inspired from the GINGER project;  
 * A RGB-to-HDMI "CPLD version", picking the Denise signals, and onboarding all components and a connector for the Pi-Zero board, processing the video signals.  
 
-![](./PICTURES/PICS-ILLUSTR/WIP_PCB_Mega_CPU_Relocator.jpg)  
+![](./PICTURES/PICS-ILLUSTR/PCB_CPU_Relocator.jpg)  
 
 ### The OpenFlops “Walker Edition”  
 This is "only" the OpenFlops project, re-arranged to fit on a PCB suitable for the Dehttps://github.com/seb132/Amiga-Denise-mini-ITX-Case-Walker-inspired/blob/main/README.mdnise Walker case:  
