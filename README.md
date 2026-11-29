@@ -478,7 +478,7 @@ The design of the PiStorm version of the Mega CPU Relocator is only at the early
 Besides the cables you can directly source from AliExpress, that have been linked in the previous sections, you will have to build various cables yourself. These cables are:  
 
 ### Motherboard Video Cable  
-This cable also connects the Denise Motherboard to the Rear VGA/Floppy/HDMI Breakout PCB. It is a 10 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
+This cable also connects the Denise Motherboard to the Floppy Ribbon PCB. It is a 10 wires flat ribbon cable, with 1.0 mm pitch, and 2.0 mm pitch IDC 10-Pin floppy connectors, crimped at each end.  
 
 * Flat Cable: https://www.aliexpress.com/item/1005006263028665.html  
   <sup>10P / 1 Meter  
