@@ -192,7 +192,7 @@ If you intend to use other manufacturers, or materials, you will be on your own 
 ## 8. Parts Preparation  
 If you’ve been printing the parts with JLCPCB in their JLC Black Resin, the exposed surfaces should be cosmetically excellent, with no need for further action.  
 
-However, their surface preparation process is slightly “oily”, so the holes for installation of brass inserts (see next section) will require a proper cleaning – I recommend alcohol (IPA), applied with a cotton swab and dried with the other side, to make sure the bonding process will be as good a s possible.  
+However, their surface preparation process is slightly “oily”, so the holes for installation of brass inserts (see next section) will require a proper cleaning – I recommend alcohol (IPA), applied with a cotton swab and dried with the other side, to make sure the bonding process will be as good as possible.  
 
 The MAIN_LOWER_PART though, has been designed with an added stiffening grid, to limit the warping of the part during 3D printing (the first attempts to print this shoe box – no pun intended – were indeed quite spectacularly warped along the longitudinal axis…).  
 
