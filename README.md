@@ -410,7 +410,7 @@ In its current version, this PCB contains 3 different circuits:
 ![](./PICTURES/PICS-ILLUSTR/PCB_CPU_Relocator.jpg)  
 
 ### The OpenFlops “Walker Edition”  
-This is "only" the OpenFlops project, re-arranged to fit on a PCB suitable for the Dehttps://github.com/seb132/Amiga-Denise-mini-ITX-Case-Walker-inspired/blob/main/README.mdnise Walker case:  
+This is "only" the OpenFlops project, re-arranged to fit on a PCB suitable for the Deise Walker case:  
 
 ![](./PICTURES/PICS-ILLUSTR/PCB_OpenFlops_Walker_Edition.jpg)  
 
